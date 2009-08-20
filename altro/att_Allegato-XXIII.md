@@ -1,8 +1,8 @@
 ## ALLEGATO XXIII
 
-Deroga ammessa per i ponti su ruote a torre
+DEROGA AMMESSA PER I PONTI SU RUOTE A TORRE
 
-E' ammessa deroga per i ponti su ruote a torre alle seguenti condizioni:
+1. E' ammessa deroga per i ponti su ruote a torre alle seguenti condizioni:
 
 a. il ponte su ruote a torre sia costruito conformemente alla norma tecnica UNI EN 1004;
 
@@ -16,7 +16,7 @@ Per laboratori ufficiali si intendono:
 
 \- laboratori degli istituti tecnici di Stato, riconosciuti ai sensi della legge 5-11-1971, n. 1086;
 
-\- laboratori autorizzati in conformita' all'allegato XX sezione B, con decreto dei Ministri del lavoro e della previdenza sociale, dello sviluppo economico e della salute;
+\- laboratori autorizzati in conformita' all' ALLEGATO XX sezione B titolo IV capo II, con decreto dei Ministri del lavoro e della previdenza sociale, dello sviluppo economico e della salute;
 
 \- laboratori dei paesi membri dell'Unione europea o dei Paesi aderenti all'accordo sullo spazio economico europeo riconosciuti dai rispettivi Stati.
 

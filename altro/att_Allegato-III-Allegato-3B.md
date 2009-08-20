@@ -1,6 +1,6 @@
 ## Allegato 3B
 
-Informazioni relative ai dati collettivi aggregati sanitari e di rischio dei lavoratori sottoposti a sorveglianza sanitaria
+Informazioni relative ai dati aggregati sanitari e di rischio dei lavoratori sottoposti a sorveglianza sanitaria
 
 Contenuti minimi
 
@@ -12,7 +12,7 @@ Rischi cui sono esposti i lavoratori
 
 Protocolli sanitari adottati
 
-N giorni di assenze Infortuni denunciati
+Infortuni denunciati
 
 Malattie professionali segnalate
 

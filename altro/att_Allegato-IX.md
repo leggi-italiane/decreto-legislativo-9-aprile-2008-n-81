@@ -1,27 +1,33 @@
 ## ALLEGATO IX
 
-Ai fini del presente Capo, si considerano norme di buona tecnica le specifiche tecniche emanate dai seguenti organismi nazionali e internazionali:
+Valori delle tensioni nominali di esercizio delle macchine ed impianti elettrici
 
-\- UNI (Ente Nazionale di Unificazione);
+In relazione alla loro tensione nominale i sistemi elettrici si dividono in:
 
-\- CEI (Comitato Elettrotecnico Italiano);
+\- sistemi di Categoria 0 (zero), chiamati anche a bassissima tensione, quelli a tensione nominale minore o uguale a 50 V se a corrente alternata o a 120 V se in corrente continua (non ondulata);
 
-\- CEN (Comitato Europeo di normalizzazione);
+\- sistemi di Categoria I (prima), chiamati anche a bassa tensione, quelli a tensione nominale da oltre 50 fino a 1000 V se in corrente alternata o da oltre 120 V fino a 1500 V compreso se in corrente continua;
 
-\- CENELEC (Comitato Europeo per la standardizzazione Elettrotecnica);
+sistemi di Categoria II (seconda),chiamati anche a media tensione quelli a tensione nominale oltre 1000 V se in corrente alternata od oltre 1500 V se in corrente continua, fino a 30 000 V
 
-\- IEC (Commissione Internazionale Elettrotecnica);
+compreso;
 
-\- ISO (Organizzazione Internazionale per la Standardizzazione).
+sistemi di Categoria III (terza),chiamati anche ad alta tensione, quelli a tensione nominale maggiore di 30 000 V.
 
-L'applicazione delle suddette norme e' finalizzata all'individuazione delle misure di cui all'articolo 1 e dovra' tenere conto dei seguenti principi:
+Qualora la tensione nominale verso terra sia superiore alla tensione nominale tra le fasi, agli effetti della classificazione del sistema si considera la tensione nominale verso terra.
 
-1. La scelta di una o piu' norme di buona tecnica deve essere indirizzata alle norme che trattano i rischi individuati.
+Per sistema elettrico si intende la parte di un impianto elettrico costituito da un complesso di componenti elettrici aventi una determinata tensione nominale.
 
-2. L'adozione di norme tecniche emesse da organismi diversi, deve garantire la congruita' delle misure adottate nel rispetto dei rischi individuati.
+Tab. 1 allegato IX - Distanze di sicurezza da parti attive di linee elettriche e di impianti elettrici non protette o non sufficientemente protette da osservarsi, nell'esecuzione di lavori non elettrici, al netto degli ingombri derivanti dal tipo di lavoro, delle attrezzature utilizzate e dei materiali movimentati, nonche' degli sbandamenti laterali dei conduttori dovuti all'azione del vento e degli abbassamenti di quota dovuti alle condizioni termiche.
 
-Tab. 1 allegato IX - Distanze di sicurezza da parti attive di linee elettriche e di impianti elettrici non protette o non sufficientemente protette.
+Un (kV) | D (m)
 
-Un (kV)
+\<=1 | 3
 
-Distanza minima consentita (M)
+1\<Un\<=30 | 3,5
+
+30\<Un\<=132 | 5
+
+\>132 | 7
+
+Dove Un = tensione nominale.

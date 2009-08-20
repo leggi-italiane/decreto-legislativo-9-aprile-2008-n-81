@@ -1,1 +1,1 @@
-## Sezione IV · Ponteggi e impalcature in legname
+## Sezione IV · Ponteggi in legname e altre opere provvisionali.

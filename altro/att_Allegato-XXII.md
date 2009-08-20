@@ -1,6 +1,6 @@
 ## ALLEGATO XXII
 
-Contenuti minimi del Pi.M.U.S.
+CONTENUTI MINIMI DEL Pi.M.U.S.
 
 1. Dati identificativi del luogo di lavoro;
 
@@ -10,7 +10,15 @@ Contenuti minimi del Pi.M.U.S.
 
 4. Identificazione del ponteggio;
 
-5. Disegno esecutivo del ponteggio;
+5. Disegno esecutivo del ponteggio dal quale risultino:
+
+5.1. generalita' e firma del progettista, salvo i casi di cui al comma 1, lettera g) dell'articolo 132,
+
+5.2. sovraccarichi massimi per metro quadrato di impalcato,
+
+5.3. indicazione degli appoggi e degli ancoraggi.
+
+Quando non sussiste l'obbligo del calcolo, ai sensi del comma 1, lettera g) dell'articolo 132, invece delle indicazioni di cui al precedente punto 5.1, sono sufficienti le generalita' e la firma della persona competente di cui al comma 1 dell'articolo 136.
 
 6. Progetto del ponteggio, quando previsto;
 
@@ -26,16 +34,16 @@ Contenuti minimi del Pi.M.U.S.
 
 7.5. descrizione delle attrezzature adoperate nelle operazioni di montaggio e/o trasformazione e/o smontaggio del ponteggio e loro modalita' di installazione ed uso,
 
-7.6. misure di sicurezza da adottare in presenza, nelle vicinanze del ponteggio, di linee elettriche aeree nude in tensione, di cui all'articolo 117.
+7.6. misure di sicurezza da adottare in presenza, nelle vicinanze del ponteggio, di linee elettriche aeree nude in tensione, di cui all'articolo 117,
 
 7.7. tipo e modalita' di realizzazione degli ancoraggi,
 
-7.8. misure di sicurezza da adottare in caso di cambiamento delle condizioni meteorologiche (neve, vento, ghiaccio, pioggia) pregiudizievoli alla sicurezza del ponteggio e dei lavoratori,
+7. 8. misure di sicurezza da adottare in caso di cambiamento delle condizioni meteorologiche (neve, vento, ghiaccio, pioggia) pregiudizievoli alla sicurezza del ponteggio e dei lavoratori,
 
-7.9. misure di sicurezza da adottare contro la caduta di materiali e oggetti;
+7. 9. misure di sicurezza da adottare contro la caduta di materiali e oggetti;
 
-8. Illustrazione delle modalita' di montaggio, trasformazione e smontaggio, riportando le necessarie sequenze "passo dopo passo", nonche' descrizione delle regole puntuali/specifiche da applicare durante le suddette operazioni di montaggio e/o trasformazione e/o smontaggio e progetti particolareggiati"), con l'ausilio di elaborati esplicativi contenenti le corrette istruzioni, privilegiando gli elaborati grafici costituiti da schemi, disegni e foto;
+8. Illustrazione delle modalita' di montaggio, trasformazione e smontaggio, riportando le necessarie sequenze "passo dopo passo", nonche' descrizione delle regole puntuali/specifiche da applicare durante le suddette operazioni di montaggio e/o trasformazione e/o smontaggio ("istruzioni e progetti particolareggiati"), con l'ausilio di elaborati esplicativi contenenti le corrette istruzioni, privilegiando gli elaborati grafici costituiti da schemi, disegni e foto;
 
 9. Descrizione delle regole da applicare durante l'uso del ponteggio;
 
-10. Indicazioni delle verifiche da effettuare sul ponteggio prima del montaggio e durante l'uso (vedasi ad es. allegato XIX)
+10. Indicazioni delle verifiche da effettuare sul ponteggio prima del montaggio e durante l'uso (vedasi ad es. ALLEGATO XIX)

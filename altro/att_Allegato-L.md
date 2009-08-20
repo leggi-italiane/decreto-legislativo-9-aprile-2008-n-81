@@ -1,18 +1,14 @@
-## Allegato L
+## ALLEGATO L
 
-(articolo 293, articolo 294, comma 2, lettera d), articolo 295, commi 1 e 2)
+(articolo 293, articolo 294,comma 2, lettera d), articolo 295, commi 1 e 2)
 
-A. PRESCRIZIONI MINIME PER IL MIGLIORAMENTO DELLA PROTEZIONE DELLA
-
-SICUREZZA E DELLA SALUTE DEI LAVORATORI CHE POSSONO ESSERE ESPOSTI
-
-AL RISCHIO DI ATMOSFERE ESPLOSIVE.
+A. PRESCRIZIONI MINIME PER IL MIGLIORAMENTO DELLA PROTEZIONE DELLA SICUREZZA E DELLA SALUTE DEI LAVORATORI CHE POSSONO ESSERE ESPOSTI AL RISCHIO DI ATMOSFERE ESPLOSIVE.
 
 Osservazione preliminare.
 
 Le prescrizioni di cui al presente allegato si applicano:
 
-a) alle aree classificate come pericolose in conformita' dell'allegato XLIX, in tutti i casi in cui lo richiedano le caratteristiche dei luoghi di lavoro, dei posti di lavoro, delle attrezzature o delle sostanze impiegate ovvero i pericoli derivanti dalle attivita' correlate al rischio di atmosfere esplosive;
+a) alle aree classificate come pericolose in conformita' dell' ALLEGATO XLIX, in tutti i casi in cui lo richiedano le caratteristiche dei luoghi di lavoro, dei posti di lavoro, delle attrezzature o delle sostanze impiegate ovvero i pericoli derivanti dalle attivita' correlate al rischio di atmosfere esplosive;
 
 b) ad attrezzature in aree non esposte a rischio di esplosione che sono necessarie o contribuiscono al funzionamento delle attrezzature che si trovano nelle aree a rischio di esplosione.
 
@@ -28,9 +24,7 @@ Ove stabilito dal documento sulla protezione contro le esplosioni:
 
 a) il lavoro nelle aree a rischio si effettua secondo le istruzioni scritte impartite dal datore di lavoro;
 
-b) e' applicato un sistema di autorizzazioni al lavoro per le attivita' pericolose e per le attivita' che
-
-possono diventare pericolose quando interferiscono con altre operazioni di lavoro.
+b) e' applicato un sistema di autorizzazioni al lavoro per le attivita' pericolose e per le attivita' che possono diventare pericolose quando interferiscono con altre operazioni di lavoro.
 
 Le autorizzazioni al lavoro sono rilasciate prima dell'inizio dei lavori da una persona abilitata a farlo.
 
@@ -60,9 +54,9 @@ b) gli apparecchi e sistemi di protezione a funzionamento automatico che si disc
 
 c) in caso di arresto di emergenza, l'energia accumulata deve essere dissipata nel modo piu' rapido e sicuro possibile o isolata in modo da non costituire piu' una fonte di pericolo.
 
-2.10. Nel caso di impiego di esplosivi e' consentito, nella zona O o zona 20 solo l'uso di esplosivi di sicurezza antigrisutosi, dichiarati tali dal fabbricante e classificati nell'elenco di cui agli articoli 42 e 43 del decreto del Presidente della Repubblica 20 marzo 1956, n. 320. L'accensione delle mine deve essere fatta elettricamente dall'esterno. Tutto il personale deve essere fatto uscire dal sotterraneo durante la fase di accensione delle mine.
+2.10. Nel caso di impiego di esplosivi e' consentito, nella zona 0 o zona 20 solo l'uso di esplosivi di sicurezza antigrisutosi, dichiarati tali dal fabbricante e classificati nell'elenco di cui agli articoli 42 e 43 del decreto del Presidente della Repubblica 20 marzo 1956, n. 320. L'accensione delle mine deve essere fatta elettricamente dall'esterno. Tutto il personale deve essere fatto uscire dal sotterraneo durante la fase di accensione delle mine.
 
-2.11. Qualora venga rilevata in qualsiasi luogo sotterraneo una concentrazione di gas infiammabile o esplodente superiore all'I per cento in volume rispetto all'aria, con tendenza all'aumento, e non sia possibile, mediante la ventilazione o con altri mezzi idonei, evitare l'aumento della percentuale dei gas oltre il limite sopraindicato, tutto il personale deve essere fatto sollecitamente uscire dal sotterraneo. Analogo provvedimento deve essere adottato in caso di irruzione massiva di gas.
+2.11. Qualora venga rilevata in qualsiasi luogo sotterraneo una concentrazione di gas infiammabile o esplodente superiore all'1 per cento in volume rispetto all'aria, con tendenza all'aumento, e non sia possibile, mediante la ventilazione o con altri mezzi idonei, evitare l'aumento della percentuale dei gas oltre il limite sopraindicato, tutto il personale deve essere fatto sollecitamente uscire dal sotterraneo. Analogo provvedimento deve essere adottato in caso di irruzione massiva di gas.
 
 2.12. Qualora non sia possibile assicurare le condizioni di sicurezza previste dal punto precedente possono essere eseguiti in sotterraneo solo i lavori strettamente necessari per bonificare l'ambiente dal gas e quelli indispensabili e indifferibili per ripristinare la stabilita' delle armature degli scavi. Detti lavori devono essere affidati a personale esperto numericamente limitato, provvisto dei necessari mezzi di protezione, comprendenti in ogni caso l'autoprotettore, i quali non devono essere prelevati dalla dotazione prevista dall'articolo 101 del decreto del Presidente della Repubblica n. 320 del 1956 per le squadre di salvataggio.
 
@@ -77,3 +71,17 @@ In particolare, in tali aree sono impiegate le seguenti categorie di apparecchi,
 \- nella zona 1 o nella zona 21, apparecchi di categoria 1 o di categoria 2;
 
 \- nella zona 2 o nella zona 22, apparecchi di categoria 1, 2 o 3.
+
+Nota agli artt.1.1 e 2.2
+
+Per la qualifica di personale esperto, ed al fine di realizzare e mantenere in efficienza e sicurezza, impianti elettrici in luoghi classificati, si puo' fare riferimento alle norme tecniche armonizzate relative ai settori specifici quali le seguenti:
+
+EN 60079-14 (CEI 31-.33)" Costruzioni elettriche per atmosfere esplosive per la presenza di gas.
+
+Parte 14: Impianti elettrici nei luoghi con pericolo di esplosione per la presenza di gas (diversi dalle miniere)"
+
+EN 61241-14 "Costruzioni elettriche destinate ad essere utilizzate in presenza di polveri combustibili. Parte 14: Scelta ed installazione" EN 60079-17 "Costruzioni elettriche per atmosfere esplosive per la presenza di gas. Parte 17: Verifica e manutenzione degli impianti elettrici nei luoghi con pericolo di esplosione per la presenza di gas (diversi dalle miniere)"
+
+EN 61241-17 "Costruzioni elettriche destinate ad essere utilizzate in presenza di polveri combustibili. Parte 17: Verifica e manutenzione degli impianti elettrici nei luoghi con pericolo di esplosione (diversi dalle miniere)"
+
+EN 60079-19 "Atmosfere esplosive. Parte 17: Riparazioni, revisione e ripristino delle apparecchiature.

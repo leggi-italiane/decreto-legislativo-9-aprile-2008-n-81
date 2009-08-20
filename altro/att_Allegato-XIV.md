@@ -1,6 +1,6 @@
-## Allegato XIV
+## ALLEGATO XIV
 
-Contenuti minimi del corso di formazione per i coordinatori per la progettazione e per l'esecuzione dei lavori.
+CONTENUTI MINIMI DEL CORSO DI FORMAZIONE PER I COORDINATORI PER LA PROGETTAZIONE E PER L'ESECUZIONE DEI LAVORI
 
 PARTE TEORICA
 
@@ -10,7 +10,7 @@ Modulo giuridico per complessive 28 ore
 
 \- Le normative europee e la loro valenza; le norme di buona tecnica; le direttive di prodotto;
 
-\- Il presente decreto in materia di salute e sicurezza nei luoghi di lavoro con particolare riferimento al Titolo I. I soggetti del Sistema di Prevenzione Aziendale: i compiti, gli obblighi, le responsabilita' civili e penali. Metodologie per l'individuazione, l'analisi e la valutazione dei rischi;
+\- Il Testo Unico in materia di salute e sicurezza nei luoghi di lavoro con particolare riferimento al Titolo I. I soggetti del Sistema di Prevenzione Aziendale: i compiti, gli obblighi, le responsabilita' civili e penali. Metodologie per l'individuazione, l'analisi e la valutazione dei rischi;
 
 \- La legislazione specifica in materia di salute e sicurezza nei cantieri temporanei o mobili e nei lavori in quota. Il titolo IV del Testo Unico in materia di salute e sicurezza nei luoghi di lavoro;
 
@@ -34,9 +34,7 @@ Modulo tecnico per complessive 52 ore
 
 \- Il rischio negli scavi, nelle demolizioni, nelle opere in sotterraneo ed in galleria
 
-\- I rischi connessi all'uso di macchine e attrezzature di lavoro con particolare riferimento agli apparecchi di sollevamento e trasporto
-
-\- I rischi chimici in cantiere
+\- I rischi connessi all'uso di macchine e attrezzature di lavoro con particolare riferimento agli apparecchi di sollevamento e trasporto - I rischi chimici in cantiere
 
 \- I rischi fisici: rumore, vibrazioni, microclima, illuminazione
 
@@ -56,9 +54,17 @@ Modulo metodologico/organizzativo per complessive 16 ore
 
 \- I contenuti minimi del piano di sicurezza e di coordinamento, del piano sostitutivo di sicurezza e del piano operativo di sicurezza.
 
-\- I criteri metodologici per : a) l'elaborazione del piano di sicurezza e di coordinamento e l'integrazione con i piani operativi di sicurezza ed il fascicolo; b) l'elaborazione del piano
+\- I criteri metodologici per:
 
-operativo di sicurezza; c) l'elaborazione del fascicolo; d) l'elaborazione del P.I.M.U.S. (Piano di Montaggio, Uso, Smontaggio dei ponteggi; e) la stima dei costi della sicurezza
+a) l'elaborazione del piano di sicurezza e di coordinamento e l'integrazione con i piani operativi di sicurezza ed il fascicolo;
+
+b) l'elaborazione del piano operativo di sicurezza;
+
+c) l'elaborazione del fascicolo;
+
+d) l'elaborazione del P.I.M.U.S. (Piano di Montaggio, Uso, Smontaggio dei ponteggi;
+
+e) la stima dei costi della sicurezza
 
 \- Teorie e tecniche di comunicazione, orientate alla risoluzione di problemi e alla cooperazione; teorie di gestione dei gruppi e leadership
 
@@ -80,12 +86,14 @@ VERIFICA FINALE DI APPRENDIMENTO
 
 La verifica finale di apprendimento dovra' essere effettuata da una commissione costituita da almeno 3 docenti del corso, tramite:
 
-\- Simulazione al fine di valutare le competenze tecnico - professionali
+\- Simulazione al fine di valutare le competenze tecnico-professionali
 
 \- Test finalizzati a verificare le competenze cognitive
 
 MODALITA' DI SVOLGIMENTO DEI CORSI
 
-La presenza ai corsi di formazione deve essere garantita almeno nella misura del 90%. Il numero massimo di partecipanti per ogni corso e' fissato a 30.
+La presenza ai corsi di formazione deve essere garantita almeno nella misura del 90%. Il numero massimo di partecipanti per ogni corso e' fissato a 60 per la PARTE TEORICA e a 30 per la PARTE PRATICA .
 
-E' inoltre previsto l'obbligo di aggiornamento a cadenza quinquennale della durata complessiva di 40 ore.
+E' inoltre previsto l'obbligo di aggiornamento a cadenza quinquennale della durata complessiva di 40 ore, da effettuare anche per mezzo di diversi moduli nell'arco del quinquennio. L'aggiornamento puo' essere svolto anche attraverso la partecipazione a convegni o seminari con un numero massimo di 100 partecipanti.
+
+Per coloro che hanno conseguito l'attestato prima dell'entrata in vigore del presente decreto, l'obbligo di aggiornamento decorre dalla data di entrata in vigore del medesimo decreto.

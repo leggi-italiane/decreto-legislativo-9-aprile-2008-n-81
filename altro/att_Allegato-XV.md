@@ -1,6 +1,6 @@
 ## ALLEGATO XV
 
-Contenuti minimi dei piani di sicurezza nei cantieri temporanei o mobili
+CONTENUTI MINIMI DEI PIANI DI SICUREZZA NEI CANTIERI TEMPORANEI O MOBILI
 
 1. DISPOSIZIONI GENERALI
 
@@ -30,17 +30,17 @@ l) POS: il piano operativo di sicurezza di cui all'articolo 89, lettera h, e all
 
 m) costi della sicurezza: i costi indicati all'articolo 100, nonche' gli oneri indicati all'articolo 131 del D.Lgs. 163/2006 e successive modifiche.
 
-2. - PIANO DI SICUREZZA E DT COORDINAMENTO
+2. PIANO DI SICUREZZA E DI COORDINAMENTO
 
 2.1. - Contenuti minimi
 
 2.1.1. Il PSC e' specifico per ogni singolo cantiere temporaneo o mobile e di concreta fattibilita'; i suoi contenuti sono il risultato di scelte progettuali ed organizzative conformi alle prescrizioni dell'articolo 15 del presente decreto.
 
-2.1.2 il PSC contiene almeno i seguenti elementi:
+2.1.2. Il PSC contiene almeno i seguenti elementi:
 
 a) l'identificazione e la descrizione dell'opera, esplicitata con:
 
-I) l'indirizzo del cantiere;
+1) l'indirizzo del cantiere;
 
 2) la descrizione del contesto in cui e' collocata l'area di cantiere;
 
@@ -48,7 +48,7 @@ I) l'indirizzo del cantiere;
 
 b) l'individuazione dei soggetti con compiti di sicurezza, esplicitata con l'indicazione dei nominativi del responsabile dei lavori, del coordinatore per la sicurezza in fase di progettazione e, qualora gia' nominato, del coordinatore per la sicurezza in fase di esecuzione ed a cura dello stesso coordinatore per l'esecuzione con l'indicazione, prima dell'inizio dei singoli lavori, dei nominativi dei datori di lavoro delle imprese esecutrici e dei lavoratori autonomi;
 
-c) una relazione concernente l'individuazione, l'analisi e la valutazione dei rischi in riferimento all'area ed all'organizzazione dello specifico cantiere, alle lavorazioni interferenti ed ai rischi aggiuntivi rispetto a quelli specifici propri dell'attivita' delle singole imprese esecutrici o dei lavoratori autonomi;
+c) una relazione concernente l'individuazione, l'analisi e la valutazione dei rischi concreti, con riferimento all'area ed alla organizzazione del cantiere, alle lavorazioni ed alle loro interferenze;
 
 d) le scelte progettuali ed organizzative, le procedure, le misure preventive e protettive, in riferimento:
 
@@ -58,21 +58,21 @@ d) le scelte progettuali ed organizzative, le procedure, le misure preventive e 
 
 3) alle lavorazioni, ai sensi dei punti 2.2.3. e 2.2.4.;
 
-e) le prescrizioni operative, le misure preventive e protettive ed i dispositivi di protezione individuale, in riferimento alle interferenze tra le lavorazioni, ai sensi dei punti 2.3. 1 , 2.3.2. e 2.3.3.,
+e) le prescrizioni operative, le misure preventive e protettive ed i dispositivi di protezione individuale, in riferimento alle interferenze tra le lavorazioni, ai sensi dei punti 2.3.1., 2.3.2. e 2.3.3.;
 
 f) le misure di coordinamento relative all'uso comune da parte di piu' imprese e lavoratori autonomi, come scelta di pianificazione lavori finalizzata alla sicurezza, di apprestamenti, attrezzature, infrastrutture, mezzi e servizi di protezione collettiva di cui ai punti 2.3.4. e 2.3.5.;
 
 g) le modalita' organizzative della cooperazione e del coordinamento, nonche' della reciproca informazione, fra i datori di lavoro e tra questi ed i lavoratori autonomi;
 
-h) l'organizzazione prevista per il servizio di pronto soccorso, antincendio ed evacuazione dei lavoratori, nel caso in cui il servizio di gestione delle emergenze e' di tipo comune, nonche' nel caso di cui all'articolo 104, comma 4; il PSC contiene anche i riferimenti telefonici delle strutture previste sul territorio al servizio del pronto soccorso e della prevenzione incendi;
+h) l'organizzazione prevista per il servizio di pronto soccorso, antincendio ed evacuazione dei lavoratori, nel caso in cui il servizio di gestione delle emergenze e' di tipo comune, nonche' nel caso di cui all'articolo 94, comma 4; il PSC contiene anche i riferimenti telefonici delle strutture previste sul territorio al servizio del pronto soccorso e della prevenzione incendi;
 
 i) la durata prevista delle lavorazioni, delle fasi di lavoro e, quando la complessita' dell'opera lo richieda, delle sottofasi di lavoro, che costituiscono il cronoprogramma dei lavori, nonche' l'entita' presunta del cantiere espressa in uomini-giorno;
 
 l) la stima dei costi della sicurezza, ai sensi del punto 4.1.
 
-2.1.3. 11 coordinatore per la progettazione indica nel PSC, ove la particolarita' delle lavorazioni lo richieda, il tipo di procedure complementari e di dettaglio al PSC stesso e connesse alle scelte autonome dell'impresa esecutrice, da esplicitare nel POS.
+2.1.3. Il coordinatore per la progettazione indica nel PSC, ove la particolarita' delle lavorazioni lo richieda, il tipo di procedure complementari e di dettaglio al PSC stesso e connesse alle scelte autonome dell'impresa esecutrice, da esplicitare nel POS.
 
-2.1.4. 11 PSC e' corredato da tavole esplicative di progetto, relative agli aspetti della sicurezza, comprendenti almeno una planimetria e, ove la particolarita' dell'opera lo richieda, un profilo altimetrico e una breve descrizione delle caratteristiche idrogeologiche del terreno o il rinvio a specifica relazione se gia' redatta.
+2.1.4. Il PSC e' corredato da tavole esplicative di progetto, relative agli aspetti della sicurezza, comprendenti almeno una planimetria e, ove la particolarita' dell'opera lo richieda, un profilo altimetrico e una breve descrizione delle caratteristiche idrogeologiche del terreno o il rinvio a specifica relazione se gia' redatta.
 
 2.1.5. L'elenco indicativo e non esauriente degli elementi essenziali utili alla definizione dei contenuti del PSC di cui al punto 2.1.2., e' riportato nell'allegato XV.1.
 
@@ -116,11 +116,11 @@ m) le zone di deposito attrezzature e di stoccaggio materiali e dei rifiuti;
 
 n) le eventuali zone di deposito dei materiali con pericolo d'incendio o di esplosione.
 
-2.2.3. In riferimento alle lavorazioni, il coordinatore per la progettazione suddivide le singole lavorazioni in fasi di lavoro e, quando la complessita' dell'opera lo richiede, in sottofasi di lavoro, ed effettua l'analisi dei rischi aggiuntivi, rispetto a quelli specifici propri dell'attivita' delle imprese esecutrici o dei lavoratori autonomi, connessi in particolare ai seguenti elementi:
+2.2.3. In riferimento alle lavorazioni, il coordinatore per la progettazione suddivide le singole lavorazioni in fasi di lavoro e, quando la complessita' dell'opera lo richiede, in sottofasi di lavoro, ed effettua l'analisi dei rischi presenti, con riferimento all'area e alla organizzazione del cantiere, alle lavorazioni e alle loro interferenze, ad esclusione di quelli specifici propri dell'attivita' dell'impresa, facendo in particolare attenzione ai seguenti:
 
 a) al rischio di investimento da veicoli circolanti nell'area di cantiere;
 
-b) al rischio di seppellimento da adottare negli scavi;
+b) al rischio di seppellimento negli scavi;
 
 c) al rischio di caduta dall'alto;
 
@@ -132,7 +132,7 @@ f) ai rischi derivanti da estese demolizioni o manutenzioni, ove le modalita' te
 
 g) ai rischi di incendio o esplosione connessi con lavorazioni e materiali pericolosi utilizzati in cantiere;
 
-h) ai rischi derivanti da sbalzi eccessivi di temperatura.
+h) ai rischi derivanti da sbalzi eccessivi di temperatura;
 
 i) al rischio di elettrocuzione;
 
@@ -140,15 +140,13 @@ l) al rischio rumore;
 
 m) al rischio dall'uso di sostanze chimiche.
 
-2.2.4. Per ogni elemento dell'analisi di cui ai punti 2.2.1., 2.2.2 2.2.3., il PSC contiene:
+2.2.4. Per ogni elemento dell'analisi di cui ai punti 2.2.1., 2.2.2., 2.2.3., il PSC contiene:
 
 a) le scelte progettuali ed organizzative, le procedure, le misure preventive e protettive richieste per eliminare o ridurre al minimo i rischi di lavoro; ove necessario, vanno prodotte tavole e disegni tecnici esplicativi;
 
 b) le misure di coordinamento atte a realizzare quanto previsto alla lettera a).
 
-2.3. - Contenuti minimi del PSC in riferimento alle interferenze
-
-tra le lavorazioni ed al loro coordinamento
+2.3. - Contenuti minimi del PSC in riferimento alle interferenze tra le lavorazioni ed al loro coordinamento
 
 2.3.1. Il coordinatore per la progettazione effettua l'analisi delle interferenze tra le lavorazioni, anche quando sono dovute alle lavorazioni di una stessa impresa esecutrice o alla presenza di lavoratori autonomi, e predispone il cronoprogramma dei lavori. Per le opere rientranti nel campo di applicazione del D.Lgs. n. 163 del 12 aprile 2006 e successive modifiche, il cronoprogramma dei lavori ai sensi del presente regolamento, prende esclusivamente in considerazione le problematiche inerenti gli aspetti della sicurezza ed e' redatto ad integrazione del cronoprogramma delle lavorazioni previsto dall'articolo 42 del decreto del Presidente della Repubblica 21 dicembre 1999, n. 554.
 
@@ -160,13 +158,15 @@ tra le lavorazioni ed al loro coordinamento
 
 2.3.5. Il coordinatore per l'esecuzione dei lavori integra il PSC con i nominativi delle imprese esecutrici e dei lavoratori autonomi tenuti ad attivare quanto previsto al punto 2.2.4 ed al punto 2.3.4 e, previa consultazione delle imprese esecutrici e dei lavoratori autonomi interessati, indica la relativa cronologia di attuazione e le modalita' di verifica.
 
-3. - PIANO DI SICUREZZA SOSTITUTIVO E PIANO OPERATIVO DI SICUREZZA 3.1. - Contenuti minimi del piano di sicurezza sostitutivo
+3. PIANO DI SICUREZZA SOSTITUTIVO E PIANO OPERATIVO DI SICUREZZA
+
+3.1. - Contenuti minimi del piano di sicurezza sostitutivo
 
 3.1.1. Il PSS, redatto a cura dell'appaltatore o del concessionario, contiene gli stessi elementi del PSC di cui al punto 2.1.2, con esclusione della stima dei costi della sicurezza.
 
 3.2. - Contenuti minimi del piano operativo di sicurezza
 
-3.2.1. Il POS e' redatto a cura di ciascun datore di lavoro delle imprese esecutrici, ai sensi dell'articolo 17 del presente decreto, e successive modificazioni, in riferimento al singolo cantiere interessato; esso contiene almeno i seguenti elementi:
+3.2.1. Il POS e' redatto a cura di ciascun datore di lavoro delle imprese esecutrici, ai sensi delllarticolo 17 del presente decreto, e successive modificazioni, in riferimento al singolo cantiere interessato; esso contiene almeno i seguenti elementi:
 
 a) i dati identificativi dell'impresa esecutrice, che comprendono:
 
@@ -204,7 +204,7 @@ l) la documentazione in merito all'informazione ed alla formazione fornite ai la
 
 3.2.2. Ove non sia prevista la redazione del PSC, il PSS, quando previsto, e' integrato con gli elementi del POS.
 
-4. - STIMA DEI COSTI DELLA SICUREZZA
+4. STIMA DEI COSTI DELLA SICUREZZA
 
 4.1. - Stima dei costi della sicurezza
 
@@ -228,11 +228,7 @@ g) delle misure di coordinamento relative all'uso comune di apprestamenti, attre
 
 n. 163 del 12 aprile 2006 e successive modifiche e per le quali non e' prevista la redazione del PSC ai sensi del Titolo IV Capo I,del presente decreto, le amministrazioni appaltanti, nei costi della sicurezza stimano, per tutta la durata delle lavorazioni previste nel cantiere, i costi delle misure preventive e protettive finalizzate alla sicurezza e salute dei lavoratori.
 
-4.1.3. La stima dovra' essere congrua, analitica per voci singole, a corpo o a misura, riferita ad elenchi prezzi standard o specializzati, oppure basata su prezziari o listini ufficiali vigenti nell'area interessata, o sull'elenco prezzi delle misure di sicurezza del committente; nel caso in cui un elenco prezzi non sia applicabile
-
-o non disponibile, si fara' riferimento ad analisi costi
-
-complete e desunte da indagini di mercato. Le singole voci dei costi della sicurezza vanno calcolate considerando il loro costo di utilizzo per il cantiere interessato che comprende, quando applicabile, la posa in opera ed il successivo smontaggio, l'eventuale manutenzione e l'ammortamento.
+4.1.3. La stima dovra' essere congrua, analitica per voci singole, a corpo o a misura, riferita ad elenchi prezzi standard o specializzati, oppure basata su prezziari o listini ufficiali vigenti nell'area interessata, o sull'elenco prezzi delle misure di sicurezza del committente; nel caso in cui un elenco prezzi non sia applicabile o non disponibile, si fara' riferimento ad analisi costi complete e desunte da indagini di mercato. Le singole voci dei costi della sicurezza vanno calcolate considerando il loro costo di utilizzo per il cantiere interessato che comprende, quando applicabile, la posa in opera ed il successivo smontaggio, l'eventuale manutenzione e l'ammortamento.
 
 4.1.4. I costi della sicurezza cosi' individuati, sono compresi nell'importo totale dei lavori, ed individuano la parte del costo dell'opera da non assoggettare a ribasso nelle offerte delle imprese esecutrici.
 
@@ -242,7 +238,7 @@ complete e desunte da indagini di mercato. Le singole voci dei costi della sicur
 
 Allegato XV.1
 
-Elenco indicativo e non esauriente degli elementi essenziali utili alla definizione dei contenuti del PSC di cui al punto 2.1.2.
+ELENCO INDICATIVO E NON ESAURIENTE DEGLI ELEMENTI ESSENZIALI UTILI ALLA DEFINIZIONE DEI CONTENUTI DEL PSC DI CUI AL PUNTO 2.1.2.
 
 1. Gli apprestamenti comprendono: ponteggi; trabattelli; ponti su cavalletti; impalcati; parapetti; andatoie; passerelle; armature delle pareti degli scavi; gabinetti; locali per lavarsi; spogliatoi; refettori; locali di ricovero e di riposo; dormitori; camere di medicazione; infermerie; recinzioni di cantiere.
 
@@ -256,6 +252,40 @@ piegaferri; impianti elettrici di cantiere; impianti di terra e di protezione co
 
 Allegato XV.2.
 
-Elenco indicativo e non esauriente degli elementi essenziali ai fini dell'analisi dei rischi connessi all'area di cantiere, di cui al punto 2.2.1.
+ELENCO INDICATIVO E NON ESAURIENTE DEGLI ELEMENTI ESSENZIALI AI FINI DELL'ANALISI DEI RISCHI CONNESSI ALL'AREA DI CANTIERE, DI CUI AL PUNTO 2.2.1.
 
-1. Falde; fossati; alvei fluviali; banchine portuali; alberi; manufatti interferenti o sui quali intervenire;infrastrutture quali strade, ferrovie, idrovie, aeroporti; edifici con particolare esigenze di tutela quali scuole, ospedali, case di riposo, abitazioni; linee aeree e condutture sotterranee di servizi; altri cantieri o insediamenti produttivi; viabilita'; rumore; polveri; fibre; fumi; vapori; gas; odori o altri inquinanti aerodispersi; caduta di materiali dall'alto.
+1. Falde;
+
+fossati;
+
+alvei fluviali;
+
+banchine portuali;
+
+alberi;
+
+manufatti interferenti o sui quali intervenire;infrastrutture quali strade, ferrovie, idrovie, aeroporti;
+
+edifici con particolare esigenze di tutela quali scuole, ospedali, case di riposo, abitazioni;
+
+linee aeree e condutture sotterranee di servizi;
+
+altri cantieri o insediamenti produttivi;
+
+viabilita';
+
+rumore;
+
+polveri;
+
+fibre;
+
+fumi;
+
+vapori;
+
+gas;
+
+odori o altri inquinanti aerodispersi;
+
+caduta di materiali dall'alto.

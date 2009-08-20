@@ -1,4 +1,44 @@
-## ALLEGATO VIII
+## Allegato VIII
+
+INDICAZIONI DI CARATTERE GENERALE RELATIVE A PROTEZIONI PARTICOLARI
+
+Protezione dei capelli
+
+I lavoratori che operano o che transitano presso organi in rotazione presentanti pericoli di impigliamento dei capelli, o presso fiamme o materiali incandescenti, devono essere provvisti di appropriata cuffia di protezione, resistente e lavabile e che racchiuda i capelli in modo completo.
+
+Protezione del capo
+
+I lavoratori esposti a specifici pericoli di offesa al capo per caduta di materiali dall'alto o per contatti con elementi comunque pericolosi devono essere provvisti di copricapo appropriato.
+
+Parimenti devono essere provvisti di adatti copricapo i lavoratori che devono permanere, senza altra protezione, sotto l'azione prolungata dei raggi del sole.
+
+Protezione degli occhi
+
+I lavoratori esposti al pericolo di offesa agli occhi per proiezioni di schegge o di materiali roventi, caustici, corrosivi o comunque dannosi, devono essere muniti di occhiali, visiere o schermi appropriati.
+
+Protezione delle mani
+
+Nelle lavorazioni che presentano specifici pericoli di punture, tagli, abrasioni, ustioni, causticazioni alle mani, i lavoratori devono essere forniti di guanti o altri appropriati mezzi di protezione.
+
+Protezione dei piedi
+
+Per la protezione dei piedi nelle lavorazioni in cui esistono specifici pericoli di ustioni, di causticazione, di punture o di schiacciamento, i lavoratori devono essere provvisti di calzature resistenti ed adatte alla particolare natura del rischio. Tali calzature devono potersi sfilare rapidamente.
+
+Protezione delle altre parti del corpo
+
+Qualora sia necessario proteggere talune parti del corpo contro rischi particolari, i lavoratori devono avere a disposizione idonei mezzi di difesa, quali schermi adeguati, grembiuli, pettorali, gambali o uose.
+
+Cinture di sicurezza
+
+I lavoratori che sono esposti a pericolo di caduta dall'alto o entro vani o che devono prestare la loro opera entro pozzi, cisterne e simili in condizioni di pericolo, devono essere provvisti di adatta cintura di sicurezza.
+
+Maschere respiratorie
+
+I lavoratori esposti a specifici rischi di inalazioni pericolose di gas, polveri o fumi nocivi devono avere a disposizione maschere respiratorie o altri dispositivi idonei, da conservarsi in luogo
+
+adatto facilmente accessibile e noto ai lavoratori
+
+1. Schema indicativo per l'inventario dei rischi ai fini dell'impiego di attrezzature di protezione individuale
 
 Parte di provvedimento in formato grafico
 
@@ -8,9 +48,13 @@ protezione individuale
 
 Dispositivi di protezione della testa
 
-Caschi di protezione per l'industria (caschi per miniere, cantieri di lavori pubblici, industrie varie). Copricapo leggero per proteggere il cuoio capelluto (berretti, cuffie, retine con o senza visiera). Copricapo di protezione (cuffie, berretti, cappelli di tela cerata ecc., in tessuto, in tessuto rivestito, ecc.).
+Caschi di protezione per l'industria (caschi per miniere, cantieri di lavori pubblici, industrie varie).
 
-Dispositivi di protezione dell'udito
+Copricapo leggero per proteggere il cuoio capelluto (berretti, cuffie, retine con o senza visiera).
+
+Copricapo di protezione (cuffie, berretti, cappelli di tela cerata ecc., in tessuto, in tessuto rivestito,
+
+ecc.). Dispositivi di protezione dell'udito
 
 Palline e tappi per le orecchie.
 
@@ -28,7 +72,9 @@ Occhiali a stanghette.
 
 Occhiali a maschera.
 
-Occhiali di protezione, contro i raggi X, i raggi laser, le radiazioni ultraviolette, infrarosse, visibili. Schermi facciali.
+Occhiali di protezione, contro i raggi X, i raggi laser, le radiazioni ultraviolette, infrarosse, visibili.
+
+Schermi facciali.
 
 Maschera e caschi per la saldatura ad arco (maschere a mano, a cuffia o adattabili a caschi protettivi).
 
@@ -142,7 +188,9 @@ Indumenti antipolvere;
 
 Indumenti antigas;
 
-Indumenti ed accessori (bracciali e guanti, ecc.) fluorescenza di segnalazione, catarifrangenti; Coperture di protezione.
+Indumenti ed accessori (bracciali e guanti, ecc.) fluorescenza di segnalazione, catarifrangenti;
+
+Coperture di protezione.
 
 3. Elenco indicativo e non esauriente delle attivita' e dei settori di attivita' per i quali puo' rendersi necessario mettere a
 
@@ -150,7 +198,7 @@ disposizione attrezzature di protezione individuale
 
 1. Protezione del capo (protezione del cranio)
 
-Elmetti di proiezione
+Elmetti di protezione
 
 \- Lavori edili, soprattutto lavori sopra, sotto o in prossimita' di impalcature e di posti di lavoro sopraelevati, montaggio e smontaggio di armature, lavori di installazione e di posa di ponteggi e operazioni di demolizione.
 
@@ -188,7 +236,7 @@ Scarpe di sicurezza con suola imperforabile
 
 \- Demolizioni di rustici.
 
-\- Lavori in calcestruzzo e in elementi prefabbricati con montaggio e smontaggio di armature
+\- Lavori in calcestruzzo e in elementi prefabbricati con montaggio e smontaggio di armature.
 
 \- Lavori in cantieri edili e in aree di deposito.
 
@@ -224,23 +272,23 @@ Scarpe di sicurezza senza suola imperforabile
 
 \- Smistamento ferroviario.
 
-Scarpe di sicurezza con tacco o con suola continua e con intersuola
-
-imperforabile
+Scarpe di sicurezza con tacco o con suola continua e con intersuola imperforabile
 
 \- Lavori sui tetti.
 
 \- Scarpe di sicurezza con intersuola termoisolante.
 
-\- Attivita' su e con masse molte fredde o ardenti.
+\- Attivita' su e con masse molte fredde o ardenti. Scarpe di
 
-Scarpe di sicurezza a slacciamento rapido
+sicurezza a slacciamento rapido
 
 \- In caso di rischio di penetrazione di masse incandescenti fuse.
 
 3. Protezione degli occhi o del volto
 
-Occhiali di protezione, visiere o maschere di protezione - Lavori di saldatura, molatura e tranciatura
+Occhiali di protezione, visiere o maschere di protezione
+
+\- Lavori di saldatura, molatura e tranciatura
 
 \- Lavori di mortasatura e di scalpellatura
 
@@ -278,7 +326,9 @@ Autorespiratori
 
 \- Lavori in prossimita' della colata in siviera qualora sia prevedibile che se ne sprigionino fumo di metalli pesanti.
 
-\- Lavori di rivestimento di forni e di siviere qualora sia prevedibile la formazione di polveri. - Verniciatura a spruzzo senza sufficiente aspirazione.
+\- Lavori di rivestimento di forni e di siviere qualora sia prevedibile la formazione di polveri.
+
+\- Verniciatura a spruzzo senza sufficiente aspirazione.
 
 \- Lavori in pozzetti, canali e altri vani sotterranei nell'ambito della rete fognaria.
 
@@ -320,7 +370,9 @@ Grembiuli imperforabili
 
 \- Operazioni di disossamento e di squartamento nei macelli.
 
-\- Lavori che comportano l'uso di coltelli, nel caso in cui questi siano mossi in direzione del corpo. Grembiuli di cuoio
+\- Lavori che comportano l'uso di coltelli, nel caso in cui questi siano mossi in direzione del corpo.
+
+Grembiuli di cuoio
 
 \- Saldatura
 
@@ -330,13 +382,17 @@ Grembiuli imperforabili
 
 Bracciali
 
-\- Operazioni di disossamento e di squartamento nei macelli. Guanti - Saldatura.
+\- Operazioni di disossamento e di squartamento nei macelli.
+
+Guanti
+
+\- Saldatura.
 
 \- Manipolazione di oggetti con spigoli vivi, esclusi i casi in cui sussista il rischio che il guanto rimanga impigliato nelle macchine.
 
-\- Manipolazione a cielo aperto di prodotti acidi e alcalini. Guanti
+\- Manipolazione a cielo aperto di prodotti acidi e alcalini. Guanti a
 
-a maglia metallica
+maglia metallica
 
 \- Operazione di disossamento e di squartamento nei macelli.
 
@@ -356,7 +412,7 @@ a maglia metallica
 
 \- Montaggio di elementi prefabbricati.
 
-\- Lavori su piloni
+\- Lavori su piloni.
 
 10. Attacco di sicurezza con corda
 
@@ -374,7 +430,7 @@ a maglia metallica
 
 \- Concia di pellami.
 
-4) Indicazioni non esaurienti per la valutazione dei dispositivi di
+4 Indicazioni non esaurienti per la valutazione dei dispositivi di
 
 protezione individuale
 

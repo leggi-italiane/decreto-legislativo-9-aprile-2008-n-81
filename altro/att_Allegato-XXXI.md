@@ -1,4 +1,4 @@
-## Allegato XXXI
+## ALLEGATO XXXI
 
 PRESCRIZIONI PER LA COMUNICAZIONE VERBALE
 
@@ -10,7 +10,9 @@ PRESCRIZIONI PER LA COMUNICAZIONE VERBALE
 
 1.3. La comunicazione verbale puo' essere diretta (impiego della voce umana) o indiretta (voce umana o sintesi vocale diffusa da un mezzo appropriato).
 
-2. Regole particolari d'impiego 2.1. Le persone interessate devono conoscere bene il linguaggio utilizzato per essere in grado di pronuciare e comprendere correttamente il messaggio verbale e adottare, in funzione di esso, un comportamento adeguato nel campo della sicurezza e della salute.
+2. Regole particolari d'impiego
+
+2.1. Le persone interessate devono conoscere bene il linguaggio utilizzato per essere in grado di pronunciare e comprendere correttamente il messaggio verbale e adottare, in funzione di esso, un comportamento adeguato nel campo della sicurezza e della salute.
 
 2.2. Se la comunicazione verbale e' impiegata in sostituzione o ad integrazione dei segnali gestuali, si dovra' far uso di parole chiave, come:
 
@@ -26,11 +28,11 @@ PRESCRIZIONI PER LA COMUNICAZIONE VERBALE
 
 \- avanti
 
-\- indietro (se necessario, questi ordini andranno coordinati con codici gestuali corrispondenti);
+\- indietro (se necessario, questi ordini andranno coordinati con codici gestuali corrispondenti)
 
 \- a destra
 
-\- a sinistra:
+\- a sinistra
 
 \- attenzione: per ordinare un alt o un arresto d'urgenza;
 

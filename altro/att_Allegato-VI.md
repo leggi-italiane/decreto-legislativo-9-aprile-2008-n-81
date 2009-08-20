@@ -4,15 +4,11 @@ DISPOSIZIONI CONCERNENTI L'USO DELLE ATTREZZATURE DI LAVORO
 
 Osservazione preliminare
 
-Le disposizioni del presente allegato si applicano allorche' esiste, per l'attrezzatura di lavoro considerata, un rischio corrispondente.
-
-1 Disposizioni generali applicabili a tutte le attrezzature di lavoro
-
-1.1 Le attrezzature di lavoro devono essere installate, disposte e usate in maniera tale da ridurre i rischi per i loro utilizzatori e per le altre persone, ad esempio facendo in modo che vi sia sufficiente spazio disponibile tra i loro elementi mobili e gli elementi fissi o mobili circostanti e che tutte le energie e sostanze
-
-utilizzate o prodotte possano essere addotte e/o estratte in modo sicuro.
+Le disposizioni del presente allegato si applicano allorche' esiste, per l'attrezzatura di lavoro considerata, un rischio corrispondente. 1 Disposizioni generali applicabili a tutte le attrezzature di lavoro 1.1 Le attrezzature di lavoro devono essere installate, disposte e usate in maniera tale da ridurre i rischi per i loro utilizzatori e per le altre persone, ad esempio facendo in modo che vi sia sufficiente spazio disponibile tra i loro elementi mobili e gli elementi fissi o mobili circostanti e che tutte le energie e sostanze utilizzate o prodotte possano essere addotte e/o estratte in modo sicuro.
 
 1.2 Le operazioni di montaggio e smontaggio delle attrezzature di lavoro devono essere realizzate in modo sicuro, in particolare rispettando le eventuali istruzioni d'uso del fabbricante.
+
+1.0.1 Le attrezzature di lavoro non possono essere utilizzate per operazioni e secondo condizioni per le quali non sono adatte.
 
 1.3 Illuminazione
 
@@ -30,7 +26,9 @@ Nelle operazioni di scalpellatura, sbavatura, taglio di chiodi e in genere nei l
 
 1.6 Rischi dovuti agli elementi mobili
 
-1.6.1 E' vietato pulire, oliare o ingrassare a mano gli organi e gli elementi in moto di attrezzature di lavoro, a meno che cio' non sia richiesto da particolari esigenze tecniche, nel quale caso deve essere fatto uso di mezzi idonei ad evitare ogni pericolo. Del divieto stabilito dal presente punto devono essere resi edotti i lavoratori mediante avvisi chiaramente visibili.
+1.6.1 E' vietato pulire, oliare o ingrassare a mano gli organi e gli elementi in moto di attrezzature di lavoro, a meno che cio' non sia richiesto da particolari esigenze tecniche, nel quale caso deve essere fatto uso di mezzi idonei ad evitare ogni pericolo.
+
+Del divieto stabilito dal presente punto devono essere resi edotti i lavoratori mediante avvisi chiaramente visibili.
 
 1.6.2 E' vietato compiere su organi in moto qualsiasi operazione di riparazione o registrazione.
 
@@ -50,11 +48,9 @@ Durante il lavoro su scale o in luoghi sopraelevati, gli utensili, nel tempo in 
 
 1.8.1 Presso le macchine e gli apparecchi dove sono effettuate operazioni che presentano particolari pericoli, per prodotti o materie: infiammabili, esplodenti, corrosivi, a temperature dannose, asfissianti, irritanti, tossici o infettanti, taglienti o pungenti, devono essere esposte le disposizioni e le istruzioni concernenti la sicurezza delle specifiche lavorazioni.
 
-1.8.2 Nella fabbricazione, manipolazione, deposito e trasporto di materie infiammabili od esplodenti e nei luoghi ove vi sia pericolo di esplosione o di incendio per la presenza di gas, vapori o polveri esplosivi o infiammabili, gli impianti, le macchine, gli attrezzi, gli utensili ed i meccanismi in genere non devono nel loro uso dar luogo a riscaldamenti pericolosi o a produzione di scintille.
+1.8.2 Per la lubrificazione delle macchine o parti di macchine o
 
-1.8.3 Per la lubrificazione delle macchine o parti di macchine o apparecchi in contatto con materie esplodenti o infiammabili, devono essere usati lubrificanti di natura tale che non diano luogo a reazioni pericolose in rapporto alla costituzione ed alle caratteristiche delle materie stesse.
-
-1.8.4 L'accesso per i normali lavori di manutenzione e riparazione a parti di impianti, apparecchi, macchine, pali e simili deve essere reso sicuro ed agevole mediante l'impiego di mezzi appropriati, quali andatoie, passerelle, scale, staffe o ramponi montapali o altri idonei dispositivi.
+apparecchi in contatto con materie esplodenti, devono essere usati lubrificanti di natura tale che non diano luogo a reazioni pericolose in rapporto alla costituzione ed alle caratteristiche delle materie stesse.
 
 1.9 Rischio da spruzzi e investimento da materiali incandescenti
 
@@ -64,27 +60,15 @@ Durante il lavoro su scale o in luoghi sopraelevati, gli utensili, nel tempo in 
 
 2 Disposizioni concernenti l'uso delle attrezzature di lavoro mobili, semoventi o no.
 
-2.1 La conduzione di attrezzature di lavoro semoventi e' riservata ai lavoratori che abbiano ricevuto un'adeguata formazione per la guida di tali attrezzature di lavoro.
+2.1 Se un'attrezzatura di lavoro manovra in una zona di lavoro, devono essere stabilite e rispettate apposite regole di circolazione. 2.2 Si devono prendere misure organizzative atte e evitare che lavoratori a piedi si trovino nella zona di attivita' di attrezzature di lavoro semoventi. Qualora la presenza di lavoratori a piedi sia necessaria per la buona esecuzione dei lavori, si devono prendere misure appropriate per evitare che essi siano feriti dalle attrezzature.
 
-2.2 Se un'attrezzatura di lavoro manovra in una zona di lavoro, devono essere stabilite e rispettate apposite regole di circolazione. 2.3 Si devono prendere misure organizzative atte e evitare che lavoratori a piedi si trovino nella zona di attivita' di attrezzature di lavoro semoventi. Qualora la presenza di lavoratori a piedi sia necessaria per la buona esecuzione dei lavori, si devono prendere misure appropriate per evitare che essi siano feriti dalle attrezzature.
+2.3 L'accompagnamento di lavoratori su attrezzature di lavoro mobili mosse meccanicamente e' autorizzato esclusivamente su posti sicuri predisposti a tal fine. Se si devono effettuare dei lavori durante lo spostamento, la velocita' dell'attrezzatura deve, all'occorrenza, essere adeguata.
 
-2.4 L'accompagnamento di lavoratori su attrezzature di lavoro mobili mosse meccanicamente e' autorizzato esclusivamente su posti sicuri predisposti a tal fine. Se si devono effettuare dei lavori durante lo spostamento, la velocita' dell'attrezzatura deve, all'occorrenza, essere adeguata.
+2.4 Le attrezzature di lavoro mobili dotate di un motore a combustione possono essere utilizzate nella zona di lavoro soltanto qualora sia assicurata una quantita' sufficiente di aria senza rischi per la sicurezza e la salute dei lavoratori.
 
-2.5 Le attrezzature di lavoro mobili dotate di un motore a combustione possono essere utilizzate nella zona di lavoro soltanto qualora sia assicurata una quantita' sufficiente di aria senza rischi per la sicurezza e la salute dei lavoratori.
+2.5 E' vietato il trasporto delle persone su carrelli di teleferiche o di altri sistemi di funicolari aeree costruiti per il trasporto di sole cose, salvo che per le operazioni di ispezione, manutenzione e riparazione e sempre che siano adottate idonee misure precauzionali, quali l'uso di cintura di sicurezza, l'adozione di attacchi supplementari del carrello alla fune traente, la predisposizione di adeguati mezzi di segnalazione.
 
-2.6 Davanti alle uscite dei locali e alle vie che immettono direttamente ed immediatamente in una via di transito dei mezzi meccanici devono essere disposte barriere atte ad evitare investimenti e, quando cio' non sia possibile, adeguate segnalazioni. 2.7 I segnali indicanti condizioni di pericolo nelle zone di transito e quelli regolanti il traffico dei trasporti meccanici su strada o su rotaia devono essere convenientemente illuminati durante il servizio notturno.
-
-2.8 Le vie di transito che, per lavori di riparazione o manutenzione in corso o per guasti intervenuti, non sono percorribili senza pericolo, devono essere sbarrate.
-
-Apposito cartello deve essere posto ad indicare il divieto di transito.
-
-2.9 Durante l'esecuzione di lavoro di riparazione o manutenzione su linee di transito su rotaie percorse da mezzi meccanici, quando il traffico non e' sospeso o la linea non e' sbarrata, una o piu' persone devono essere esclusivamente incaricate di segnalare ai lavoratori l'avvicinarsi dei convogli ai posti di lavoro.
-
-2.10 Quando uno o piu' veicoli sono mossi da un mezzo meccanico il cui conducente non puo', direttamente o a mezzo di altra persona sistemata su uno di essi, controllarne il percorso, i veicoli devono essere preceduti o affiancati da un incaricato che provveda alle necessarie segnalazioni per assicurare l'incolumita' delle persone.
-
-2.11 E' vietato il trasporto delle persone su carrelli di teleferiche o di altri sistemi di funicolari aeree costruiti per il trasporto di sole cose, salvo che per le operazioni di ispezione, manutenzione e riparazione e sempre che siano adottate idonee misure precauzionali, quali l'uso di cintura di sicurezza, l'adozione di attacchi supplementari del carrello alla fune traente, la predisposizione di adeguati mezzi di segnalazione.
-
-3 Disposizioni concernenti l'uso delle attrezzature di lavoro che servono a sollevare carichi
+3 Disposizioni concernenti l'uso delle attrezzature di lavoro che servono a sollevare e movimentare carichi
 
 3.1 Disposizioni di carattere generale
 
@@ -114,9 +98,7 @@ In tale ipotesi, qualora non sia possibile in altro modo il corretto svolgimento
 
 3.2.1 Quando due o piu' attrezzature di lavoro che servono al sollevamento di carichi non guidati sono installate o montate in un luogo di lavoro di modo che i loro raggi d'azione si intersecano, e' necessario prendere misure appropriate per evitare la collisione tra i carichi e/o elementi delle attrezzature di lavoro stesse.
 
-3.2.2 Nel caso di utilizzazione di attrezzature di lavoro mobili che servono al sollevamento di carichi non guidati, si devono prendere misure onde evitare l'inclinarsi, il ribaltamento e, se del caso, lo spostamento e lo scivolamento dell'attrezzatura di lavoro.
-
-Si deve verificare la buona esecuzione di queste misure.
+3.2.2 Nel caso di utilizzazione di attrezzature di lavoro mobili che servono al sollevamento di carichi non guidati, si devono prendere misure onde evitare l'inclinarsi, il ribaltamento e, se del caso, lo spostamento e lo scivolamento dell'attrezzatura di lavoro. Si deve verificare la buona esecuzione di queste misure.
 
 3.2.3 Se l'operatore di un'attrezzatura di lavoro che serve al sollevamento di carichi non guidati non puo' osservare l'intera traiettoria del carico ne' direttamente ne' per mezzo di dispositivi ausiliari in grado di fornire le informazioni utili, deve essere designato un capomanovra in comunicazione con lui per guidarlo e devono essere prese misure organizzative per evitare collisioni del carico suscettibili di mettere in pericolo i lavoratori.
 
@@ -132,21 +114,15 @@ I carichi sospesi non devono rimanere senza sorveglianza salvo il caso in cui l'
 
 3.2.7. L'utilizzazione all'aria aperta di attrezzature di lavoro che servono al sollevamento di carichi non guidati deve essere sospesa allorche' le condizioni meteorologiche si degradano ad un punto tale da mettere in pericolo la sicurezza di funzionamento esponendo cosi' i lavoratori a rischi. Si devono adottare adeguate misure di protezione per evitare di esporre i lavoratori ai rischi relativi e in particolare misure che impediscano il ribaltamento dell'attrezzatura di lavoro.
 
-3.2.8 Quando argani, paranchi e apparecchi simili sono usati per il sollevamento o la discesa dei carichi tra piani diversi di un edificio attraverso aperture nei solai o nelle pareti, le aperture per il passaggio del carico ai singoli piani, nonche' il sottostante spazio di arrivo o di sganciamento del carico stesso devono essere protetti, su tutti i lati, mediante parapetti normali provvisti, ad eccezione di quello del piano terreno, di arresto al piede.
+3.2.8 Il sollevamento dei laterizi, pietrame, ghiaia e di altri materiali minuti deve essere effettuato esclusivamente a mezzo di benne o cassoni metallici; non sono ammesse le piattaforme semplici e le imbracature.
 
-I parapetti devono essere disposti in modo da garantire i lavoratori anche contro i pericoli derivanti da urti o da eventuale caduta del carico di manovra.
+4 Disposizioni concernenti l'uso delle attrezzature di lavoro che servono a sollevare persone
 
-Gli stessi parapetti devono essere applicati anche sui lati delle aperture dove si effettua il carico e lo scarico, a meno che per le caratteristiche dei materiali in manovra cio' non sia possibile. In quest'ultimo caso, in luogo del parapetto normale deve essere applicata una solida barriera mobile, inasportabile e fissabile nella posizione di chiusura mediante chiavistello o altro dispositivo.
-
-Detta barriera deve essere tenuta chiusa quando non siano eseguite manovre di carico o scarico al piano corrispondente.
-
-3.2.9 II sollevamento dei laterizi, pietrame, ghiaia e di altri materiali minuti deve essere effettuato esclusivamente a mezzo di benne o cassoni metallici; non sono ammesse le piattaforme semplici e le imbracature.
-
-4 Disposizioni concernenti l'uso delle attrezzature di lavoro che servono a sollevare persone 4.1 Sui ponti sviluppabili e simili gli operai addetti devono fare uso di idonea cintura di sicurezza.
+4.1 Sui ponti sviluppabili e simili gli operai addetti devono fare uso di idonea cintura di sicurezza.
 
 4.2 I ponti sviluppabili devono essere usati esclusivamente per l'altezza per cui sono costruiti, senza aggiunte di sovrastrutture.
 
-I ponti non devono essere spostati quando su di essi si trovano lavoratori o sovraccarichi. E' ammessa deroga quando si tratti di lavori per le linee elettriche di contatto o dei ponti recanti la marcatura CE o costruiti secondo le disposizioni dei decreti di cui all'art. II comma 3 del presente titolo, sempreche' tale funzionalita' risulti esplicitamente prevista dal fabbricante.
+I ponti non devono essere spostati quando su di essi si trovano lavoratori o sovraccarichi. E' ammessa deroga quando si tratti di lavori per le linee elettriche di contatto o dei ponti recanti la marcatura CE o costruiti secondo le disposizioni dei decreti di cui all'articolo 70, comma 3, del presente decreto, sempreche' tale funzionalita' risulti esplicitamente prevista dal fabbricante.
 
 5 Disposizioni concernenti l'uso di determinate attrezzature di lavoro
 
@@ -164,35 +140,27 @@ I ponti non devono essere spostati quando su di essi si trovano lavoratori o sov
 
 5.2.2. Quando per esigenze tecnologiche o per particolari condizioni di impianto non sia possibile predisporre una efficiente difesa diretta, dovranno essere adottate altre idonee misure per la sicurezza del lavoro.
 
-5.3 Trebbiatrici
-
-Il datore di lavoro deve fornire occhiali di protezione all'operaio imboccatore e ai suoi aiutanti e adatto copricapo a tutto il personale addetto alla trebbiatrice.
-
 6 Rischi per Energia elettrica
 
-6.1 Tutte le attrezzature di lavoro debbono essere installate in modo da proteggere i lavoratori esposti contro i rischi di un contatto diretto o indiretto con la corrente elettrica.
+6.1 Le attrezzature di lavoro debbono essere installate in modo da proteggere i lavoratori dai rischi di natura elettrica ed in particolare dai contatti elettrici diretti ed indiretti con parti attive sotto tensione.
 
-6.2 Apparecchi elettrici mobili e portatili
-
-6.2.1. Per i lavori all'aperto, ferma restando l'osservanza di tutte le altre disposizioni del presente decreto relativo agli utensili elettrici portatili, e' vietato l'uso di utensili a tensione superiore a 220 V verso terra.
-
-6.2.2. Nei lavori in luoghi bagnati o molto umidi, e nei lavori a contatto od entro grandi masse metalliche, e' vietato l'uso di utensili elettrici portatili a tensione superiore a 50 V verso terra.
-
-6.2.3. Se l'alimentazione degli utensili nelle condizioni previste dal presente punto e' fornita da una rete a bassa tensione attraverso un trasformatore, questo deve avere avvolgimenti, primario e secondario, separati ed isolati tra loro e deve funzionare col punto mediano dell'avvolgimento secondario collegato a terra.
+6.2 Nei luoghi a maggior rischio elettrico, come individuati dalle norme tecniche, le attrezzature di lavoro devono essere alimentate a tensione di sicurezza secondo le indicazioni delle norme tecniche.
 
 7 Materie e prodotti infiammabili o esplodenti
 
-7.1. Nella fabbricazione, manipolazione, deposito e trasporto di materie infiammabili od esplodenti e nei luoghi ove vi sia pericolo di esplosione o di incendio per la presenza di gas, vapori o polveri esplosivi o infiammabili, gli impianti, le macchine, gli attrezzi, gli utensili ed i meccanismi in genere non devono nel loro uso dar luogo a riscaldamenti pericolosi o a produzione di scintille.
+7.1. Per la lubrificazione delle macchine o parti di macchine o apparecchi in contatto con materie esplodenti o infiammabili, devono essere usati lubrificanti di natura tale che non diano luogo a reazioni pericolose in rapporto alla costituzione ed alle caratteristiche delle materie stesse.
 
-7.2. Per la lubrificazione delle macchine o parti di macchine o apparecchi in contatto con materie esplodenti o infiammabili, devono essere usati lubrificanti di natura tale che non diano luogo a reazioni pericolose in rapporto alla costituzione ed alle caratteristiche delle materie stesse.
-
-8. Impianti ed operazioni di saldatura ossiacetilenica, ossidrica e simili
+8. Impianti ed operazioni di saldatura o taglio ossiacetilenica, ossidrica, elettrica e simili
 
 8.1. Non devono eseguirsi lavorazioni ed operazioni con fiamme libere o con corpi incandescenti a meno di 5 metri di distanza dai generatori o gasometri di acetilene.
 
 8.2. Il trasporto nell'interno delle aziende e dei locali di lavoro degli apparecchi mobili di saldatura al cannello deve essere effettuato mediante mezzi atti ad assicurare la stabilita' dei gasogeni e dei recipienti dei gas compressi o disciolti e ad evitare urti pericolosi.
 
 8.3. I recipienti dei gas compressi o sciolti, ad uso di impianti fissi di saldatura, devono essere efficacemente ancorati, al fine di evitarne la caduta accidentale.
+
+8.4. E' vietato effettuare operazioni di saldatura o taglio, al cannello od elettricamente, nelle seguenti condizioni: a) su recipienti o tubi chiusi; b) su recipienti o tubi aperti che contengono materie le quali sotto l'azione del calore possono dar luogo a esplosioni o altre reazioni pericolose; c) su recipienti o tubi anche aperti che abbiano contenuto materie che evaporando o gassificandosi sotto l'azione del calore possono dar luogo a esplosioni o altre reazioni pericolose. E' altresi' vietato di eseguire le operazioni di saldatura nell'interno dei locali, recipienti o fosse che non siano efficacemente ventilati. Quando le condizioni di pericolo previste dalla lettera a) del primo comma del presente articolo si possono eliminare con l'apertura del recipiente chiuso, con l'asportazione delle materie pericolose e dei loro residui, con l'uso di gas inerti o con altri mezzi o misure, le operazioni di saldatura e taglio possono essere eseguite anche sui recipienti o tubazioni indicati alla stessa lettera a) del primo comma, purche' le misure di sicurezza siano disposte da un esperto ed effettuate sotto la sua diretta sorveglianza.
+
+8.5. Nelle operazioni di saldatura elettrica e simili nell'interno di recipienti metallici, ferma restando l'osservanza delle disposizioni di cui al punto 8.4, devono essere predisposti mezzi isolati e usate pinze porta elettrodi completamente protette in modo che il lavoratore sia difeso dai pericoli derivanti da contatti accidentali con parti in tensione. Le stesse operazioni devono inoltre essere effettuate sotto la sorveglianza continua di un esperto che assista il lavoratore dall'esterno del recipiente
 
 9 Macchine utensili per legno e materiali affini
 
@@ -205,7 +173,3 @@ Il lavoratore che ha la responsabilita' del funzionamento del filatoio automatic
 E' vietato a chiunque di introdursi nello spazio fra il carro mobile e il banco fisso dei cilindri alimentatori durante il funzionamento del filatoio automatico intermittente. E' altresi' vietato introdursi nello stesso spazio a macchina ferma senza l'autorizzazione del lavoratore addetto o di altro capo responsabile.
 
 Le disposizioni del presente punto integrate con il richiamo all'obbligo di assicurare la posizione di fermo della macchina prima di introdursi tra il carro mobile e il banco fisso, devono essere rese note al personale mediante avviso esposto presso la macchina.
-
-11 Impianti ed operazioni di saldatura o taglio ossiacetilenica ossidrica, elettrica e simili
-
-Il trasporto nell'interno delle aziende e dei locali di lavoro degli apparecchi mobili di saldatura al cannello deve essere effettuato mediante mezzi atti ad assicurare la stabilita' dei gasogeni e dei recipienti dei gas compressi o disciolti e ad evitare urti pericolosi. I recipienti dei gas compressi o sciolti, ad uso di impianti fissi di saldatura, devono essere efficacemente ancorati, al fine di evitarne la caduta accidentale.

@@ -1,16 +1,26 @@
-## Allegato XVIII
+## ALLEGATO XVIII
 
-Viabilita' nei cantieri, ponteggi e trasporto dei materiali
+VIABILITA' NEI CANTIERI, PONTEGGI E TRASPORTO DEI MATERIALI
 
-1 Viabilita' nei cantieri
+1. Viabilita' nei cantieri
 
 1.1. Le rampe di accesso al fondo degli scavi di splateamento o di sbancamento devono avere una carreggiata solida, atta a resistere al transito dei mezzi di trasporto di cui e' previsto l'impiego, ed una pendenza adeguata alla possibilita' dei mezzi stessi. L'accesso pedonale al fondo dello scavo deve essere reso indipendente dall'accesso carrabile; solo nel caso in cui non fosse possibile realizzare tale accesso, la larghezza delle rampe deve essere tale da consentire un franco di almeno 70 centimetri, oltre la sagoma di ingombro del veicolo. Qualora nei tratti lunghi il franco venga limitato ad un solo lato, devono essere realizzate piazzuole o nicchie di rifugio ad intervalli non superiori a 20 metri lungo l'altro lato.
 
-1.2. I viottoli e le scale con gradini ricavati nel terreno o nella roccia devono essere provvisti di parapetto nei tratti prospicienti il vuoto quando il dislivello superi i 2 metri
+1.2. I viottoli e le scale con gradini ricavati nel terreno o nella roccia devono essere provvisti di parapetto nei tratti prospicienti il vuoto quando il dislivello superi i 2 metri.
 
 1.3. Le alzate dei gradini ricavati in terreno friabile devono essere sostenute, ove occorra, con tavole e paletti robusti o altri sistemi che garantiscano idonea stabilita'.
 
 1.4. Alle vie di accesso ed ai punti pericolosi non proteggibili devono essere apposte segnalazioni opportune e devono essere adottate le disposizioni necessarie per evitare la caduta di gravi dal terreno a monte dei posti di lavoro.
+
+1.5. I luoghi destinati al passaggio e al lavoro non devono presentare buche o sporgenze pericolose e devono essere in condizioni tali da rendere sicuro il movimento ed il transito delle persone e dei mezzi di trasporto ed essere inoltre correttamente aerati ed illuminati.
+
+1.6 Le vie ed uscite di emergenza devono restare sgombre e consentire di raggiungere il piu' rapidamente possibile un luogo sicuro.
+
+1.7 In caso di pericolo i posti di lavoro devono poter essere evacuati rapidamente e in condizioni di massima sicurezza da parte dei lavoratori.
+
+1.8 Il numero, la distribuzione e le dimensioni delle vie e delle uscite di emergenza dipendono dall'impiego, dall'attrezzatura e dalle dimensioni del cantiere e dei locali nonche' dal numero massimo di persone che possono esservi presenti.
+
+1.9 Le vie e le uscite di emergenza che necessitano di illuminazione devono essere dotate di una illuminazione di emergenza di intensita' sufficiente in caso di guasto all'impianto.
 
 2. Ponteggi
 
@@ -28,7 +38,9 @@ Viabilita' nei cantieri, ponteggi e trasporto dei materiali
 
 Il collegamento puo' essere ottenuto anche con gattelli in ferro e con almeno doppio giro di catena metallica (agganciaponti); sono consentite legature con funi di fibra tessile o altri idonei sistemi di connessione.
 
-2.1.2.3. Le estremita' dei correnti consecutivi di uno stesso impalcato devono essere sovrapposte e le sovrapposizioni devono avvenire in corrispondenza dei montanti. 2.1.3. Traversi
+2.1.2.3. Le estremita' dei correnti consecutivi di uno stesso impalcato devono essere sovrapposte e le sovrapposizioni devono avvenire in corrispondenza dei montanti.
+
+2.1.3. Traversi
 
 2.1.3.1. I traversi di sostegno dell'intavolato devono essere montati perpendicolarmente al fronte della costruzione.
 
@@ -44,27 +56,29 @@ b) il modulo di resistenza degli elementi dell'impalcato relativo sia superiore 
 
 2.1.4.1. Le tavole costituenti il piano di calpestio di ponti, passerelle, andatoie ed impalcati di servizio devono avere le fibre con andamento parallelo all'asse, spessore adeguato al carico da sopportare ed in ogni caso non minore di 4 centimetri, e larghezza non minore di 20 centimetri. Le tavole stesse non devono avere nodi passanti che riducano piu' del dieci per cento la sezione di resistenza.
 
-2.1.4.2 Le tavole non devono presentare parti a sbalzo e devono poggiare almeno su tre traversi, le loro estremita' devono essere sovrapposte, in corrispondenza sempre di un traverso, per non meno di 40 centimetri.
+2.1.4.2. Le tavole non devono presentare parti a sbalzo e devono poggiare almeno su tre traversi, le loro estremita' devono essere sovrapposte, in corrispondenza sempre di un traverso, per non meno di 40 centimetri.
 
-2.1.4.3 Le tavole devono essere assicurate contro gli spostamenti e ben accostate tra loro e all'opera in costruzione; e' tuttavia consentito un distacco dalla muratura non superiore a 20 centimetri soltanto per la esecuzione di lavori in finitura.
+2.1.4.3. Le tavole devono essere assicurate contro gli spostamenti e ben accostate tra loro e all'opera in costruzione; e' tuttavia consentito un distacco dalla muratura non superiore a 20 centimetri soltanto per la esecuzione di lavori in finitura.
 
 2.1.4.4. Le tavole esterne devono essere a contatto dei montanti.
 
 2.1.5. Parapetti
 
-2.1.5.1 Il parapetto di cui all'articolo 126 del Capo IV e' costituito da uno o piu' correnti paralleli all'intavolato, il cui margine superiore sia posto a non meno di 1 metro dal piano di calpestio, e di tavola fermapiede alta non meno di 20 centimetri, messa di costa e poggiante sul piano di calpestio.
+2.1.5.1. Il parapetto di cui all'articolo 126 e' costituito da uno o piu' correnti paralleli all'intavolato, il cui margine superiore sia posto a non meno di 1 metro dal piano di calpestio, e di tavola fermapiede alta non meno di 20 centimetri, messa di costa e poggiante sul piano di calpestio.
 
-2.1.5.2 Correnti e tavola fermapiede non devono lasciare una luce, in senso verticale, maggiore di 60 centimetri.
+2.1.5.2. Correnti e tavola fermapiede non devono lasciare una luce, in senso verticale, maggiore di 60 centimetri.
 
-2.1.5.3. Sia i correnti che la tavola fermapiede devono essere applicati dalla parte interna dei montanti
+2.1.5.3. Sia i correnti che la tavola fermapiede devono essere applicati dalla parte interna dei montanti.
 
 2.1.5.4. E' considerata equivalente al parapetto definito ai commi precedenti, qualsiasi protezione, realizzante condizioni di sicurezza contro la caduta verso i lati aperti non inferiori a quelle presentate dal parapetto stesso.
 
 2.1.6. Ponti a sbalzo
 
-2.1.6.1. Per il ponte a sbalzo in legno di cui all'articolo 127 del Capo IV devono essere osservate le seguenti norme:
+2.1.6.1. Per il ponte a sbalzo in legno di cui all'articolo 127 devono essere osservate le seguenti norme:
 
-a) l'intavolato deve essere composto con tavole a stretto contatto, senza interstizi che lascino passare materiali minuti, e il parapetto del ponte deve essere pieno; quest'ultimo puo' essere limitato al solo ponte inferiore nel caso di piu' ponti sovrapposti, b) l'intavolato non deve avere larghezza utile maggiore di metri 1,20;
+a) l'intavolato deve essere composto con tavole a stretto contatto, senza interstizi che lascino passare materiali minuti, e il parapetto del ponte deve essere pieno; quest'ultimo puo' essere limitato al solo ponte inferiore nel caso di piu' ponti sovrapposti;
+
+b) l'intavolato non deve avere larghezza utile maggiore di metri 1,20;
 
 c) i traversi di sostegno dell'impalcato devono essere solidamente ancorati all'interno a parte stabile dell'edificio ricorrendo eventualmente all'impiego di saettoni; non e' consentito l'uso di contrappesi come ancoraggio dei traversi, salvo che non sia possibile provvedere altrimenti;
 

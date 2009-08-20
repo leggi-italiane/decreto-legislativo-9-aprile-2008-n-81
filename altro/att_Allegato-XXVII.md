@@ -1,10 +1,8 @@
-## Allegato XXVII
+## ALLEGATO XXVII
 
-PRESCRIZIONI PER LA SEGNALETICA DESTINATA AD IDENTIFICARE E AD INDICARE
+PRESCRIZIONI PER LA SEGNALETICA DESTINATA AD IDENTIFICARE E AD INDICARE L'UBICAZIONE DELLE ATTREZZATURE ANTINCENDIO
 
-L'UBICAZIONE DELLE ATTREZZATURE ANTINCENDIO
-
-il; 1. Premessa
+1. Premessa
 
 Il presente allegato si applica alle attrezzature destinate in via esclusiva alla lotta antincendio.
 
@@ -14,4 +12,4 @@ Il presente allegato si applica alle attrezzature destinate in via esclusiva all
 
 La superficie in rosso dovra' avere ampiezza sufficiente per consentire un'agevole identificazione.
 
-4. I cartelli descritti all'allegato II, punto 3.5 devono essere utilizzati per indicare l'ubicazione delle attrezzature in questione.
+4. I cartelli descritti all'allegato XXV, punto 3.5 devono essere utilizzati per indicare l'ubicazione delle attrezzature in questione.

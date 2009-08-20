@@ -4,11 +4,9 @@ A. Vibrazioni trasmesse al sistema mano-braccio.
 
 1. Valutazione dell'esposizione.
 
-La valutazione del livello di esposizione alle vibrazioni trasmesse al sistema mano-braccio si basa principalmente sul calcolo del valore dell'esposizione giornaliera normalizzato a un periodo di riferimento di 8 ore, A (8), calcolato come radice quadrata della somma dei quadrati (valore totale) dei valori quadratici medi delle accelerazioni ponderate in frequenza, determinati sui tre assi ortogonali (ahwx, ahwy,, ahwz) conformemente alla norma UNI EN ISO 5349-1 (2004) che viene qui adottata in toto.
+La valutazione del livello di esposizione alle vibrazioni trasmesse al sistema mano-braccio si basa principalmente sul calcolo del valore dell'esposizione giornaliera normalizzato a un periodo di riferimento di 8 ore, A (8), calcolato come radice quadrata della somma dei quadrati (valore totale) dei valori quadratici medi delle accelerazioni ponderate in frequenza, determinati sui tre assi ortogonali (a(base)hwx, a(base)hwy, a(base)hwz) conformemente alla norma UNI EN ISO 5349-1 (2004) che viene qui adottata in toto.
 
-La valutazione del livello di esposizione puo' essere effettuata sulla base di una stima fondata sulle informazioni relative al livello di emissione delle attrezzature di lavoro utilizzate, fornite dai fabbricanti, e sull'osservazione delle specifiche pratiche di lavoro, oppure attraverso una misurazione. Come elementi di riferimento possono essere utilizzate anche le banche dati dell'ISPESL e delle regioni contenenti i livelli di esposizione professionale alle vibrazioni.
-
-Le linee guida per la valutazione delle vibrazioni dell'ISPESL e delle regioni hanno valore di norma i buona tecnica.
+Le linee guida per la valutazione delle vibrazioni dell'ISPESL e delle regioni hanno valore di norma di buona tecnica.
 
 2. Misurazione.
 
@@ -30,21 +28,19 @@ Le disposizioni dell'articolo 202, comma 5, lettera d), si applicano in particol
 
 Attrezzature di protezione individuale contro le vibrazioni trasmesse al sistema mano-braccio possono contribuire al programma di misure di cui all'articolo 203, comma 1.
 
-B. Vibrazioni trasmesse al corpo intero
+B. Vibrazioni trasmesse al corpo intero.
 
 1. Valutazione dell'esposizione.
 
-La valutazione del livello di esposizione alle vibrazioni si basa sul calcolo dell'esposizione giornaliera A (8) espressa come l'accelerazione continua equivalente su 8 ore, calcolata come il piu' alto dei valori quadratici medi delle accelerazioni ponderate in frequenza, determinati sui tre assi ortogonali (1,4awx," 1,4awy, 1awz,, per un lavoratore seduto o in piedi), conformemente alla norma ISO 2631-1 (1997) che viene qui adottata in toto.
+La valutazione del livello di esposizione alle vibrazioni si basa sul calcolo dell'esposizione giornaliera A (8) espressa come l'accelerazione continua equivalente su 8 ore, calcolata come il piu' alto dei valori quadratici medi delle accelerazioni ponderate in frequenza, determinati sui tre assi ortogonali (1,4.a(base)wx, 1,4.a(base)wy, 1.a(base)wz), per un lavoratore seduto o in piedi), conformemente alla norma ISO 2631-1 (1997) che viene qui adottata in toto.
 
-La valutazione del livello di esposizione puo' essere effettuata sulla base di una stima fondata sulle informazioni relative al livello di emissione delle attrezzature di lavoro utilizzate, fornite dai fabbricanti, e sull'osservazione delle specifiche pratiche di lavoro, oppure attraverso una misurazione. Come elementi di riferimento possono essere utilizzate anche le banche dati dell'ISPESL e delle regioni contenenti i livelli di esposizione professionale alle vibrazioni.
-
-Le linee guida per la valutazione delle vibrazioni dell'ISPESL e delle regioni hanno valore di norma di buona tecnica
+Le linee guida per la valutazione delle vibrazioni dell'ISPESL e delle regioni hanno valore di norma di buona tecnica.
 
 Per quanto riguarda la navigazione marittima, si prendono in considerazione, ai fini della valutazione degli effetti cronici sulla salute, solo le vibrazioni di frequenza superiore a 1 Hz.
 
 2. Misurazione.
 
-Qualora si proceda alla misurazione, i metodi utilizzati possono includere la campionatura, purche' sia rappresentativa dell'esposizione di un lavoratore alle vibrazioni meccaniche considerate. I metodi utilizzati devono essere adeguati alle particolari caratteristiche delle vibrazioni meccaniche da misurare, ai fattori ambientali e alle caratteristiche dell'apparecchio di misurazione. 1 metodi rispondenti a norme di buona tecnica si considerano adeguati a quanto richiesto dal presente punto.
+Qualora si proceda alla misurazione, i metodi utilizzati possono includere la campionatura, purche' sia rappresentativa dell'esposizione di un lavoratore alle vibrazioni meccaniche considerate. I metodi utilizzati devono essere adeguati alle particolari caratteristiche delle vibrazioni meccaniche da misurare, ai fattori ambientali e alle caratteristiche dell'apparecchio di misurazione. I metodi rispondenti a norme di buona tecnica si considerano adeguati a quanto richiesto dal presente punto.
 
 3. Interferenze.
 

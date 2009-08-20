@@ -14,17 +14,15 @@ Si ribadisce come durata e contenuti dei seguenti corsi siano da considerarsi co
 
 Si riporta di seguito una proposta riguardante i corsi di formazione per lavoratori/preposti addetti a lavori in quota.
 
-SOGGETTI FORMATORI, DURATA, INDIRIZZI E REQUISITI MINIMI DEI CORSI DI FORMAZIONE TEORICO-PRATICO PER LAVORATORI E PREPOSTI
+SOGGETTI FORMATORI, DURATA, INDIRIZZI E REQUISITI MINIMI DEI CORSI
+
+DI FORMAZIONE TEORICO-PRATICO PER LAVORATORI E PREPOSTI
 
 ADDETTI AL MONTAGGIO / SMONTAGGIO / TRASFORMAZIONE DI PONTEGGI
 
 (articolo 136 comma 8)
 
-1. INDIVIDUAZIONE DEI SOGGETTI FORMATORI E SISTEMA DI
-
-ACCREDITAMENTO
-
-Sono soggetti formatori del corso di formazione e del corso di aggiornamento:
+1. INDIVIDUAZIONE DEI SOGGETTI FORMATORI E SISTEMA DI ACCREDITAMENTO Sono soggetti formatori del corso di formazione e del corso di aggiornamento:
 
 Regioni e Province Autonome, mediante le strutture tecniche operanti nel settore della prevenzione, e/o mediante strutture della formazione professionale accreditate in conformita' al modello di accreditamento definito in ogni Regione e Provincia Autonoma ai sensi del DM n. 166/01;
 
@@ -44,7 +42,9 @@ Qualora i soggetti indicati nell'accordo intendano avvalersi di soggetti formato
 
 Le docenze verranno effettuate, con riferimento ai diversi argomenti, da personale con esperienza documentata, almeno biennale, sia nel settore della formazione sia nel settore della prevenzione, sicurezza e salute nei luoghi di lavoro e da personale con esperienza professionale pratica, documentata, almeno biennale, nelle tecniche per il montaggio/smontaggio ponteggi.
 
-3. INDIRIZZI E REQUISITI MINIMI DEI CORSI 3.1 ORGANIZZAZIONE
+3. INDIRIZZI E REQUISITI MINIMI DEI CORSI
+
+3.1 ORGANIZZAZIONE
 
 In ordine all'organizzazione dei corsi di formazione, si conviene sui seguenti requisiti:
 
@@ -54,61 +54,43 @@ b) tenuta del registro di presenza dei "formandi" da parte del soggetto che real
 
 c) numero dei partecipanti per ogni corso: massimo 30 unita';
 
-d) per le attivita' pratiche il rapporto istruttore /allievi non deve essere superiore al rapporto di I a 5 (almeno 1 docente ogni 5 allievi); nel caso di solo 5 allievi (o meno di 5) sono richiesti comunque 2 docenti (un docente che si occupa delle attivita' teoriche e un codocente che si occupa delle pratiche);
+d) per le attivita' pratiche il rapporto istruttore /allievi non deve essere superiore al rapporto di 1 a 5 (almeno 1 docente ogni 5 allievi); nel caso di solo 5 allievi (o meno di 5) sono richiesti comunque 2 docenti (un docente che si occupa delle attivita' teoriche e un codocente che si occupa delle pratiche);
 
 e) assenze ammesse: massimo 10% del monte orario complessivo.
 
 3.2. ARTICOLAZIONE DEL PERCORSO FORMATIVO
 
-Il percorso formativo e' finalizzato all'apprendimento di tecniche operative adeguate ad eseguire in condizioni di sicurezza le attivita' di montaggio, smontaggio e trasformazione di ponteggi. Il percorso formativo e' strutturato in tre moduli della durata complessiva di 28 ore piu' una prova di verifica finale:
+Il percorso formativo e' finalizzato all'apprendimento di tecniche operative adeguate ad eseguire in condizioni di sicurezza le attivita' di montaggio, smontaggio e trasformazione di ponteggi.
+
+Il percorso formativo e' strutturato in tre moduli della durata complessiva di 28 ore piu' una prova di verifica finale:
 
 a) Modulo giuridico - normativo della durata di quattro ore.
 
 b) Modulo tecnico della durata di dieci ore
 
-c) Prova di verifica intermedia (questionario a risposta multipla) d) Modulo pratico della durata di quattordici ore
+c) Prova di verifica intermedia (questionario a risposta multipla)
+
+d) Modulo pratico della durata di quattordici ore
 
 e) Prova di verifica finale (prova pratica).
 
 3.3 METODOLOGIA DIDATTICA
 
-Per quanto concerne la metodologia di insegnamento/apprendimento si concorda nel privilegiare le metodologie "attive", che comportano la centralita' dell'allievo nel percorso di apprendimento. A tali fini e' necessario:
+Per quanto concerne la metodologia di insegnamento/apprendimento si concorda nel privilegiare le metodologie "attive", che comportano la centralita' dell'allievo nel percorso di apprendimento.
 
-a) garantire un equilibrio tra lezioni frontali, valorizzazione e confronto delle esperienze in aula, nonche' lavori di gruppo, nel rispetto del monte ore complessivo e di ciascun modulo, laddove possibile con il supporto di materiali anche multimediali;
+A tali fini e' necessario:
+
+a) garantire un equilibrio tra lezioni frontali, valorizzazione e confronto delle esperienze in aula, nonche' lavori di gruppo, nel rispetto del monte ore complessivo e di ciascun modulo, laddove
+
+possibile con il supporto di materiali anche multimediali;
 
 b) favorire metodologie di apprendimento basate sul problem solving, applicate a simulazioni e problemi specifici, con particolare attenzione ai processi di valutazione e comunicazione legati alla prevenzione;
 
 c) prevedere dimostrazioni e prove pratiche, nonche' simulazione di gestione autonoma da parte dell'allievo della pratica in cantiere.
 
-4. PROGRAMMA DEI CORSI
+d) 4. PROGRAMMA DEI CORSI
 
-PONTEGGI - 28 ore
-
-Modulo giuridico - normativo (4 ore) Legislazione generale di sicurezza in materia di prevenzione infortuni - Analisi dei rischi - Norme di buona tecnica e di buone prassi - Statistiche degli
-
-infortuni e delle violazioni delle norme nei cantieri 2 ore
-
-Titolo IV, capo II limitatamente ai "Lavori in quota" e Titolo IV, capo I "Cantieri" 2 ore
-
-Modulo tecnico (10 ore) Piano di montaggio, uso e smontaggio in sicurezza (Pi M.U.S.), autorizzazione ministeriale, disegno
-
-esecutivo, progetto 4 ore
-
-DPI anticaduta: uso, caratteristiche tecniche, manutenzione, durata
-
-e conservazione 2 ore Ancoraggi: tipologie e tecniche 2 ore
-
-Verifiche di sicurezza: primo impianto, periodiche e straordinarie 2 ore
-
-Modulo pratico (14 ore) Montaggio-smontaggio-trasformazione di ponteggio a tubi e giunti (PTG) 4 ore Montaggio-smontaggio-trasformazione di ponteggio a telai
-
-prefabbricati (PTP) 4 ore
-
-Montaggio-smontaggio-trasformazione di ponteggio a montanti e
-
-traversi prefabbricati (PMTP) 4 ore
-
-Elementi di gestione prima emergenza - salvataggio 2 ore
+Parte di provvedimento in formato grafico
 
 5. VALUTAZIONE E CERTIFICAZIONE
 
@@ -138,19 +120,17 @@ L'aggiornamento ha durata minima di 4 ore di cui 3 ore di contenuti tecnico prat
 
 7. REGISTRAZIONE SUL LIBRETTO FORMATIVO DEL CITTADINO
 
-L'attestato di frequenza con verifica dell'apprendimento e la frequenza ai corsi di aggiornamento potranno essere inseriti nella III sezione "Elenco delle certificazioni e attestazioni" del libretto formativo del cittadino, cosi' come definito all'art. 2, comma 1 - lettera i), del d.lgs 10 settembre 2003, n 276, approvato con Decreto del Ministero del Lavoro e delle Politiche Sociali del 10 ottobre 2005.
+L'attestato di frequenza con verifica dell'apprendimento e la frequenza ai corsi di aggiornamento potranno essere inseriti nella III sezione "Elenco delle certificazioni e attestazioni" del libretto formativo del cittadino, cosi' come definito all'art. 2, comma 1 - lettera i), del d.lgs 10 settembre 2003, n. 276, approvato con Decreto del Ministero del Lavoro e delle Politiche Sociali del 10 ottobre 2005, se concretamente disponibile in quanto attivato nel rispetto delle vigenti disposizioni.
 
-SOGGETTI FORMATORI, DURATA, INDIRIZZI E REQUISITI MINIMI DEI CORSI DI FORMAZIONE TEORICO-PRATICO PER LAVORATORI
+SOGGETTI FORMATORI, DURATA, INDIRIZZI E REQUISITI MINIMI DEI CORSI
+
+DI FORMAZIONE TEORICO-PRATICO PER LAVORATORI
 
 ADDETTI AI SISTEMI DI ACCESSO E POSIZIONAMENTO MEDIANTE FUNI
 
 (art. 116, comma 4)
 
-1. INDIVIDUAZIONE DEI SOGGETTI FORMATORI E SISTEMA DI
-
-ACCREDITAMENTO
-
-Soggetti formatori del corso di formazione e del corso di aggiornamento:
+1. INDIVIDUAZIONE DEI SOGGETTI FORMATORI E SISTEMA DI ACCREDITAMENTO Soggetti formatori del corso di formazione e del corso di aggiornamento:
 
 a) Regioni e Province Autonome, mediante le strutture tecniche operanti nel settore della prevenzione, e/o mediante strutture della formazione professionale accreditate in conformita' al modello di accreditamento definito in ogni Regione e Provincia Autonoma ai sensi del DM n. 166/01;
 
@@ -178,11 +158,13 @@ Le docenze verranno effettuate, con riferimento ai diversi argomenti, da persona
 
 Sono destinatari dei corsi:
 
-a) lavoratori adibiti a lavori temporanei in quota con impiego di sistemi di accesso e posizionamento mediante funi;
+a) lavoratori adibiti a lavori temporanei in quota con impiego di
 
-b) operatori con funzione di sorveglianza dei lavori di cui al punto a) come richiesto dal comma 1 lettera e) dell'art. 116;
+sistemi di accesso e posizionamento mediante funi; b)
 
-c) eventuali altre figure interessate (datori di lavoro, lavoratori autonomi, personale di vigilanza ed ispezione ecc.).
+c) operatori con funzione di sorveglianza dei lavori di cui al punto a) come richiesto dal comma 1 lettera e) dell'art. 116; d)
+
+e) eventuali altre figure interessate (datori di lavoro, lavoratori autonomi, personale di vigilanza ed ispezione ecc.). f)
 
 4. INDIRIZZI E REQUISITI MINIMI DEI CORSI
 
@@ -190,13 +172,13 @@ c) eventuali altre figure interessate (datori di lavoro, lavoratori autonomi, pe
 
 In ordine all'organizzazione dei corsi di formazione, si conviene sui seguenti requisiti:
 
-a) individuazione di un responsabile del progetto formativo;
+a) individuazione di un responsabile del progetto formativo; b)
 
-b) tenuta del registro di presenza dei "formandi" da parte del soggetto che realizza il corso;
+c) tenuta del registro di presenza dei "formandi" da parte del
 
-c) numero dei partecipanti per ogni corso: massimo 20 unita'. Per le attivita' pratiche il rapporto istruttore /allievi non deve essere superiore al rapporto di 1 a 4 (almeno 1 docente ogni 4 allievi);
+soggetto che realizza il corso; d)
 
-d) assenze ammesse: massimo 10% del monte orario complessivo.
+e) numero dei partecipanti per ogni corso: massimo 20 unita'. Per le attivita' pratiche il rapporto istruttore /allievi non deve essere superiore al rapporto di 1 a 4 (almeno 1 docente ogni 4 allievi); f) g) assenze ammesse: massimo 10% del monte orario complessivo. h)
 
 4.2. ARTICOLAZIONE DEL PERCORSO FORMATIVO
 
@@ -204,13 +186,19 @@ Il percorso formativo e' finalizzato all'apprendimento di tecniche operative ade
 
 Il percorso formativo e' strutturato in moduli:
 
-\- Modulo base (comune ai due differenti percorsi formativi) propedeutico alla frequenza ai successivi moduli specifici, che da solo non abilita all'esecuzione dell'attivita' lavorativa. I partecipanti devono conseguire l'idoneita' alla prosecuzione del corso, mediante test di accertamento delle conoscenze acquisite. Nel caso di mancata idoneita' si possono attivare azioni individuali di recupero.
+ Modulo base (comune ai due differenti percorsi formativi)
 
-\- Moduli specifici (A - B) differenziati per contenuti, che forniscono le conoscenze tecniche per operare negli specifici settori lavorativi.
+propedeutico alla frequenza ai successivi moduli specifici, che da solo non abilita all'esecuzione dell'attivita' lavorativa. I partecipanti devono conseguire l'idoneita' alla prosecuzione del corso, mediante test di accertamento delle conoscenze acquisite. Nel caso di mancata idoneita' si possono attivare azioni individuali di recupero.
 
-4.3. METODOLOGIA DIDATTICA
+ Moduli specifici (A - B) differenziati per contenuti, che
 
-Per quanto concerne la metodologia di insegnamento/apprendimento si concorda nel privilegiare le metodologie "attive", che comportano la centralita' dell'allievo nel percorso di apprendimento. A tali fini e' necessario:
+forniscono le conoscenze tecniche per operare negli specifici settori lavorativi.
+
+4.3 METODOLOGIA DIDATTICA
+
+Per quanto concerne la metodologia di insegnamento/apprendimento si concorda nel privilegiare le metodologie "attive", che comportano la centralita' dell'allievo nel percorso di apprendimento.
+
+A tali fini e' necessario:
 
 a) garantire un equilibrio tra lezioni frontali, valorizzazione e confronto delle esperienze in aula, nonche' lavori di gruppo, nel rispetto del monte ore complessivo e di ciascun modulo, laddove possibile con il supporto di materiali anche multimediali;
 
@@ -218,93 +206,11 @@ b) favorire metodologie di apprendimento basate sul problem solving, applicate a
 
 c) prevedere dimostrazioni e prove pratiche, nonche' simulazione di gestione autonoma da parte del discente della pratica in cantiere.
 
-Inoltre, data la specificita' della formazione, le prove pratiche e e gli addestramenti dovranno essere effettuati in siti ove possano essere ricreate condizioni operative simili a quelle che si ritrovano sui luoghi di lavoro e che tengano conto della specifica tipologia di corso.
+Inoltre, data la specificita' della formazione, le prove pratiche e gli addestramenti dovranno essere effettuati in siti ove possano essere ricreate condizioni operative simili a quelle che si ritrovano sui luoghi di lavoro e che tengano conto della specifica tipologia di corso.
 
 5. PROGRAMMA DEI CORSI (PER LAVORATORI)
 
-MODULO BASE - TEORICO - PRATICO (comune ai due indirizzi)
-
-Sede di svolgimento: aula (lezioni frontali - presentazione di attrezzature e DPI)
-
-Durata complessiva: 12 ore
-
-Argomenti
-
-Presentazione del corso. Normativa generale in materia di igiene e sicurezza del lavoro con particolare riferimento ai cantieri edili ed ai lavori in quota.
-
-Analisi e valutazione dei rischi piu' ricorrenti nei lavori in quota (rischi ambientali, di caduta dall'alto e sospensione, da uso di attrezzature e sostanze particolari, ecc.).
-
-DPI specifici per lavori su funi (a) imbracature e caschi - b) funi, cordini, fettucce, assorbitori di energia - c) connettori, freni, bloccanti, carrucole riferiti ad accesso, posizionamento e sospensione. Loro idoneita' e compatibilita' con attrezzature e sostanze; manutenzione (verifica giornaliera e periodica, pulizia e stoccaggio, responsabilita').
-
-Classificazione normativa e tecniche di realizzazione degli ancoraggi e dei frazionamenti.
-
-Illustrazione delle piu' frequenti tipologie di lavoro con funi, suddivisione in funzione delle modalita' di accesso e di uscita dalla zona di lavoro.
-
-Tecniche e procedure operative con accesso dall'alto, di calata o discesa su funi e tecniche di accesso dal basso (fattore di caduta).
-
-Rischi e modalita' di protezione delle funi (spigoli, nodi, usura).
-
-Organizzazione del lavoro in squadra, compiti degli operatori e modalita' di comunicazione.
-
-Elementi di primo soccorso e procedure operative di salvataggio: illustrazione del contenuto del kit di recupero e della sua utilizzazione.
-
-MODULO A - SPECIFICO PRATICO Per l'accesso e il lavoro in
-
-sospensione in siti naturali o artificiali
-
-Sede di svolgimento: sito operativo/addestrativi
-
-Durata complessiva: 20 ore
-
-Destinatari: operatori che impiegano sistemi di accesso e
-
-posizionamento mediante funi alle quali sono direttamente sostenuti
-
-Argomenti
-
-Movimento su linee di accesso fisse (superamento dei frazionamenti, salita in sicurezza di scale fisse, tralicci e lungo funi).
-
-Applicazione di tecniche di posizionamento dell'operatore.
-
-Accesso in sicurezza ai luoghi di realizzazione degli ancoraggi
-
-Realizzazione di ancoraggi e frazionamenti su strutture artificiali o su elementi naturali (statici, dinamici, ecc.).
-
-Esecuzione di calate (operatore sospeso al termine della fune) e discese (operatore in movimento sulla fune gia' distesa o portata al seguito), anche con frazionamenti.
-
-Esecuzione di tecniche operative con accesso e uscita situati in alto rispetto alla postazione di lavoro (tecniche di risalita e recupero con paranchi o altre attrezzature specifiche).
-
-Esecuzione di tecniche operative con accesso e uscita situati in basso rispetto alla postazione di lavoro (posizionamento delle funi, frazionamenti, ecc.).
-
-Applicazione di tecniche di sollevamento, posizionamento e calata dei materiali.
-
-Applicazione di tecniche di evacuazione e salvataggio.
-
-MODULO B - SPECIFICO PRATICO
-
-Per l'accesso e l'attivita' lavorativa su alberi
-
-Sede di svolgimento: sito operativo/addestrativi
-
-Durata complessiva: 20 ore
-
-Destinatari: operatori che impiegano sistemi di accesso e
-
-posizionamento mediante funi alle quali sono direttamente sostenuti
-
-Argomenti
-
-Utilizzo delle funi e degli altri sistemi di accesso. Salita e discesa in sicurezza.
-
-Realizzazione degli ancoraggi e di eventuali frazionamenti.
-
-Movimento all'interno della chioma.
-
-Posizionamento in chioma.
-
-Simulazione di svolgimento di attivita' lavorativa con sollevamento dell'attrezzatura di lavoro e applicazione di tecniche di calata del materiale di risulta.
-
-Applicazione di tecniche di evacuazione e salvataggio.
+Parte di provvedimento in formato grafico
 
 6. VALUTAZIONE E CERTIFICAZIONE
 
@@ -330,11 +236,7 @@ I datori di lavoro provvederanno a far effettuare ai lavoratori formati con il c
 
 L'attestato di frequenza con verifica dell'apprendimento e la frequenza ai corsi di aggiornamento potranno essere inseriti nella III sezione "Elenco delle certificazioni e attestazioni" del libretto formativo del cittadino, cosi' come definito all'art. 2, comma 1 - lettera i), del D.Lgs. 10 settembre 2003, n. 276, approvato con Decreto del Ministero del Lavoro e delle Politiche Sociali del 10 ottobre 2005.
 
-MODULO DI FORMAZIONE SPECIFICO TEORICO-PRATICO PER PREPOSTI
-
-CON FUNZIONE DI SORVEGLIANZA DEI LAVORI ADDETTI AI SISTEMI DI
-
-ACCESSO E POSIZIONAMENTO MEDIANTE FUNI
+MODULO DI FORMAZIONE SPECIFICO TEORICO-PRATICO PER PREPOSTI CON FUNZIONE DI SORVEGLIANZA DEI LAVORI ADDETTI AI SISTEMI DI ACCESSO E POSIZIONAMENTO MEDIANTE FUNI
 
 (art. 116 comma 4)
 
@@ -342,25 +244,7 @@ I lavoratori che abbiano frequentato i corsi per operatori all'effettuazione di 
 
 Alla conclusione di esso e' previsto un colloquio finalizzato alla verifica delle capacita' di valutazione, controllo, gestione delle condizioni lavorative e delle possibili situazioni di emergenza, al termine del quale viene rilasciato un giudizio finale di idoneita' con specifico Attestato e annotata la partecipazione al corso sulla Scheda Personale di Formazione.
 
-Sede di svolgimento: aula -> lezioni frontali / sito
-
-operativo/addestrativo -> tecniche e valutazioni ancoraggi
-
-Durata complessiva: 8 ore
-
-Argomenti
-
-Cenni sui criteri di valutazione delle condizioni operative e dei rischi presenti sui luoghi di lavoro.
-
-Cenni su criteri di scelta delle procedure e delle tecniche operative in relazione alle misure di prevenzione e protezione adottabili.
-
-Organizzazione dell'attivita' di squadra anche in relazione a macchine e attrezzature utilizzate ordinariamente e cenni di sicurezza nell'interazione con mezzi d'opera o attivita' di elitrasporto.
-
-Modalita' di scelta e di controllo degli ancoraggi, uso dei DPI e corrette tecniche operative.
-
-Modalita' di verifica dell'idoneita' e buona conservazione (giornaliera e periodica) dei DPI e delle attrezzature e responsabilita'.
-
-Ruolo dell'operatore con funzione di sorveglianza dei lavori nella gestione delle emergenze
+Parte di provvedimento in formato grafico
 
 MODULO DI AGGIORNAMENTO
 

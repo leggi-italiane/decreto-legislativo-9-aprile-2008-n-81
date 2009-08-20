@@ -1,18 +1,18 @@
-## Allegato XXXIV
+## ALLEGATO XXXIV
 
-Requisiti minimi
+REQUISITI MINIMI
 
-Osservazione preliminare
+Osservazione preliminare .
 
 Gli obblighi previsti dal presente allegato si applicano al fine di realizzare gli obiettivi del titolo VII.
 
-I requisiti minimi previsti dal presente allegato si applicano anche
-
-alle attivita' di cui all'articolo 3, comma 7.
+I requisiti minimi previsti dal presente allegato si applicano anche alle attivita' di cui all'articolo 3, comma 7.
 
 1. Attrezzature
 
-a) Osservazione generale. L'utilizzazione in se' dell'attrezzatura non deve essere fonte di rischio per i lavoratori.
+a) Osservazione generale.
+
+L'utilizzazione in se' dell'attrezzatura non deve essere fonte di rischio per i lavoratori.
 
 b) Schermo.
 
@@ -20,7 +20,9 @@ La risoluzione dello schermo deve essere tale da garantire una buona definizione
 
 L'immagine sullo schermo deve essere stabile; esente da farfallamento, tremolio o da altre forme di instabilita'.
 
-La brillanza e/o il contrasto di luminanza tra i caratteri e lo sfondo dello schermo devono essere facilmente regolabili da parte dell'utilizzatore del videoterminale e facilmente adattabili alle condizioni ambientali.
+La brillanza e/o il contrasto di luminanza tra i caratteri e lo sfondo dello schermo devono essere facilmente regolabili da parte dell'utilizzatore del videoterminale e facilmente adattabili alle
+
+condizioni ambientali.
 
 Lo schermo deve essere orientabile ed inclinabile liberamente per adeguarsi facilmente alle esigenze dell'utilizzatore.
 
@@ -84,11 +86,11 @@ Si dovra' tener conto dell'esistenza di finestre, pareti trasparenti o traslucid
 
 Le finestre devono essere munite di un opportuno dispositivo di copertura regolabile per attenuare la luce diurna che illumina il posto di lavoro.
 
-d) Rumore
+c) Rumore
 
 Il rumore emesso dalle attrezzature presenti nel posto di lavoro non deve perturbare l'attenzione e la comunicazione verbale.
 
-f) Radiazioni
+d) Radiazioni
 
 Tutte le radiazioni, eccezion fatta per la parte visibile dello spettro elettromagnetico, devono essere ridotte a livelli trascurabili dal punto di vista della tutela della sicurezza e della salute dei lavoratori
 
@@ -110,6 +112,4 @@ c) il software deve essere strutturato in modo tale da fornire ai lavoratori ind
 
 d) i sistemi devono fornire l'informazione di un formato e ad un ritmo adeguato agli operatori;
 
-e) i principi dell' ergonomia devono essere applicati in particolare all'elaborazione
-
-dell'informazione da parte dell'uomo.
+e) i principi dell'ergonomia devono essere applicati in particolare all'elaborazione dell'informazione da parte dell'uomo.

@@ -8,15 +8,15 @@ REQUISITI GENERALI APPLICABILI A TUTTE LE ATTREZZATURE DI LAVORO
 
 1. Osservazioni di carattere generale
 
-1.1 I requisiti del presente allegato si applicano allorche' esiste, per l'attrezzatura di lavoro considerata, un rischio corrispondente.
-
-1.2 Eventuali disposizioni concernenti l'uso di talune attrezzature di lavoro sono riportate nel presente allegato al fine di consentirne l'impiego sicuro, in relazione ai loro rischi specifici.
+1.1 I requisiti del presente allegato si applicano allorche' esiste, per l'attrezzatura di lavoro considerata, un rischio corrispondente. 1.2 Eventuali disposizioni concernenti l'uso di talune attrezzature di lavoro sono riportate nel presente allegato al fine di consentirne l'impiego sicuro, in relazione ai loro rischi specifici.
 
 2. Sistemi e dispositivi di comando
 
-2.1. I sistemi di comando devono essere sicuri ed essere scelti tenendo conto dei guasti, dei disturbi e delle sollecitazioni prevedibili nell'ambito dell'uso progettato dell'attrezzatura. I dispositivi di comando di un'attrezzatura di lavoro aventi un'incidenza sulla sicurezza devono essere chiaramente visibili, individuabili ed eventualmente contrassegnati in maniera appropriata.
+2.1. I sistemi di comando devono essere sicuri ed essere scelti tenendo conto dei guasti, dei disturbi e delle sollecitazioni prevedibili nell'ambito dell'uso progettato dell'attrezzatura.
 
-I dispositivi di comando devono essere ubicati al di fuori delle zone pericolose, eccettuati, se necessario, taluni dispositivi di comando, quali ad es. gli arresti d emergenza, le consolle di apprendimento dei robot, ecc, e disposti in modo che la loro manovra non possa causare rischi supplementari. Essi non devono comportare rischi derivanti da una manovra accidentale.
+I dispositivi di comando di un'attrezzatura di lavoro aventi un'incidenza sulla sicurezza devono essere chiaramente visibili, individuabili ed eventualmente contrassegnati in maniera appropriata.
+
+I dispositivi di comando devono essere ubicati al di fuori delle zone pericolose, eccettuati, se necessario, taluni dispositivi di comando, quali ad es. gli arresti di emergenza, le consolle di apprendimento dei robot, ecc, e disposti in modo che la loro manovra non possa causare rischi supplementari. Essi non devono comportare rischi derivanti da una manovra accidentale.
 
 Se necessario, dal posto di comando principale l'operatore deve essere in grado di accertarsi dell'assenza di persone nelle zone pericolose. Se cio' non dovesse essere possibile, qualsiasi messa in moto dell'attrezzatura di lavoro deve essere preceduta automaticamente da un segnale d'avvertimento sonoro e/o visivo. La persona esposta deve avere il tempo e/o i mezzi di sottrarsi rapidamente ad eventuali rischi causati dalla messa in moto e/o dall'arresto dell'attrezzatura di lavoro.
 
@@ -25,6 +25,8 @@ I dispositivi di comando devono essere bloccabili, se necessario in rapporto ai 
 I motori soggetti a variazioni di velocita' che possono essere fonte di pericolo devono essere provvisti di regolatore automatico di velocita', tale da impedire che questa superi i limiti prestabiliti.
 
 Il regolatore deve essere munito di un dispositivo che ne segnali il mancato funzionamento.
+
+Quando una scorretta sequenza delle fasi della tensione di alimentazione puo' causare una condizione pericolosa per gli operatori e le persone esposte o un danno all'attrezzatura, deve essere fornita una protezione affinche' sia garantita la corretta sequenza delle fasi di alimentazione.
 
 2.2. La messa in moto di un'attrezzatura deve poter essere effettuata soltanto mediante un'azione volontaria su un organo di comando concepito a tal fine.
 
@@ -82,7 +84,7 @@ a) impedisca di rimuovere o di aprire il riparo quando l'attrezzatura di lavoro 
 
 b) non consenta l'avviamento dell'attrezzatura di lavoro se il riparo non e' nella posizione di chiusura.
 
-6.4. Nei casi previsti nei punti 6.2 e 6.3, quando gli organi lavoratori non protetti o non completamente protetti possono afferrare, trascinare o schiacciare e sono dotati di notevole inerzia, il dispositivo di arresto dell'attrezzatura di lavoro, oltre ad avere l'organo di comando a immediata portata delle mani o di altre parti del corpo del lavoratore, deve comprendere anche un efficace sistema di frenatura che consenta l'arresto nel piu' breve tempo possibile.
+6.4. Nei casi previsti nei punti 6.2 e 6.5, quando gli organi lavoratori non protetti o non completamente protetti possono afferrare, trascinare o schiacciare e sono dotati di notevole inerzia, il dispositivo di arresto dell'attrezzatura di lavoro, oltre ad avere l'organo di comando a immediata portata delle mani o di altre parti del corpo del lavoratore, deve comprendere anche un efficace sistema di frenatura che consenta l'arresto nel piu' breve tempo possibile.
 
 6.5. Quando per effettive esigenze della lavorazione non sia possibile proteggere o segregare in modo completo gli organi lavoratori e le zone di operazione pericolose delle attrezzature di lavoro, la parte di organo lavoratore o di zona di operazione non protetti deve essere limitata al minimo indispensabile richiesto da tali esigenze e devono adottarsi misure per ridurre al minimo il pericolo.
 
@@ -116,8 +118,6 @@ b) non consenta l'avviamento dell'attrezzatura di lavoro se il riparo non e' nel
 
 11.1. Le operazioni di manutenzione devono poter essere effettuate quando l'attrezzatura di lavoro e' ferma. Se cio' non e' possibile, misure di protezione appropriate devono poter essere prese per l'esecuzione di queste operazioni oppure esse devono poter essere effettuate al di fuori delle zone pericolose.
 
-Per ciascuna attrezzatura di lavoro per la quale sia fornito un libretto di manutenzione occorre prevedere l'aggiornamento di questo libretto.
-
 11.2. Ogni attrezzatura di lavoro deve essere munita di dispositivi chiaramente identificabili che consentano di isolarla da ciascuna delle sue fonti di energia.
 
 Il ripristino dell'alimentazione deve essere possibile solo in assenza di pericolo per i lavoratori interessati.
@@ -128,15 +128,13 @@ Il ripristino dell'alimentazione deve essere possibile solo in assenza di perico
 
 12. Incendio ed esplosione
 
-12.1. Tutte le attrezzature di lavoro debbono essere adatte a proteggere i lavoratori contro i rischi d'incendio o di surriscaldamento dell'attrezzatura stessa.
+12.1. Tutte le attrezzature di lavoro debbono essere realizzate in maniera da evitare di sottoporre i lavoratori ai rischi d'incendio o di surriscaldamento dell'attrezzatura stessa.
 
-12.2. Tutte le attrezzature di lavoro devono essere adatte a prevenire i rischi di esplosione dell'attrezzatura stessa e delle sostanze prodotte, usate o depositate nell'attrezzatura di lavoro.
+12.2. Tutte le attrezzature di lavoro devono essere realizzate in maniera da evitare di sottoporre i lavoratori ai rischi di esplosione dell'attrezzatura stessa e delle sostanze prodotte, usate o depositate nell'attrezzatura di lavoro.
 
 PARTE II
 
-PRESCRIZIONI SUPPLEMENTARI APPLICABILI AD ATTREZZATURE
-
-DI LAVORO SPECIFICHE
+PRESCRIZIONI SUPPLEMENTARI APPLICABILI AD ATTREZZATURE DI LAVORO SPECIFICHE
 
 1 Prescrizioni applicabili alle attrezzature in pressione
 
@@ -156,11 +154,11 @@ Nel caso in cui tale bloccaggio non possa essere impedito, dovra' essere presa o
 
 2.4 Le attrezzature di lavoro mobili con lavoratore/i a bordo devono limitare, nelle condizioni di utilizzazione reali, i rischi derivanti da un ribaltamento dell'attrezzatura di lavoro:
 
-\- mediante una struttura di protezione che impedisca all'attrezzatura di ribaltarsi di piu' di un quarto di giro,
+mediante una struttura di protezione che impedisca all'attrezzatura di ribaltarsi di piu' di un quarto di giro,
 
-\- ovvero mediante una struttura che garantisca uno spazio sufficiente attorno al lavoratore o ai lavoratori trasportati a bordo qualora il movimento possa continuare oltre un quarto di giro,
+ovvero mediante una struttura che garantisca uno spazio sufficiente attorno al lavoratore o ai lavoratori trasportati a bordo qualora il movimento possa continuare oltre un quarto di giro,
 
-\- ovvero mediante qualsiasi altro dispositivo di portata equivalente.
+ovvero mediante qualsiasi altro dispositivo di portata equivalente.
 
 Queste strutture di protezione possono essere integrate all'attrezzatura di lavoro.
 
@@ -170,13 +168,15 @@ Se sussiste il pericolo che in caso di ribaltamento, il lavoratore o i lavorator
 
 2.5 I carrelli elevatori su cui prendono posto uno o piu' lavoratori devono essere sistemati o attrezzati in modo da limitarne i rischi di ribaltamento, ad esempio,
 
-\- istallando una cabina per il conducente,
+\- istallando una cabina per il conducente, -
 
-\- mediante una struttura atta ad impedire il ribaltamento del carrello elevatore,
+\- mediante una struttura atta ad impedire il ribaltamento del
 
-\- mediante una struttura concepita in modo tale da lasciare, in caso di ribaltamento del carrello elevatore, uno spazio sufficiente tra il suolo e talune parti del carrello stesso per il lavoratore o i lavoratori a bordo,
+carrello elevatore, -
 
-\- mediante una struttura che trattenga il lavoratore o i lavoratori sul sedile del posto di guida per evitare che, in caso di ribaltamento del carrello elevatore, essi possano essere intrappolati da parti del carrello stesso
+\- mediante una struttura concepita in modo tale da lasciare, in caso di ribaltamento del carrello elevatore, uno spazio sufficiente tra il suolo e talune parti del carrello stesso per il lavoratore o i lavoratori a bordo, -
+
+\- mediante una struttura che trattenga il lavoratore o i lavoratori sul sedile del posto di guida per evitare che, in caso di ribaltamento del carrello elevatore, essi possano essere intrappolati da parti del carrello stesso -
 
 2.6 Le attrezzature di lavoro mobili semoventi il cui spostamento puo' comportare rischi per le persone devono soddisfare le seguenti condizioni:
 
@@ -208,7 +208,9 @@ I conducenti di detti mezzi, alla cessazione del servizio, devono asportare o bl
 
 2.10 I piani inclinati con rotaie devono essere provvisti, all'inizio del percorso in pendenza alla stazione superiore, di dispositivi automatici di sbarramento per impedire la fuga di vagonetti o di convogli liberi.
 
-Alla stazione o al limite inferiore e lungo lo stesso percorso del piano inclinato, in relazione alle condizioni di impianto devono essere predisposte nicchie di rifugio per il personale. Deve essere vietato alle persone di percorrere i piani inclinati durante il funzionamento, a meno che il piano stesso non comprenda ai lati dei binari, passaggi aventi larghezza e sistemazioni tali da permettere il transito pedonale senza pericolo.
+Alla stazione o al limite inferiore e lungo lo stesso percorso del piano inclinato, in relazione alle condizioni di impianto devono essere predisposte nicchie di rifugio per il personale.
+
+Deve essere vietato alle persone di percorrere i piani inclinati durante il funzionamento, a meno che il piano stesso non comprenda ai lati dei binari, passaggi aventi larghezza e sistemazioni tali da permettere il transito pedonale senza pericolo.
 
 2.11 I piani inclinati devono essere provvisti di dispositivo di sicurezza atto a provocare il pronto arresto dei carrelli o dei convogli in caso di rottura o di allentamento degli organi di trazione, quando cio' sia necessario in relazione alla lunghezza, alla pendenza del percorso, alla velocita' di esercizio o ad altre particolari condizioni di impianto, e comunque quando siano usati, anche saltuariamente, per il trasporto delle persone.
 
@@ -228,33 +230,7 @@ In ogni caso, gli organi di trazione e di attacco, come pure i dispositivi di si
 
 3.1.1 Le attrezzature di lavoro adibite al sollevamento di carichi installate stabilmente devono essere costruite in modo da assicurare la solidita' e la stabilita' durante l'uso tenendo in considerazione innanzi tutto i carichi da sollevare e le sollecitazioni che agiscono sui punti di sospensione o di ancoraggio alle strutture.
 
-3.1.2 Per le gru a ponte ed apparecchi assimilabili la freccia massima di deformazione elastica, sotto il carico di prova, deve risultare contenuto nei limiti di seguito indicati:
-
-\- per travi ad anima piena laminate con argani per azionamento meccanico: f ≤ 1/750 luce;
-
-\- per travi ad anima piena, composite, con argani ad azionamento meccanico con velocita' di manovra ≤ 25 m/min: f≤1/750
-
-luce;
-
-\- per travi ad anima piena, composite, con argani ad azionamento meccanico con velocita' di manovra > 25 m/min: f≤1/1000
-
-luce;
-
-\- per travi a struttura reticolare: f≤1/1000 luce.
-
-Nel caso di travi a mensola si considera una luce teorica pari alla lunghezza della mensola; nel caso di travi con aggetto (e simili) si assume come luce teorica la lunghezza complessiva somma dell'aggetto e della distanza tra i due punti di appoggio piu' vicini all'aggetto: la distanza maggiore tra la trave in flessa e la linea retta passante per le due estremita' della trave rappresentera' la freccia da rilevare che dovra' risultare compresa nei limiti precedentemente indicati.
-
-Il carico di prova deve corrispondere a quello dichiarato dal costruttore, per le diverse condizioni di impiego, aumentate del:
-
-\- 25% per le autogru';
-
-\- 20% per le gru a torre ed apparecchi assimilabili;
-
-\- 10% per tutti gli altri apparecchi.
-
-Il carico di prova deve essere staticamente applicato per un tempo di 15 min.
-
-3.1.3 Le macchine adibite al sollevamento di carichi, escluse quelle azionate a mano, devono recare un'indicazione chiaramente visibile del loro carico nominale e, all'occorrenza, una targa di carico indicante il carico nominale di ogni singola configurazione della macchina.
+3.1 3 Le macchine adibite al sollevamento di carichi, escluse quelle azionate a mano, devono recare un'indicazione chiaramente visibile del loro carico nominale e, all'occorrenza, una targa di carico indicante il carico nominale di ogni singola configurazione della macchina.
 
 Gli accessori di sollevamento devono essere marcati in modo da poterne identificare le caratteristiche essenziali ai fini di un'utilizzazione sicura.
 
@@ -270,7 +246,9 @@ b) in modo involontario derivino pericolosamente o precipitino in caduta libera,
 
 c) siano sganciati involontariamente.
 
-3.1.5 I mezzi di sollevamento e di trasporto devono essere provvisti di dispositivi di frenatura atti ad assicurare il pronto arresto e la posizione di fermo del carico e del mezzo e, quando e' necessario ai fini della sicurezza, a consentire la gradualita' dell'arresto. Il presente punto non si applica ai mezzi azionati a mano per i quali, in relazione alle dimensioni, struttura, portata, velocita' e condizioni di uso, la mancanza del freno non costituisca causa di pericolo.
+3.1.5 I mezzi di sollevamento e di trasporto devono essere provvisti di dispositivi di frenatura atti ad assicurare il pronto arresto e la posizione di fermo del carico e del mezzo e, quando e' necessario ai fini della sicurezza, a consentire la gradualita' dell'arresto.
+
+Il presente punto non si applica ai mezzi azionati a mano per i quali, in relazione alle dimensioni, struttura, portata, velocita' e condizioni di uso, la mancanza del freno non costituisca causa di pericolo.
 
 3.1.6 Nei casi in cui l'interruzione dell'energia di azionamento puo' comportare pericoli per le persone, i mezzi di sollevamento devono essere provvisti di dispositivi che provochino l'arresto automatico sia del mezzo che del carico.
 
@@ -286,13 +264,13 @@ b) la fuoruscita delle funi o catene dalla sede dei tamburi e delle pulegge dura
 
 Sono esclusi dall'applicazione della disposizione di cui alla lettera a) i piccoli apparecchi per i quali in relazione alle loro dimensioni, potenza, velocita' e condizioni di uso, la mancanza dei dispositivi di arresto automatico di fine corsa non costituisca causa di pericolo.
 
-3.1.9 I tamburi e le pulegge degli apparecchi ed impianti indicati al punto 2.1.8 devono avere le sedi delle funi e delle catene atte, per dimensioni e profilo, a permettere il libero e normale avvolgimento delle stesse funi o catene in modo da evitare accavallamenti o sollecitazioni anormali.
+3.1.9 I tamburi e le pulegge degli apparecchi ed impianti indicati al punto 3.1.8 devono avere le sedi delle funi e delle catene atte, per dimensioni e profilo, a permettere il libero e normale avvolgimento delle stesse funi o catene in modo da evitare accavallamenti o sollecitazioni anormali.
 
-Quando per particolari esigenze vengono usati tamburi o pulegge in condizioni diverse da quelle previste dal comma precedente, devono essere impiegate funi o catene aventi dimensioni e resistenza adeguate alla maggiore sollecitazione a cui possono essere sottoposte 3.1.10 I tamburi e le pulegge motrici degli apparecchi ed impianti indicati nel punto 2.7 sui quali si avvolgono funi metalliche, salvo quanto previsto da disposizioni speciali, devono avere un diametro non inferiore a 25 volte il diametro delle funi ed a 300 volte il diametro dei fili elementari di queste. Per le pulegge di rinvio il diametro non deve essere inferiore rispettivamente a 20 e a 250 volte.
+Quando per particolari esigenze vengono usati tamburi o pulegge in condizioni diverse da quelle previste dal comma precedente, devono essere impiegate funi o catene aventi dimensioni e resistenza adeguate alla maggiore sollecitazione a cui possono essere sottoposte 3.1.10 I tamburi e le pulegge motrici degli apparecchi ed impianti indicati nel punto 3.1.8. sui quali si avvolgono funi metalliche, salvo quanto previsto da disposizioni speciali, devono avere un diametro non inferiore a 25 volte il diametro delle funi ed a 300 volte il diametro dei fili elementari di queste. Per le pulegge di rinvio il diametro non deve essere inferiore rispettivamente a 20 e a 250 volte.
 
 3.1.11 Le funi e le catene degli impianti e degli apparecchi di sollevamento e di trazione, salvo quanto previsto al riguardo dai regolamenti speciali, devono avere, in rapporto alla portata e allo sforzo massimo ammissibile, un coefficiente di sicurezza di almeno 6 per le funi metalliche, 10 per le funi composte di fibre e 5 per le catene.
 
-3.1.12 Gli attacchi delle funi e delle catene devono essere eseguiti in modo da evitare sollecitazioni pericolose, nonche' impiglianti o accavallamenti.
+3.1.12 Gli attacchi delle funi e delle catene devono essere eseguiti in modo da evitare sollecitazioni pericolose, nonche' impigliamenti o accavallamenti.
 
 Le estremita' libere delle funi, sia metalliche, sia composte di fibre, devono essere provviste di piombatura o legatura o morsettatura, allo scopo di impedire lo scioglimento dei trefoli e dei fili elementari.
 
@@ -308,7 +286,7 @@ c) permettere la perfetta visibilita' di tutta la zona di azione del mezzo.
 
 Gli stessi organi devono essere conformati, protetti o disposti in modo da impedire la messa in moto accidentale.
 
-3.1.16 Le modalita' di impiego degli apparecchi di sollevamento e di trasporto ed i segnali prestabiliti per l'esecuzione delle manovre devono essere richiamati mediante avvisi chiaramente leggibili.
+3.1.15 Le modalita' di impiego degli apparecchi di sollevamento e di trasporto ed i segnali prestabiliti per l'esecuzione delle manovre devono essere richiamati mediante avvisi chiaramente leggibili.
 
 3.2 Gru, argani, paranchi e simili
 
@@ -318,17 +296,19 @@ Detti piani devono avere una larghezza di almeno 60 centimetri oltre la sagoma d
 
 3.2.2 Le gru a ponte, le gru a portale e gli altri mezzi di sollevamento-trasporto, scorrenti su rotaie devono essere provvisti alle estremita' di corsa, sia dei ponti che dei loro carrelli, di tamponi di arresto o respingenti adeguati per resistenza ed azione ammortizzante alla velocita' ed alla massa del mezzo mobile ed aventi altezza non inferiore ai 6/10 del diametro delle ruote.
 
-3.2.3 Gli apparecchi di sollevamento-trasporto scorrenti su rotaie, oltre ai mezzi di arresto indicati nel punto 2.16, devono essere provvisti di dispositivo agente sull'apparato motore per l'arresto automatico del carro alle estremita' della sua corsa.
+3.2.3 Gli apparecchi di sollevamento-trasporto scorrenti su rotaie, oltre ai mezzi di arresto indicati nel punto 3.2.2, devono essere provvisti di dispositivo agente sull'apparato motore per l'arresto automatico del carro alle estremita' della sua corsa.
 
 3.2.4 Gli elevatori azionati a motore devono essere costruiti in modo da funzionare a motore innestato anche nella discesa
 
-3.3 Prescrizioni specifiche per attrezzature destinate ad essere usare durante l'esecuzione di lavori di costruzione, manutenzione, riparazione e demolizione di opere fisse, permanenti o temporanee, in muratura, in cemento armato, in metallo, in legno e in altri materiali, comprese le linee e gli impianti elettrici, le opere stradali, ferroviarie, idrauliche, marittime, idroelettriche, di bonifica, sistemazione forestale e di sterro.
+3.3 Prescrizioni specifiche per attrezzature destinate ad essere usate durante l'esecuzione di lavori di costruzione, manutenzione, riparazione e demolizione di opere fisse, permanenti o temporanee, in muratura, in cemento armato, in metallo, in legno e in altri materiali, comprese le linee e gli impianti elettrici, le opere stradali, ferroviarie, idrauliche, marittime, idroelettriche, di bonifica, sistemazione forestale e di sterro.
 
 3.3.1 Elevatori montati su impalcature di ponteggi
 
 I montanti delle impalcature, quando gli apparecchi di sollevamento vengono fissati direttamente ad essi, devono essere rafforzati e controventati in modo da ottenere una solidita' adeguata alle maggiori sollecitazioni a cui sono sottoposti.
 
-Nei ponti metallici i montanti, su cui sono applicati direttamente gli elevatori, devono essere di numero ampiamente sufficiente ed in ogni caso non minore di due. I bracci girevoli portanti le carrucole ed eventualmente gli argani degli elevatori devono essere assicurati ai montanti mediante staffe con bulloni a vite muniti di dado e controdado; analogamente deve essere provveduto per le carrucole di rinvio delle funi ai piedi dei montanti quando gli argani sono installati a terra.
+Nei ponti metallici i montanti, su cui sono applicati direttamente gli elevatori, devono essere di numero ampiamente sufficiente ed in ogni caso non minore di due.
+
+I bracci girevoli portanti le carrucole ed eventualmente gli argani degli elevatori devono essere assicurati ai montanti mediante staffe con bulloni a vite muniti di dado e controdado; analogamente deve essere provveduto per le carrucole di rinvio delle funi ai piedi dei montanti quando gli argani sono installati a terra.
 
 Gli argani installati a terra, oltre ad essere saldamente ancorati, devono essere disposti in modo che la fune si svolga dalla parte inferiore del tamburo.
 
@@ -348,11 +328,13 @@ I binari debbono essere posati in modo da lasciare un franco libero di almeno 70
 
 Le passerelle o le andatoie destinate al transito dei veicoli devono lasciare un uguale franco, avere il piano di posa dei binari costituito da tavole accostate ed essere provviste di normali parapetti nonche' di tavole fermapiede.
 
-Nelle passerelle od andatoie lunghe, qualora il franco sia limitato ad un sol lato, devono essere realizzate delle piazzole di rifugio ad opportuni intervalli lungo l'altro lato. Deve essere vietato ai lavoratori salire sui vagonetti spinti a mano.
+Nelle passerelle od andatoie lunghe, qualora il franco sia limitato ad un sol lato, devono essere realizzate delle piazzole di rifugio ad opportuni intervalli lungo l'altro lato.
 
-3.3.4 - Pendenza dei binari - E' fatto divieto di disporre in pendenza il binario adducente alle scariche delle materie scavate o demolite.
+Deve essere vietato ai lavoratori salire sui vagonetti spinti a mano. 3.3.4 - Pendenza dei binari - E' fatto divieto di disporre in pendenza il binario adducente alle scariche delle materie scavate o demolite.
 
-Quando per esigenze tecniche o per condizioni topografiche non sia possibile evitare la posa del binario in pendenza, l'ultimo tratto deve essere in contropendenza. Alle estremita' del binario deve essere disposto un arresto di sicuro affidamento per la trattenuta del vagonetto.
+Quando per esigenze tecniche o per condizioni topografiche non sia possibile evitare la posa del binario in pendenza, l'ultimo tratto deve essere in contropendenza.
+
+Alle estremita' del binario deve essere disposto un arresto di sicuro affidamento per la trattenuta del vagonetto.
 
 3.3.5 - Transito e attraversamento sui piani inclinati - E' vietato il transito lungo i tratti di binario in pendenza quando i vagonetti sono in movimento.
 
@@ -374,8 +356,6 @@ Quando si renda necessario un attraversamento, davanti a ciascuno sbocco e paral
 
 3.4.6. Le aperture di carico dei piani inclinati (scivoli) devono essere circondate da parapetti alti almeno un metro, ad eccezione del tratto strettamente necessario per l'introduzione del carico, purche' il ciglio superiore di inizio del piano inclinato si trovi ad una altezza di almeno cm. 50 dal piano del pavimento. Gli stessi piani devono essere provvisti di difese laterali per evitare la fuoruscita del carico in movimento e di difese frontali terminali per evitare la caduta del carico.
 
-3.4.7 Lo spazio sottostante ai trasportatori orizzontali o inclinati deve essere reso inaccessibile, quando la natura del materiale trasportato ed il tipo del trasportatore possono costituire pericoli per caduta di materiali o per rottura degli organi di sospensione, a meno che non siano adottate altre misure contro detti pericoli.
-
 4 Prescrizioni applicabili alle attrezzature di lavoro adibite al sollevamento di persone e di persone e cose.
 
 4.1 Le macchine per il sollevamento o lo spostamento di persone devono essere di natura tale:
@@ -394,7 +374,15 @@ Qualora, per ragioni inerenti al cantiere e al dislivello da superare, i rischi 
 
 4.2.1 I ponti su ruote devono avere base ampia in modo da resistere, con largo margine di sicurezza, ai carichi ed alle oscillazioni cui possono essere sottoposti durante gli spostamenti o per colpi di vento e in modo che non possano essere ribaltati.
 
-Il piano di scorrimento delle ruote deve risultare livellato; il carico del ponte sul terreno deve essere opportunamente ripartito con tavoloni o altro mezzo equivalente. Le ruote del ponte in opera devono essere saldamente bloccate con cunei dalle due parti. I ponti su ruote devono essere ancorati alla costruzione almeno ogni due piani. La verticalita' dei ponti su ruote deve essere controllata con livello o con pendolino. I ponti sviluppabili devono essere usati esclusivamente per l'altezza per cui sono costruiti, senza aggiunte di sovrastrutture.
+Il piano di scorrimento delle ruote deve risultare livellato; il carico del ponte sul terreno deve essere opportunamente ripartito con tavoloni o altro mezzo equivalente.
+
+Le ruote del ponte in opera devono essere saldamente bloccate con cunei dalle due parti.
+
+I ponti su ruote devono essere ancorati alla costruzione almeno ogni due piani.
+
+La verticalita' dei ponti su ruote deve essere controllata con livello o con pendolino.
+
+I ponti sviluppabili devono essere usati esclusivamente per l'altezza per cui sono costruiti, senza aggiunte di sovrastrutture.
 
 I ponti, esclusi quelli usati nei lavori per le linee elettriche di contatto, non devono essere spostati quando su di essi si trovano lavoratori o sovraccarichi.
 
@@ -424,9 +412,11 @@ Essi non devono avere larghezza superiore a m. 1.
 
 Detti ponti, sui quali non e' consentita la contemporanea presenza di piu' di due persone, devono essere usati soltanto per lavori di rifinitura, di manutenzione, o altri lavori di limitata entita'.
 
-I ponti pesanti che hanno quattro funi di sospensione per ogni unita' (ponte singolo) e quattro argani di manovra non devono avere larghezze maggiori di metri 1,50. Detti ponti possono essere collegati e formare ponti continui purche' le unita' di ponte siano allo stesso livello.
+I ponti pesanti che hanno quattro funi di sospensione per ogni unita' (ponte singolo) e quattro argani di manovra non devono avere larghezze maggiori di metri 1,50.
 
-Su ciascuna unita' di ponti pesanti non e' consentita la contemporanea presenza di persone in numero superiore a quello indicato nelle targhette prescritte dal successivo art. 42.
+Detti ponti possono essere collegati e formare ponti continui purche' le unita' di ponte siano allo stesso livello.
+
+Su ciascuna unita' di ponti pesanti non e' consentita la contemporanea presenza di persone in numero superiore a quello indicato nelle targhette prescritte dal successivo punto 4.4.4.
 
 Gli argani di ogni unita' di ponte devono essere dello stesso tipo e della stessa portata.
 
@@ -434,11 +424,13 @@ Gli argani di ogni unita' di ponte devono essere dello stesso tipo e della stess
 
 I due telai devono essere montati con distanza di non piu' di tre metri; i correnti devono avere un franco a sbalzo, oltre ciascun telaio, di 50 centimetri e devono essere muniti di sicuro sistema di trattenuta contro il pericolo di sfilamento dai telai.
 
-Il piano di calpestio deve essere costituito da tavole di spessore non inferiore a 4 centimetri, bene accostate fra loro ed assicurate contro eventuali spostamenti. Il legname impiegato nel ponte deve essere a fibre longitudinali dirette e parallele, privo di nodi. Gli elementi in legno possono essere sostituiti da elementi metallici di resistenza non minore.
+Il piano di calpestio deve essere costituito da tavole di spessore non inferiore a 4 centimetri, bene accostate fra loro ed assicurate contro eventuali spostamenti. Il legname impiegato nel ponte deve essere a fibre longitudinali dirette e parallele, privo di nodi.
+
+Gli elementi in legno possono essere sostituiti da elementi metallici di resistenza non minore.
 
 Il collegamento di piu' unita' di ponti pesanti deve essere effettuato rendendo direttamente connesse fra di loro le unita' contigue, senza inserzione di passerelle tra l'una e l'altra.
 
-I bulloni usati nel montaggio devono essere assicurati con rondelle elastiche e con controdadi.
+I bulloni usati nel montaggio devono essere assicurati con rondelle elastiche e con contro-dadi.
 
 4.4.3 Sui lati prospicienti il vuoto, il ponte deve essere munito di normali parapetti e tavola fermapiede. Il corrente superiore del parapetto esterno dei ponti leggeri deve essere formato con tubo di ferro di 4 centimetri di diametro; gli altri correnti possono essere di legno; le distanze libere verticali fra la tavola fermapiede ed il corrente intermedio e tra questo ed il superiore non devono essere maggiori di 30 centimetri.
 
@@ -458,7 +450,7 @@ Le parti dell'argano, soggette a sollecitazioni dinamiche, devono avere un grado
 
 Su ciascun argano deve essere fissata in posizione visibile una targhetta metallica indicante il carico massimo utile ed il numero delle persone ammissibili riferite all'argano stesso. La targhetta deve anche indicare la casa costruttrice, l'anno di costruzione ed il numero di matricola.
 
-4.4.5 Le funi devono essere di tipo flessibile, formate con fili di acciaio al crogiuolo, con un carico di rottura non minore di 120 e non maggiore di 160 kg. per mm2 e devono essere calcolate per un coefficiente di sicurezza non minore di 10.
+4.4.5 Le funi devono essere di tipo flessibile, formate con fili di acciaio al crogiuolo, con un carico di rottura non minore di 120 e non maggiore di 160 kg. per mm² e devono essere calcolate per un coefficiente di sicurezza non minore di 10.
 
 Le funi ed i fili elementari devono essere protetti contro gli agenti corrosivi esterni mediante ingrassatura.
 
@@ -516,17 +508,17 @@ Dette porte devono essere costituite da pareti cieche o da griglie o traforati m
 
 Sono ammesse porte del tipo flessibile, purche' tra le aste costituenti le porte stesse non si abbiano luci di larghezza superiore a 12 millimetri.
 
-4.5.2 Porte di accesso al vano.
+4.5.3 Porte di accesso al vano.
 
-Le porte di accesso al vano di cui all'articolo precedente devono essere munite di un dispositivo che ne impedisca l'apertura, quando la cabina non si trova al piano corrispondente, e che non consenta il movimento della cabina se tutte le porte non sono chiuse.
+Le porte di accesso al vano di cui al punto precedente devono essere munite di un dispositivo che ne impedisca l'apertura, quando la cabina non si trova al piano corrispondente, e che non consenta il movimento della cabina se tutte le porte non sono chiuse.
 
 Il dispositivo di cui al precedente comma non e' richiesto per i montacarichi azionati a mano, a condizione che siano adottate altre idonee misure di sicurezza.
 
-4.5.3 Installazioni particolari.
+4.5.4 Installazioni particolari.
 
 Le protezioni ed i dispositivi di cui ai punti 4.5.1, 4.5.2 e 4.5.3, non sono richiesti quando la corsa della cabina o della piattaforma non supera i m.2 e l'insieme dell'impianto non presenta pericoli di schiacciamento, di cesoiamento o di caduta nel vano.
 
-4.5.4 Pareti e porte della cabina.
+4.5.5 Pareti e porte della cabina.
 
 Le cabine degli ascensori e dei montacarichi per trasporto di cose accompagnate da persone devono avere pareti di altezza non minore di m.1,80 e porte apribili verso l'interno od a scorrimento lungo le pareti di altezza non minore a m. 1,80.
 
@@ -538,41 +530,39 @@ Le porte o le chiusure di cui ai comma precedenti possono essere omesse quando i
 
 Per i montacarichi per il trasporto di sole cose e' sufficiente che le cabine o piattaforme abbiano chiusure o dispositivi atti ad impedire la fuoriuscita o la sporgenza del carico.
 
-4.5.5 Spazi liberi al fondo ed alla sommita' del vano.
+4.5.6 Spazi liberi al fondo ed alla sommita' del vano.
 
-Quando il vano di corsa degli ascensori e dei montacarichi supera m2 0,25 di sezione deve esistere uno spazio libero di almeno 50 centimetri di altezza tra il fondo del vano stesso e la parte piu' sporgente sottostante alla cabina. Arresti fissi devono essere predisposti al fine di garantire che, in ogni caso, la cabina non scenda al di sotto di tale limite.
+Quando il vano di corsa degli ascensori e dei montacarichi supera m² 0,25 di sezione deve esistere uno spazio libero di almeno 50 centimetri di altezza tra il fondo del vano stesso e la parte piu' sporgente sottostante alla cabina. Arresti fissi devono essere predisposti al fine di garantire che, in ogni caso, la cabina non scenda al di sotto di tale limite.
 
 Uno spazio libero minimo pure dell'altezza di cm.50, deve essere garantito, con mezzi analoghi, al disopra del tetto della cabina nel suo piu' alto livello di corsa.
 
-4.5.6 Posizione dei comandi.
+4.5.7 Posizione dei comandi.
 
 I montacarichi per trasporto di sole merci devono avere i comandi di manovra posti all'esterno del vano di corsa ed in posizione tale da non poter essere azionati da persona che si trovi in cabina.
 
-4.5.7 Apparecchi paracadute.
+4.5. 8 Apparecchi paracadute.
 
 Gli ascensori ed i montacarichi per trasporto cose accompagnate da persone ed i montacarichi per trasporto di sole cose con cabina accessibile per le operazioni di carico e scarico, nonche' i montacarichi con cabina non accessibile per le operazioni di carico e scarico purche' di portata non inferiore ai 100 chilogrammi, quando la cabina sia sospesa a funi od a catene e quando la corsa della stessa sia superiore a m. 4, devono essere provvisti di un apparecchio paracadute atto ad impedire la caduta della cabina in caso di rottura delle funi o delle catene di sospensione.
 
-Per montacarichi con cabina non accessibile l'apparecchio paracadute non e' richiesto quando, in relazione alle condizioni dell'impianto, l'eventuale caduta della cabina non presenta pericoli per le persone.
-
-4.5.8 Arresti automatici di fine corsa.
+Per montacarichi con cabina non accessibile l'apparecchio paracadute non e' richiesto quando, in relazione alle condizioni dell'impianto, l'eventuale caduta della cabina non presenta pericoli per le persone. 4.5.9 Arresti automatici di fine corsa.
 
 Gli ascensori e montacarichi di qualsiasi tipo, esclusi quelli azionati a mano, devono essere provvisti di un dispositivo per l'arresto automatico dell'apparato motore o del movimento agli estremi inferiore e superiore della corsa.
 
-4.5.9 Divieto di discesa libera per apparecchi azionati a motore.
+4.5.10 Divieto di discesa libera per apparecchi azionati a motore.
 
 Negli ascensori e montacarichi azionati a motore anche il movimento di discesa deve avvenire a motore inserito.
 
-4.5.10 Carico e scarico dei montacarichi a gravita'.
+4.5.11 Carico e scarico dei montacarichi a gravita'.
 
 Le cabine o piattaforme dei montacarichi a gravita' accessibili ai piani devono essere munite di dispositivi che ne assicurino il bloccaggio durante le operazioni di carico.
 
-4.5.11 Regolazione della velocita' dei montacarichi.
+4.5.12 Regolazione della velocita' dei montacarichi.
 
 I montacarichi azionati a mano e quelli a gravita' devono essere provvisti di un dispositivo di frenatura o di regolazione che impedisca che la cabina o piattaforma possa assumere velocita' pericolosa.
 
-4.5.12 Ascensori da cantiere a pignone e cremagliera
+4.5.13 Ascensori da cantiere a pignone e cremagliera
 
-Ferma restando la previsione di cui al comma 3 dell'art. II, si considerano conformi alle disposizioni della presente sezione gli ascensori da cantiere a pignone e cremagliera realizzati secondo le prescrizioni di cui alle pertinenti norme tecniche ovvero della linea guida 'spesi "Trasporto di persone e materiali fra piani definiti in cantieri temporanei"
+Ferma restando la previsione di cui al comma 3 dell'art. II, si considerano conformi alle disposizioni della presente sezione gli ascensori da cantiere a pignone e cremagliera realizzati secondo le prescrizioni di cui alle pertinenti norme tecniche ovvero della linea guida Ispesl "Trasporto di persone e materiali fra piani definiti in cantieri temporanei"
 
 5 Prescrizioni applicabili a determinate attrezzature di lavoro
 
@@ -584,7 +574,7 @@ Le macchine molatrici a velocita' variabile devono essere provviste di un dispos
 
 5.1.2
 
-Le mole a disco normale devono essere montate sul mandrino per mezzo di flange di fissaggio, di acciaio o di altro materiale metallico uguale fra loro e non inferiore ad 1\\3 del diametro della mola, salvo quanto disposto al punto 4.1.4. L'aggiustaggio tra dette flange e la mola deve avvenire secondo una zona anulare periferica di adeguata larghezza e mediante interposizione di una guarnizione di materiale comprimibile quale cuoio, cartone, feltro.
+Le mole a disco normale devono essere montate sul mandrino per mezzo di flange di fissaggio, di acciaio o di altro materiale metallico uguale fra loro e non inferiore ad 1\\3 del diametro della mola, salvo quanto disposto al punto 5.1.4. L'aggiustaggio tra dette flange e la mola deve avvenire secondo una zona anulare periferica di adeguata larghezza e mediante interposizione di una guarnizione di materiale comprimibile quale cuoio, cartone, feltro.
 
 Le mole ad anello, a tazza, a scodella, a coltello ed a sagome speciali in genere, devono essere montate mediante flange, piastre, ghiere o altri idonei mezzi, in modo da conseguire la maggiore possibile sicurezza contro i pericoli di spostamento e di rottura della mola in moto.
 
@@ -618,7 +608,9 @@ Le mole abrasive artificiali che sono usate promiscuamente da piu' lavoratori pe
 
 2. Quando dette mole sono montate con flange di diametro inferiore ai 5/10 di quello della mola e quando la velocita' periferica supera i 10 metri al minuto secondo, esse devono essere provviste di solide protezioni metalliche, esclusa la ghisa comune, atte a trattenere i pezzi della mola in caso di rottura.
 
-5.1.8 Sulla incastellatura o in prossimita' delle macchine molatrici deve essere esposto, a cura dell'utente della macchina, un cartello indicante il diametro massimo della mola che puo' essere montata in relazione al tipo di impasto ed al numero dei giri del relativo albero.
+5.1.8
+
+Sulla incastellatura o in prossimita' delle macchine molatrici deve essere esposto, a cura dell'utente della macchina, un cartello indicante il diametro massimo della mola che puo' essere montata in relazione al tipo di impasto ed al numero dei giri del relativo albero.
 
 5.1.9
 
@@ -682,11 +674,11 @@ Le macchine di fucinatura e di stampaggio per urto, quali magli, berte e simili,
 
 5.4.5
 
-1. Le seghe a nastro per metalli devono essere protette conformemente a quanto disposto al punto 4.5.2.
+1. Le seghe a nastro per metalli devono essere protette conformemente a quanto disposto al punto 5.5.2, punto 2.
 
 5.4.6
 
-1. Le seghe circolari a caldo devono essere munite di cuffia di protezione in lamiera dello spessore di almeno 3 centimetri per arrestare le proiezioni di parti incandescenti.
+1. Le seghe circolari a caldo devono essere munite di cuffia di protezione in lamiera dello spessore di almeno 3 millimetri per arrestare le proiezioni di parti incandescenti.
 
 5.5 Macchine utensili per legno e materiali affini
 
@@ -718,7 +710,7 @@ Le seghe circolari a pendolo, a bilanciere e simili devono essere provviste di c
 
 Le seghe circolari a pendolo e simili devono essere inoltre provviste di un dispositivo di sicurezza atto ad impedire che la lama possa uscire fuori dal banco dalla parte del lavoratore in caso di rottura dell'organo tirante.
 
-5.5.6
+5.5.5
 
 Le pialle a filo devono avere il portalame di forma cilindrica e provvisto di scanalature di larghezza non superiore a 12 millimetri per l'eliminazione dei trucioli.
 
@@ -726,11 +718,11 @@ La distanza fra i bordi dell'apertura del banco di lavoro e il filo tagliente de
 
 Le pialle a filo devono inoltre essere provviste di un riparo registrabile a mano o di altro idoneo dispositivo per la copertura del portalame o almeno del tratto di questo eccedente la zona di lavorazione in relazione alle dimensioni ed alla forma del materiale da piallare.
 
-5.5.7
+5.5.6
 
 Le pialle a spessore devono essere munite di un dispositivo atto ad impedire il rifiuto del pezzo o dei pezzi in lavorazione.
 
-5.5.8
+5.5.7
 
 Le fresatrici da legno devono essere provviste di mezzi di protezione atti ad evitare che le mani del lavoratore possano venire accidentalmente in contatto con l'utensile. Tali mezzi debbono essere adatti alle singole lavorazioni ed applicati sia nei lavori con guida che in quelli senza guida.
 
@@ -750,15 +742,15 @@ c) apparecchi scansamano comandati automaticamente dagli organi mobili della mac
 
 d) dispositivi che impediscano la discesa del punzone quando le mani o altre parti del corpo dei lavoratori si trovino in posizione di pericolo.
 
-3. I dispositivi di sicurezza consistenti nel comando obbligato della macchina per mezzo di due organi da manovrarsi contemporaneamente con ambo le mani, possono essere ritenuti sufficienti soltanto nel caso che alla macchina sia addetto un solo lavoratore. I suddetti ripari e dispositivi di sicurezza possono essere omessi quando la macchina sia provvista di apparecchi automatici o semi automatici di alimentazione.
+I dispositivi di sicurezza consistenti nel comando obbligato della macchina per mezzo di due organi da manovrarsi contemporaneamente con ambo le mani, possono essere ritenuti sufficienti soltanto nel caso che alla macchina sia addetto un solo lavoratore. I suddetti ripari e dispositivi di sicurezza possono essere omessi quando la macchina sia provvista di apparecchi automatici o semi automatici di alimentazione.
 
 5.6.2
 
-Nei lavori di meccanica minuta con macchine di piccole dimensioni, qualora l'applicazione di uno dei dispositivi indicati al punto 4.6.1 o di altri dispositivi di sicurezza non risulti praticamente possibile, i lavoratori, per le operazione di collocamento e ritiro dei pezzi in lavorazione, debbono essere forniti e fare uso di adatti attrezzi di lunghezza sufficiente a mantenere le mani fuori della zona di pericolo.
+Nei lavori di meccanica minuta con macchine di piccole dimensioni, qualora l'applicazione di uno dei dispositivi indicati al punto 5.6.1 o di altri dispositivi di sicurezza non risulti praticamente possibile, i lavoratori, per le operazione di collocamento e ritiro dei pezzi in lavorazione, debbono essere forniti e fare uso di adatti attrezzi di lunghezza sufficiente a mantenere le mani fuori della zona di pericolo.
 
 5.6.3
 
-L'applicazione di ripari o dispositivi di sicurezza, in conformita' a quanto stabilisce il punto 5.6.1, puo' essere omessa per le presse o macchine simili mosse direttamente dalla persona che le usa, senza intervento diretto indiretto di motori nonche' per le presse comunque azionate a movimento lento, purche' le eventuali condizioni di pericolo siano eliminate mediante altri dispositivi o accorgimenti.
+L'applicazione di ripari o dispositivi di sicurezza, in conformita' a quanto stabilisce il punto 5.6.1, puo' essere omessa per le presse o macchine simili mosse direttamente dalla persona che le usa, senza intervento diretto o indiretto di motori nonche' per le presse comunque azionate a movimento lento, purche' le eventuali condizioni di pericolo siano eliminate mediante altri dispositivi o accorgimenti.
 
 5.6.4
 
@@ -820,7 +812,9 @@ Qualora, in relazione al particolare uso della macchina, non sia tecnicamente po
 
 5.9.1 Nelle macchine con cilindri lavoratori e alimentatori accoppiati e sovrapposti, o a cilindro contrapposto a superficie piana fissa o mobile, quali laminatoi, rullatrici, calandre, molini a cilindri, raffinatrici, macchine tipografiche a cilindri e simili, la zona di imbocco, qualora non sia inaccessibile, deve essere efficacemente protetta per tutta la sua estensione, con riparo per impedire la presa e il trascinamento delle mani o di altre parti del corpo del lavoratore.
 
-Qualora per esigenze della lavorazione non sia possibile proteggere la zona di imbocco, le macchine di cui al primo comma debbono essere provviste di un dispositivo che, in caso di pericolo, permetta, mediante agevole manovra, di conseguire il rapido arresto dei cilindri. Inoltre, per quanto necessario ai fini della sicurezza e tecnicamente possibile, il lavoratore deve essere fornito e fare uso di appropriati attrezzi che gli consentano di eseguire le operazioni senza avvicinare le mani alla zona pericolosa.
+Qualora per esigenze della lavorazione non sia possibile proteggere la zona di imbocco, le macchine di cui al primo comma debbono essere provviste di un dispositivo che, in caso di pericolo, permetta, mediante agevole manovra, di conseguire il rapido arresto dei cilindri.
+
+Inoltre, per quanto necessario ai fini della sicurezza e tecnicamente possibile, il lavoratore deve essere fornito e fare uso di appropriati attrezzi che gli consentano di eseguire le operazioni senza avvicinare le mani alla zona pericolosa.
 
 Le disposizioni del presente punto non si applicano nei casi in cui, in relazione alla potenza, alla velocita', alle caratteristiche ed alle dimensioni delle macchine, sia da escludersi il pericolo previsto dal primo comma.
 
@@ -834,9 +828,9 @@ Il dispositivo di arresto di cui al comma precedente oltre al freno deve compren
 
 Gli organi lavoratori degli apritoi, dei battitoi, delle carde, delle sfilacciatrici, delle pettinatrici e delle altre macchine pericolose usate per la prima lavorazione delle fibre e delle materie tessili, quali catene a punta, aspi, rulli, tamburi a denti o con guarnizioni a punta e coppie di cilindri, devono essere protetti mediante custodie conformate e disposte in modo da rendere impossibile il contatto con essi delle mani e delle altre parti del corpo dei lavoratori.
 
-Tali custodie, qualora non siano costituite dallo stesso involucro esterno fisso della macchina, devono, salvo quanto e' disposto nel punto 4.10.2, essere fissate mediante viti, bulloni o altro idoneo mezzo.
+Tali custodie, qualora non siano costituite dallo stesso involucro esterno fisso della macchina, devono, salvo quanto e' disposto nel punto 5.10.2, essere fissate mediante viti, bulloni o altro idoneo mezzo.
 
-5.10.2 Le custodie degli organi lavoratori delle macchine indicate nel punto 4.10.1 e le loro parti, che, durante il lavoro, richiedono di essere aperte o spostate, devono essere provviste del dispositivo di blocco previsto al punto 6.3 parte I.
+5.10.2 Le custodie degli organi lavoratori delle macchine indicate nel punto 5.10.1 e le loro parti, che, durante il lavoro, richiedono di essere aperte o spostate, devono essere provviste del dispositivo di blocco previsto al punto 6.3 parte I.
 
 Lo stesso dispositivo deve essere applicato anche ai portelli delle aperture di visita, di pulitura e di estrazione dei rifiuti di lavorazione, qualora gli organi lavoratori interni possano essere inavvertitamente raggiunti dai lavoratori.
 
@@ -878,7 +872,9 @@ d) custodia cilindrica al nasello di arresto della bacchetta, allo scopo di evit
 
 5.12.1
 
-I telai meccanici di tessitura e telai meccanici per la fabbricazione di tele o tessuti metallici o di altre materie devono essere provvisti di apparecchio guidanavetta applicato alla cassa battente, atto ad impedire la fuoruscita della navetta dalla sua sede di corsa. Quando l'applicazione del guidanavetta puo' riuscire dannosa per il prodotto, come nei casi di fabbricazione dei tessuti molto leggeri e con l'ordito molto debole o quando la velocita' della navetta e' molto limitata, l'apparecchio guidanavetta puo' essere sostituito da reti intelaiate, poste sui fianchi del telaio, atte ad arrestare la navetta in caso di fuoruscita.
+I telai meccanici di tessitura e telai meccanici per la fabbricazione di tele o tessuti metallici o di altre materie devono essere provvisti di apparecchio guidanavetta applicato alla cassa battente, atto ad impedire la fuoruscita della navetta dalla sua sede di corsa.
+
+Quando l'applicazione del guidanavetta puo' riuscire dannosa per il prodotto, come nei casi di fabbricazione dei tessuti molto leggeri e con l'ordito molto debole o quando la velocita' della navetta e' molto limitata, l'apparecchio guidanavetta puo' essere sostituito da reti intelaiate, poste sui fianchi del telaio, atte ad arrestare la navetta in caso di fuoruscita.
 
 5.12.2
 
@@ -906,11 +902,13 @@ a) 12 millimetri se i tratti liberi della barra non hanno una lunghezza superior
 
 b) 14 millimetri se i tratti liberi della barra hanno una lunghezza compresa tra i 75 centimetri e un metro;
 
-c) 20 millimetri se i tratti liberi della barra hanno una lunghezza superiore a un metro. Ove la sezione della barra sia diversa dalla circolare, le sue dimensioni devono essere tali da offrire resistenza e rigidita' corrispondenti.
+c) 20 millimetri se i tratti liberi della barra hanno una lunghezza superiore a un metro.
+
+Ove la sezione della barra sia diversa dalla circolare, le sue dimensioni devono essere tali da offrire resistenza e rigidita' corrispondenti.
 
 5.12.5
 
-Le reti paranavetta, di cui al secondo comma del punto 4.12.1, devono avere le seguenti dimensioni
+Le reti paranavetta, di cui al secondo comma del punto 5.12.1, devono avere le seguenti dimensioni
 
 minime:
 
@@ -924,11 +922,11 @@ Dette reti devono essere disposte il piu' vicino possibile alle due testate del 
 
 Le reti paranavetta possono essere omesse alle testate dei telai prospicienti pareti cieche, purche' non vi sia possibilita' di passaggio.
 
-5.12.5
+5.12.6
 
 I pesi delle leve di pressione del subbio del tessuto ed i pesi del freno del subbio dell'ordito dei telai meccanici di tessitura e telai meccanici per la fabbricazione di tele o tessuti metallici o di altre materie devono essere assicurati con mezzi idonei ad evitarne la caduta.
 
-5.12.6
+5.12.7
 
 Gli impianti di tessitura devono essere attrezzati con mezzi che permettano di eseguire in modo sicuro il montaggio e lo smontaggio sia del subbio del tessuto, che del subbio dell'ordito.
 
@@ -962,11 +960,13 @@ Le bobine delle macchine per trafilare fili metallici devono essere provviste di
 
 5.13.7
 
-Le macchine con cilindro a lame elicoidali, quali le rasatrici, le depilatrici, le scarnitrici e le distenditrici, devono essere provviste di cuffia di protezione al di sopra del cilindro portalame, la quale lasci scoperto il tratto strettamente necessario per la lavorazione. Quando la cuffia non sia fissa, deve essere munita del dispositivo di blocco previsto al punto 6.3 parte I.
+Le macchine con cilindro a lame elicoidali, quali le rasatrici, le depilatrici, le scarnitrici e le distenditrici, devono essere provviste di cuffia di protezione al di sopra del cilindro portalame, la quale lasci scoperto il tratto strettamente necessario per la lavorazione.
+
+Quando la cuffia non sia fissa, deve essere munita del dispositivo di blocco previsto al punto 6.3 parte I.
 
 5.13.8
 
-Nelle trebbiatrici sprovviste di alimentatore automatico dei covoni, il vano d'imbocco del battitore deve essere munito di tavolette fermapiedi alte almeno 15 centimetri e di un coperchio cernierato che abbia nella parte posteriore un dispositivo di arresto che limiti l'ampiezza necessaria per la normale introduzione del covone.
+Nelle trebbiatrici sprovviste di alimentatore automatico dei covoni, il vano d'imbocco del battitore deve essere munito di tavolette fermapiedi alte almeno 15 centimetri e di un coperchio cernierato che abbia nella parte posteriore un dispositivo di arresto che limiti l'ampiezza della misura strettamente necessaria per la normale introduzione del covone.
 
 5.13.9
 
@@ -984,7 +984,9 @@ Le trebbiatrici su ruote devono essere corredate di freni efficienti e di calzat
 
 5.13.12
 
-Le macchine per riempire bottiglie di vetro con liquidi sotto pressione devono essere provvisti di schermi atti a trattenere i frammenti di vetro in caso di scoppio della bottiglia. Detti schermi devono essere adottati anche per le operazioni di chiusura delle bottiglie quando per queste operazioni esistono fondati pericoli di scoppio.
+Le macchine per riempire bottiglie di vetro con liquidi sotto pressione devono essere provvisti di schermi atti a trattenere i frammenti di vetro in caso di scoppio della bottiglia.
+
+Detti schermi devono essere adottati anche per le operazioni di chiusura delle bottiglie quando per queste operazioni esistono fondati pericoli di scoppio.
 
 5.13.13
 
@@ -992,7 +994,9 @@ Le macchine tipografiche a platina e le macchine simili che non siano munite di 
 
 5.13.14
 
-Le presse fustellatrici che richiedono il collocamento a mano delle fustelle fra le due piastre devono essere attrezzate con fustelle di altezza non inferiore a 50 millimetri munite di bordo sporgente, allo scopo di consentirne l'uso senza pericolo per le mani. La disposizione di cui al primo comma non e' obbligatoria quando l'applicazione delle fustelle sul materiale in lavorazione e' effettuata a piastre di pressione spostate e quindi in condizioni non pericolose.
+Le presse fustellatrici che richiedono il collocamento a mano delle fustelle fra le due piastre devono essere attrezzate con fustelle di altezza non inferiore a 50 millimetri munite di bordo sporgente, allo scopo di consentirne l'uso senza pericolo per le mani.
+
+La disposizione di cui al primo comma non e' obbligatoria quando l'applicazione delle fustelle sul materiale in lavorazione e' effettuata a piastre di pressione spostate e quindi in condizioni non pericolose.
 
 5.13.15
 
@@ -1002,7 +1006,7 @@ I compressori devono essere provvisti di una valvola di sicurezza tarata per la 
 
 5.14.1
 
-Fra gli impianti di combustione o gli apparecchi a fiamma ed i generatori gasometri di acetilene deve intercorrere una distanza di almeno 10 metri, riducibili a 5 metri, nei casi in cui i generatori o gasometri siano protetti contro le scintille e l'irradiamento del calore o usati per lavori all'esterno
+Fra gli impianti di combustione o gli apparecchi a fiamma ed i generatori o gasometri di acetilene deve intercorrere una distanza di almeno 10 metri, riducibili a 5 metri, nei casi in cui i generatori o gasometri siano protetti contro le scintille e l'irradiamento del calore o usati per lavori all'esterno
 
 5.14.2
 
@@ -1014,11 +1018,11 @@ b) permetta un sicuro controllo, in ogni momento del suo stato di efficienza;
 
 c) sia costruito in modo da non costituire pericolo in caso di eventuale scoppio per ritorno di fiamma.
 
-5.14.4
+5.14.3
 
 Gli apparecchi per saldatura elettrica o per operazioni simili devono essere provvisti di interruttore omnipolare sul circuito primario di derivazione della corrente elettrica.
 
-5.14.5
+5.14.4
 
 Quando la saldatura od altra operazione simile non e' effettuata con saldatrice azionata da macchina rotante di conversione, e' vietato effettuare operazioni di saldatura elettrica con derivazione diretta della corrente della normale linea di distribuzione senza l'impiego di un trasformatore avente l'avvolgimento secondario isolato dal primario.
 
@@ -1028,6 +1032,10 @@ Quando la saldatura od altra operazione simile non e' effettuata con saldatrice 
 
 5.15.2 Le stufe di essiccamento o di maturazione, accessibili per le operazioni connesse con il loro esercizio, devono essere provviste di porte apribili anche dall'interno.
 
+5.15.3 Le porte dei forni, delle stufe, delle tramogge e simili devono essere disposte in modo che le manovre di chiusura ed apertura risultino agevoli e sicure. In particolare deve essere assicurata la stabilita' della posizione di apertura.
+
+5.15.4 Le pareti e le parti esterne dei recipienti, serbatoi, vasche, tubazioni, forni e porte, che possono assumere temperature pericolose per effetto del calore delle materie contenute o di quello dell'ambiente interno, devono essere efficacemente rivestite di materiale termicamente isolante o protette contro il contatto accidentale.
+
 5.16 Impianti macchine ed apparecchi elettrici
 
 5.16.1 Le macchine e gli apparecchi elettrici devono portare l'indicazione della tensione, dell'intensita' e del tipo di corrente e delle altre eventuali caratteristiche costruttive necessarie per l'uso.
@@ -1035,7 +1043,5 @@ Quando la saldatura od altra operazione simile non e' effettuata con saldatrice 
 5.16.2 Le macchine ed apparecchi elettrici mobili o portatili devono essere alimentati solo da circuiti a bassa tensione.
 
 Puo' derogarsi per gli apparecchi di sollevamento, per i mezzi di trazione, per le cabine mobili di trasformazione e per quelle macchine ed apparecchi che, in relazione al loro specifico impiego, debbono necessariamente essere alimentati ad alta tensione.
-
-5.16.3 Gli utensili elettrici portatili e le macchine e gli apparecchi mobili con motore elettrico incorporato, alimentati a tensione superiore a 25 V verso terra se alternata ed a 50 V verso terra se continua, devono avere l'involucro metallico collegato a terra. L'attacco del conduttore di terra deve essere realizzato con spinotto ed alveolo supplementari facenti parte della presa di corrente o con altro idoneo sistema di collegamento.
 
 5.16.4 Gli utensili elettrici portatili e gli apparecchi elettrici mobili devono avere un isolamento supplementare di sicurezza fra le parti interne in tensione e l'involucro metallico esterno.

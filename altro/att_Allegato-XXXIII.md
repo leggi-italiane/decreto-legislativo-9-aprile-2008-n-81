@@ -1,10 +1,12 @@
-## Allegato XXXIII
+## ALLEGATO XXXIII
+
+MOVIMENTAZIONE MANUALE DEI CARICHI
 
 La prevenzione del rischio di patologie da sovraccarico biomeccanico, in particolare dorso-lombari, connesse alle attivita' lavorative di movimentazione manuale dei carichi dovra' considerare, in modo integrato, il complesso degli elementi di riferimento e dei fattori individuali di rischio riportati nel presente allegato.
 
 ELEMENTI DI RIFERIMENTO
 
-1. Caratteristiche del carico
+1. CARATTERISTICHE DEL CARICO
 
 La movimentazione manuale di un carico puo' costituire un rischio di patologie da sovraccarico biomeccanico, in particolare dorso-lombari nei seguenti casi:
 
@@ -18,7 +20,7 @@ La movimentazione manuale di un carico puo' costituire un rischio di patologie d
 
 \- puo', a motivo della struttura esterna e/o della consistenza, comportare lesioni per il lavoratore, in particolare in caso di urto.
 
-2. Sforzo fisico richiesto.
+2. SFORZO FISICO RICHIESTO
 
 Lo sforzo fisico puo' presentare rischi di patologie da sovraccarico biomeccanico, in particolare dorso-lombari nei seguenti casi:
 
@@ -30,15 +32,13 @@ Lo sforzo fisico puo' presentare rischi di patologie da sovraccarico biomeccanic
 
 \- e' compiuto col corpo in posizione instabile.
 
-3. Caratteristiche dell'ambiente di lavoro.
+3. CARATTERISTICHE DELL'AMBIENTE DI LAVORO
 
 Le caratteristiche dell'ambiente di lavoro possono aumentare le possibilita' di rischio di patologie da sovraccarico biomeccanico, in particolare dorso-lombari nei seguenti casi:
 
 \- lo spazio libero, in particolare verticale, e' insufficiente per lo svolgimento dell'attivita' richiesta;
 
-\- il pavimento e' ineguale, quindi presenta rischi di inciampo o e' scivoloso
-
-\- il posto o l'ambiente di lavoro non consentono al lavoratore la movimentazione manuale di carichi a un'altezza di sicurezza o in buona posizione;
+\- il pavimento e' ineguale, quindi presenta rischi di inciampo o e' scivoloso il posto o l'ambiente di lavoro non consentono al lavoratore la movimentazione manuale di carichi a un'altezza di sicurezza o in buona posizione;
 
 \- il pavimento o il piano di lavoro presenta dislivelli che implicano la manipolazione del carico a livelli diversi;
 
@@ -46,7 +46,7 @@ Le caratteristiche dell'ambiente di lavoro possono aumentare le possibilita' di 
 
 \- la temperatura, l'umidita' o la ventilazione sono inadeguate.
 
-4. Esigenze connesse all'attivita'.
+4. ESIGENZE CONNESSE ALL'ATTIVITA'
 
 L'attivita' puo' comportare un rischio di patologie da sovraccarico biomeccanico, in particolare dorso-lombari se comporta una o piu' delle seguenti esigenze:
 
@@ -70,4 +70,4 @@ Fatto salvo quanto previsto dalla normativa vigente in tema di tutela e sostegno
 
 RIFERIMENTI A NORME TECNICHE
 
-Le norme tecniche della serie ISO 11228 (parti 1-2-3) relative alle attivita' di movimentazione manuale (sollevamento, trasporto, traino, spinta, movimentazione di carichi leggeri ad alta frequenza) sono da considerarsi tra quelle previste all'articolo 152, comma 3.
+Le norme tecniche della serie ISO 11228 (parti 1-2-3) relative alle attivita' di movimentazione manuale (sollevamento, trasporto, traino, spinta, movimentazione di carichi leggeri ad alta frequenza) sono da considerarsi tra quelle previste all'articolo 168, comma 3.

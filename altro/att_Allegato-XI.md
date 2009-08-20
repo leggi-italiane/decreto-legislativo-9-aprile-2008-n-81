@@ -1,6 +1,6 @@
 ## ALLEGATO XI
 
-Elenco dei lavori comportanti rischi particolari per la sicurezza e la salute dei lavoratori di cui all'articolo 100, comma 1
+ELENCO DEI LAVORI COMPORTANTI RISCHI PARTICOLARI PER LA SICUREZZA E LA SALUTE DEI LAVORATORI
 
 1. Lavori che espongono i lavoratori a rischi di seppellimento o di sprofondamento a profondita' superiore a m 1,5 o di caduta dall'alto da altezza superiore a m 2, se particolarmente aggravati dalla natura dell'attivita' o dei procedimenti attuati oppure dalle condizioni ambientali del posto di lavoro o dell'opera.
 

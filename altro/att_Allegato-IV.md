@@ -8,9 +8,9 @@ REQUISITI DEI LUOGHI DI LAVORO
 
 1.1.1. Gli edifici che ospitano i luoghi di lavoro o qualunque altra opera e struttura presente nel luogo di lavoro devono essere stabili e possedere una solidita' che corrisponda al loro tipo d'impiego ed alle caratteristiche ambientali.
 
-1.1.2. Gli stessi requisiti vanno garantiti nelle manutenzioni
+1.1.2. Gli stessi requisiti vanno garantiti nelle manutenzioni.
 
-1.1.3. I luoghi di lavoro destinati a deposito devono avere, su una parete o in altro punto ben visibile, la chiara indicazione del carico massimo ammissibile per unita' di superficie dei solai.
+1.1.3. I luoghi di lavoro destinati a deposito devono avere, su una parete o in altro punto ben visibile, la chiara indicazione del carico massimo dei solai, espresso in chilogrammi per metro quadrato di superficie.
 
 1.1.4. I carichi non devono superare tale massimo e devono essere distribuiti razionalmente ai fini della stabilita' del solaio.
 
@@ -19,8 +19,6 @@ REQUISITI DEI LUOGHI DI LAVORO
 1.1.6. Il datore di lavoro deve mantenere puliti i locali di lavoro, facendo eseguire la pulizia, per quanto e' possibile, fuori dell'orario di lavoro e in modo da ridurre al minimo il sollevamento della polvere dell'ambiente, oppure mediante aspiratori.
 
 1.1.7. Nelle adiacenze dei locali di lavoro e delle loro dipendenze, il datore di lavoro non puo' tenere depositi di immondizie o di rifiuti e di altri materiali solidi o liquidi capaci di svolgere emanazioni insalubri, a meno che non vengano adottati mezzi efficaci per evitare le molestie o i danni che tali depositi possono arrecare ai lavoratori ed al vicinato.
-
-1.1.8. Le strutture metalliche degli edifici e delle opere provvisionali, i recipienti e gli apparecchi metallici, di notevoli dimensioni, situati all'aperto, devono, per se stessi o mediante conduttore e spandenti appositi, risultare collegati elettricamente a terra in modo da garantire la dispersione delle scariche atmosferiche.
 
 1.2. Altezza, cubatura e superficie
 
@@ -38,15 +36,17 @@ REQUISITI DEI LUOGHI DI LAVORO
 
 1.2.4. Quando necessita' tecniche aziendali lo richiedono, l'organo di vigilanza competente per territorio puo' consentire altezze minime inferiori a quelle sopra indicate e prescrivere che siano adottati adeguati mezzi di ventilazione dell'ambiente. L'osservanza dei limiti stabiliti dal presente articolo circa l'altezza, la cubatura e la superficie dei locali chiusi di lavoro e' estesa anche alle aziende industriali che occupano meno di cinque lavoratori quando le lavorazioni che in esse si svolgono siano ritenute, a giudizio dell'organo di vigilanza, pregiudizievoli alla salute dei lavoratori occupati.
 
-1.2.5. Per i locali destinati o da destinarsi a uffici, indipendentemente dal tipo di azienda, e per quelli delle aziende commerciali, i limiti di altezza sono quelli individuati dalla normativa urbanistica vigente. 1.2.6. Lo spazio destinato al lavoratore nel posto di lavoro deve essere tale da consentire il normale movimento della persona in relazione al lavoro da compiere.
+1.2.5. Per i locali destinati o da destinarsi a uffici, indipendentemente dal tipo di azienda, e per quelli delle aziende commerciali, i limiti di altezza sono quelli individuati dalla normativa urbanistica vigente.
+
+1.2.6. Lo spazio destinato al lavoratore nel posto di lavoro deve essere tale da consentire il normale movimento della persona in relazione al lavoro da compiere.
 
 1.3. Pavimenti, muri, soffitti, finestre e lucernari dei locali scale e marciapiedi mobili, banchina e rampe di carico
 
 1.3.1. A meno che non sia richiesto diversamente dalle necessita' della lavorazione, e' vietato adibire a lavori continuativi locali chiusi che non rispondono alle seguenti condizioni:
 
-1.3.1.1. essere ben difesi contro gli agenti atmosferici, e provvisti di un isolamento termico e acustico sufficiente, tenuto conto del tipo di impresa e dell'attivita' dei lavoratori;
+1.3.1.1. essere ben difesi contro gli agenti atmosferici, e provvisti di un isolamento termico e acustico sufficiente, tenuto conto del tipo di impresa e dell'attivita' fisica dei lavoratori;
 
-1.3.1.2 avere aperture sufficienti per un rapido ricambio d'aria;
+1.3.1.2. avere aperture sufficienti per un rapido ricambio d'aria;
 
 1.3.1.3. essere ben asciutti e ben difesi contro l'umidita';
 
@@ -78,7 +78,7 @@ Ove e' tecnicamente possibile, le banchine di carico che superano m 25,0 di lung
 
 1.3.13. Le rampe di carico devono offrire una sicurezza tale da evitare che i lavoratori possono cadere.
 
-1.3.14. Le disposizioni di cui ai punti 1.3.10., 1.3.11., 1.3 12., 1.3.13. sono altresi' applicabili alle vie di circolazione principali sul terreno dell'impresa, alle vie di circolazione che portano a posti di lavoro fissi, alle vie di circolazione utilizzate per la regolare manutenzione e sorveglianza degli impianti dell'impresa, nonche' alle banchine di carico.
+1.3.14. Le disposizioni di cui ai punti 1.3.10., 1.3.11., 1.3.12., 1.3.13. sono altresi' applicabili alle vie di circolazione principali sul terreno dell'impresa, alle vie di circolazione che portano a posti di lavoro fissi, alle vie di circolazione utilizzate per la regolare manutenzione e sorveglianza degli impianti dell'impresa, nonche' alle banchine di carico.
 
 1.3.15.1. Le parti di pavimento contornanti i forni di qualsiasi specie devono essere costituite di materiali incombustibili. Sono, tuttavia, ammessi pavimenti di legno duro e stagionato nei casi in cui cio', in relazione al tipo di forno ed alle condizioni di impianto, non costituisca pericolo.
 
@@ -94,7 +94,7 @@ Ove e' tecnicamente possibile, le banchine di carico che superano m 25,0 di lung
 
 1.4.2. Il calcolo delle dimensioni delle vie di circolazione per persone ovvero merci dovra' basarsi sul numero potenziale degli utenti e sul tipo di impresa.
 
-1.4.3. Qualora sulle vie di circolazione siano utilizzati mezzi di trasporto, dovra' essere prevista per i pedoni una di stanza di sicurezza sufficiente.
+1.4.3. Qualora sulle vie di circolazione siano utilizzati mezzi di trasporto, dovra' essere prevista per i pedoni una distanza di sicurezza sufficiente.
 
 1.4.4. Le vie di circolazione destinate ai veicoli devono passare ad una distanza sufficiente da porte, portoni, passaggi per pedoni, corridoi e scale.
 
@@ -116,9 +116,7 @@ Ove e' tecnicamente possibile, le banchine di carico che superano m 25,0 di lung
 
 1.4.12.2. I parapetti devono essere disposti in modo da garantire i lavoratori anche contro i pericoli derivanti da urti o da eventuale caduta del carico di manovra.
 
-1.4.12.3. Gli stessi parapetti devono essere applicati anche sui lati delle aperture dove si effettua il carico e lo scarico, a meno che per le caratteristiche dei materiali in manovra cio' non sia possibile. In quest'ultimo caso, in luogo del parapetto normale deve essere applicata una solida barriera mobile, inasportabile e fissabile nella posizione di chiusura mediante chiavistello o altro dispositivo.
-
-Detta barriera deve essere tenuta chiusa quando non siano eseguite manovre di carico o scarico al piano corrispondente.
+1.4.12.3. Gli stessi parapetti devono essere applicati anche sui lati delle aperture dove si effettua il carico e lo scarico, a meno che per le caratteristiche dei materiali in manovra cio' non sia possibile. In quest'ultimo caso, in luogo del parapetto normale deve essere applicata una solida barriera mobile, inasportabile e fissabile nella posizione di chiusura mediante chiavistello o altro dispositivo. Detta barriera deve essere tenuta chiusa quando non siano eseguite manovre di carico o scarico al piano corrispondente.
 
 1.4.13. Lo spazio sottostante ai trasportatori orizzontali o inclinati deve essere reso inaccessibile, quando la natura del materiale trasportato ed il tipo del trasportatore possano costituire pericoli per caduta di materiali o per rottura degli organi di sospensione, a meno che non siano adottate altre misure contro detti pericoli.
 
@@ -142,15 +140,17 @@ Detta barriera deve essere tenuta chiusa quando non siano eseguite manovre di ca
 
 1.5.1.1. via di emergenza: percorso senza ostacoli al deflusso che consente alle persone che occupano un edificio o un locale di raggiungere un luogo sicuro;
 
-1.5.1.2. Uscita di emergenza: passaggio che immette in un luogo sicuro;
+1.5.1.2. uscita di emergenza: passaggio che immette in un luogo sicuro;
 
-1.5.1.3. Luogo sicuro: luogo nel quale le persone sono da considerarsi al sicuro dagli effetti determinati dall'incendio o altre situazioni di emergenza;
+1.5.1.3. luogo sicuro: luogo nel quale le persone sono da considerarsi al sicuro dagli effetti determinati dall'incendio o altre situazioni di emergenza;
 
 1.5.1.4. larghezza di una porta o luce netta di una porta: larghezza di passaggio al netto dell'ingombro dell'anta mobile in posizione di massima apertura se scorrevole, in posizione di apertura a 90 gradi se incernierata (larghezza utile di passaggio).
 
 1.5.2. Le vie e le uscite di emergenza devono rimanere sgombre e consentire di raggiungere il piu' rapidamente possibile un luogo sicuro.
 
-1.5.3. In caso di pericolo tutti i posti di lavoro devono poter essere evacuati rapidamente e in piena sicurezza da parte dei lavoratori.
+1.5.3. In caso di pericolo tutti i posti di lavoro devono poter essere evacuati rapidamente e in piena
+
+sicurezza da parte dei lavoratori.
 
 1.5.4. Il numero, la distribuzione e le dimensioni delle vie e delle uscite di emergenza devono essere adeguate alle dimensioni dei luoghi di lavoro, alla loro ubicazione, alla loro destinazione d'uso, alle attrezzature in essi installate, nonche' al numero massimo di persone che possono essere presenti in detti luoghi.
 
@@ -158,7 +158,7 @@ Detta barriera deve essere tenuta chiusa quando non siano eseguite manovre di ca
 
 1.5.6. Qualora le uscite di emergenza siano dotate di porte, queste devono essere apribili nel verso dell'esodo e, qualora siano chiuse, devono poter essere aperte facilmente ed immediatamente da parte di qualsiasi persona che abbia bisogno di utilizzarle in caso di emergenza. L'apertura delle porte delle uscite di emergenza nel verso dell'esodo non e' richiesta quando possa determinare pericoli per passaggio di mezzi o per altre cause, fatta salva l'adozione di altri accorgimenti adeguati specificamente autorizzati dal Comando provinciale dei vigili del fuoco competente per territorio.
 
-1.5.7. Le porte delle uscite di emergenza non devono essere chiuse a chiave quando sono presenti lavoratori in azienda.
+1.5.7. Le porte delle uscite di emergenza non devono essere chiuse a chiave quando sono presenti lavoratori in azienda, se non nei casi specificamente autorizzati dagli organi di vigilanza.
 
 1.5.8. Nei locali di lavoro e in quelli destinati a deposito e' vietato adibire, quali porte delle uscite di emergenza, le saracinesche a rullo, le porte scorrevoli verticalmente e quelle girevoli su asse centrale.
 
@@ -166,11 +166,11 @@ Detta barriera deve essere tenuta chiusa quando non siano eseguite manovre di ca
 
 1.5.10. Le vie e le uscite di emergenza devono essere evidenziate da apposita segnaletica, conforme alle disposizioni vigenti, durevole e collocata in luoghi appropriati.
 
-1.5.11. Le vie e le uscite di emergenza che richiedono un'illuminazione devono essere dotate di un'illuminazione di sicurezza di intensita' sufficiente, che entri in funzione in caso di guasto dell'impianto elettrico
+1.5.11. Le vie e le uscite di emergenza che richiedono un'illuminazione devono essere dotate di un'illuminazione di sicurezza di intensita' sufficiente, che entri in funzione in caso di guasto dell'impianto elettrico.
 
-1.5.12. Gli edifici che sono costruiti o adattati interamente per le lavorazioni che presentano pericoli di esplosioni o specifici rischi di incendio alle quali sono adibiti piu' di cinque lavoratori devono avere almeno due scale distinte di facile accesso o rispondere a quanto prescritto dalla specifica normativa antincendio. Per gli edifici gia' costruiti si dovra' provvedere in conformita', quando non ne esista l'impossibilita' accertata dall'organo di vigilanza: in quest'ultimo caso sono disposte le misure e cautele ritenute piu' efficienti. Le deroghe gia' concesse mantengono la loro validita' salvo diverso provvedimento dell'organo di vigilanza.
+1.5.12. Gli edifici che sono costruiti o adattati interamente per le lavorazioni che presentano pericoli di esplosioni o specifici rischi di incendio alle quali sono adibiti piu' di cinque lavoratori devono avere almeno due scale distinte di facile accesso o rispondere a quanto prescritto dalla specifica normativa antincendio. Per gli edifici gia' costruiti si dovra' provvedere in conformita', quando non ne esista l'impossibilita' accertata dall'organo di vigilanza. In quest'ultimo caso sono disposte le misure e cautele ritenute piu' efficienti. Le deroghe gia' concesse mantengono la loro validita' salvo diverso provvedimento dell'organo di vigilanza.
 
-1.5.13. Per i luoghi di lavoro gia' utilizzati prima del 1° gennaio 1993 non si applica la disposizione contenuta nel comma 4, ma gli stessi devono avere un numero sufficiente di vie ed uscite di emergenza.
+1.5.13. Per i luoghi di lavoro gia' utilizzati prima del 1° gennaio 1993 non si applica la disposizione contenuta nel punto 1.5.4, ma gli stessi devono avere un numero sufficiente di vie ed uscite di emergenza.
 
 1.5.14.1. Le aperture esistenti nel suolo o nel pavimento dei luoghi, degli ambienti di lavoro o di passaggio, comprese le fosse ed i pozzi, devono essere provviste di solide coperture o di parapetti normali, atti ad impedire la caduta di persone. Quando dette misure non siano attuabili, le aperture devono essere munite di apposite segnalazioni di pericolo.
 
@@ -184,17 +184,17 @@ Detta barriera deve essere tenuta chiusa quando non siano eseguite manovre di ca
 
 1.6.2. Quando in un locale le lavorazioni ed i materiali comportino pericoli di esplosione o specifici rischi di incendio e siano adibiti alle attivita' che si svolgono nel locale stesso piu' di 5 lavoratori, almeno una porta ogni 5 lavoratori deve essere apribile nel verso dell'esodo ed avere larghezza minima di m 1,20.
 
-1.6.3. Quando in un locale si svolgono lavorazioni diverse da quelle previste al comma 2, la larghezza minima delle porte e' la seguente:
+1.6.3. Quando in un locale si svolgono lavorazioni diverse da quelle previste al punto 1.6.2, la larghezza minima delle porte e' la seguente:
 
-1.6.3.1. Quando in uno stesso locale i lavoratori normalmente ivi occupati siano fino a 25, il locale deve essere dotato di una porta avente larghezza minima di m 0,80;
+a) quando in uno stesso locale i lavoratori normalmente ivi occupati siano fino a 25, il locale deve essere dotato di una porta avente larghezza minima di m 0,80;
 
-1.6.3.2. Quando in uno stesso locale i lavoratori normalmente ivi occupati siano in numero compreso tra 26 e 50, il locale deve essere dotato di una porta avente larghezza minima di m 1,20 che si apra nel verso dell'esodo;
+b) quando in uno stesso locale i lavoratori normalmente ivi occupati siano in numero compreso tra 26 e 50, il locale deve essere dotato di una porta avente larghezza minima di m 1,20 che si apra nel verso dell'esodo;
 
-1.6.3.3. Quando in uno stesso locale i lavoratori normalmente ivi occupati siano in numero compreso tra 51 e 100, il locale deve essere dotato di una porta avente larghezza minima di m 1,20 e di una porta avente larghezza minima di m 0,80, che si aprano entrambe nel verso dell'esodo;
+c) quando in uno stesso locale i lavoratori normalmente ivi occupati siano in numero compreso tra 51 e 100, il locale deve essere dotato di una porta avente larghezza minima di m 1,20 e di una porta avente larghezza minima di m 0,80, che si aprano entrambe nel verso dell'esodo;
 
-1.6.3.4. Quando in uno stesso locale i lavoratori normalmente ivi occupati siano in numero superiore a 100, in aggiunta alle porte previste alla lettera c) il locale deve essere dotato di almeno 1 porta che si apra nel verso dell'esodo avente larghezza minima di m 1,20 per ogni 50 lavoratori normalmente ivi occupati o frazione compresa tra 10 e 50, calcolati limitatamente all'eccedenza rispetto a 100
+d) quando in uno stesso locale i lavoratori normalmente ivi occupati siano in numero superiore a 100, in aggiunta alle porte previste al punto c) il locale deve essere dotato di almeno 1 porta che si apra nel verso dell'esodo avente larghezza minima di m 1,20 per ogni 50 lavoratori normalmente ivi occupati o frazione compresa tra 10 e 50, calcolati limitatamente all'eccedenza rispetto a 100.
 
-1.6.4. Il numero complessivo delle porte di cui al punto 1.6.3.4. puo' anche essere minore, purche' la loro larghezza complessiva non risulti inferiore.
+1.6.4. Il numero complessivo delle porte di cui al punto 1.6.3., lettera d), puo' anche essere minore, purche' la loro larghezza complessiva non risulti inferiore.
 
 1.6.5. Alle porte per le quali e' prevista una larghezza minima di m 1,20 e' applicabile una tolleranza in meno del 5% (cinque per cento).
 
@@ -202,7 +202,7 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.6.6. Quando in un locale di lavoro le uscite di emergenza di cui al punto 1.5.5, coincidono con le porte di cui al punto 1.6.1, si applicano le disposizioni di cui al punto 1.5.5.
 
-1.6.7. Nei locali di lavoro ed in quelli adibiti a magazzino non sono ammesse le porte scorrevoli, le saracinesche a rullo, le porte girevoli su asse centrale, quando non esistano altre porte apribili verso l'esterno del locale.
+1.6.7. Nei locali di lavoro ed in quelli adibiti a magazzino non sono ammesse le porte scorrevoli verticalmente, le saracinesche a rullo, le porte girevoli su asse centrale, quando non esistano altre porte apribili verso l'esterno del locale.
 
 1.6.8. Immediatamente accanto ai portoni destinati essenzialmente alla circolazione dei veicoli devono esistere, a meno che il passaggio dei pedoni sia sicuro, porte per la circolazione dei pedoni che devono essere segnalate in modo visibile ed essere sgombre in permanenza.
 
@@ -222,7 +222,7 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.6.16. Quando i luoghi di lavoro sono occupati le porte devono poter essere aperte.
 
-1.6.17. I luoghi di lavoro gia' utilizzati prima del 1° gennaio 1993 devono essere provvisti di porte di uscita che, per numero ed ubicazione, consentono la rapida uscita delle persone e che sono agevolmente apribili dall'interno durante il lavoro. Comunque, detti luoghi devono essere adeguati quanto meno alle disposizioni di cui ai precedenti punti 1.6.9. e 1.6.10. Per i luoghi di lavoro costruiti o utilizzati prima del 27 novembre 1994 non si applicano le disposizioni dei punti 1.6.2., 1.6.3., 1.6.4., 1.6.5. e 1.6.6 concernenti la larghezza delle porte. In ogni caso la larghezza delle porte di uscita di detti luoghi di lavoro deve essere conforme a quanto previsto dalla concessione edilizia ovvero dalla licenza di abitabilita'.
+1.6.17. I luoghi di lavoro gia' utilizzati prima del 1° gennaio 1993 devono essere provvisti di porte di uscita che, per numero ed ubicazione, consentono la rapida uscita delle persone e che sono agevolmente apribili dall'interno durante il lavoro. Comunque, detti luoghi devono essere adeguati quanto meno alle disposizioni di cui ai precedenti punti 1.6.9. e 1.6.10.. Per i luoghi di lavoro costruiti o utilizzati prima del 27 novembre 1994 non si applicano le disposizioni dei punti 1.6.2., 1.6.3., 1.6.4., 1.6.5. e 1.6.6. concernenti la larghezza delle porte. In ogni caso la larghezza delle porte di uscita di detti luoghi di lavoro deve essere conforme a quanto previsto dalla concessione edilizia ovvero dalla licenza di abitabilita'.
 
 1.7 Scale
 
@@ -240,23 +240,21 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.7.2.1. Agli effetti del presente decreto e' considerato "normale" un parapetto che soddisfi alle seguenti condizioni:
 
-1.7.2.1.1 Sia costruito con materiale rigido e resistente in buono stato di conservazione;
+1.7.2.1.1 sia costruito con materiale rigido e resistente in buono stato di conservazione;
 
 1.7.2.1.2 abbia un'altezza utile di almeno un metro;
 
-1.7.2.1.3 Sia costituito da almeno due correnti, di cui quello intermedio posto a circa meta' distanza fra quello superiore ed il pavimento;
+1.7.2.1.3 sia costituito da almeno due correnti, di cui quello intermedio posto a circa meta' distanza fra quello superiore ed il pavimento;
 
-1.7.2.1.4 Sia costruito e fissato in modo da poter resistere, nell'insieme ed in ogni sua parte, al massimo sforzo cui puo' essere assoggettato, tenuto conto delle condizioni ambientali e della sua specifica funzione.
+1.7.2.1.4 sia costruito e fissato in modo da poter resistere, nell'insieme ed in ogni sua parte, al massimo sforzo cui puo' essere assoggettato, tenuto conto delle condizioni ambientali e della sua specifica funzione.
 
 1.7.2.2. E' considerato "parapetto normale con arresto al piede" il parapetto definito al comma precedente, completato con fascia continua poggiante sul piano di calpestio ed alta almeno 15 centimetri.
 
-1.7.2.3. E' considerata equivalente ai parapetti definiti ai commi precedenti, qualsiasi protezione, quale muro, balaustra, ringhiera e simili, realizzante condizioni di sicurezza contro la caduta verso i lati aperti, non inferiori a quelle presentate dai parapetti stessi.
+1.7.2.3. E' considerata equivalente ai parapetti definiti ai punti precedenti, qualsiasi protezione, quale muro, balaustra, ringhiera e simili, realizzante condizioni di sicurezza contro la caduta verso i lati aperti, non inferiori a quelle presentate dai parapetti stessi.
 
-1.7.3. Le impalcature, le passerelle, i ripiani, le rampe di accesso, i balconi ed i posti di lavoro o di passaggio sopraelevati devono essere provvisti, su tutti i lati aperti, di parapetti normali con arresto al piede o di difesa equivalenti. Tale protezione non e' richiesta per i piani di caricamento di altezza inferiore a m.2.00.
+1.7.3. Le impalcature, le passerelle, i ripiani, le rampe di accesso, i balconi ed i posti di lavoro o di passaggio sopraelevati devono essere provvisti, su tutti i lati aperti, di parapetti normali con arresto al piede o di difesa equivalenti. Tale protezione non e' richiesta per i piani di caricamento di altezza inferiore a m. 2.00. 1.8 Posti di lavoro e di passaggio e luoghi di lavoro esterni
 
-1.8 Posti di lavoro e di passaggio e luoghi di lavoro esterni
-
-1.8.1. 1 posti di lavoro e di passaggio devono essere idoneamente difesi contro la caduta o l'investimento di materiali in dipendenza dell'attivita' lavorativa.
+1.8.1. I posti di lavoro e di passaggio devono essere idoneamente difesi contro la caduta o l'investimento di materiali in dipendenza dell'attivita' lavorativa.
 
 1.8.2. Ove non sia possibile la difesa con mezzi tecnici, devono essere adottate altre misure o cautele adeguate.
 
@@ -270,7 +268,9 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.8.7. Quando i lavoratori occupano posti di lavoro all'aperto, questi devono essere strutturati, per quanto tecnicamente possibile, in modo tale che i lavoratori:
 
-1.8 . 7. I sono protetti contro gli agenti atmosferici e, se necessario, contro la caduta di oggetti; 1.8.7.2 non sono esposti a livelli sonori nocivi o ad agenti esterni nocivi, quali gas, vapori, polveri;
+1.8.7.1 sono protetti contro gli agenti atmosferici e, se necessario, contro la caduta di oggetti;
+
+1.8.7.2 non sono esposti a livelli sonori nocivi o ad agenti esterni nocivi, quali gas, vapori, polveri;
 
 1.8.7.3 possono abbandonare rapidamente il posto di lavoro in caso di pericolo o possono essere soccorsi rapidamente;
 
@@ -282,7 +282,9 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.9.1. Aerazione dei luoghi di lavoro chiusi
 
-1.9.1.1. Nei luoghi di lavoro chiusi, e' necessario far si' che tenendo conto dei metodi di lavoro e degli sforzi fisici ai quali sono sottoposti i lavoratori, essi dispongano di aria salubre in quantita' sufficiente ottenuta preferenzialmente con aperture naturali e quando cio' non sia possibile, con impianti di areazione. 1.9 1.2. Se viene utilizzato un impianto di aerazione, esso deve essere sempre mantenuto funzionante. Ogni eventuale guasto deve essere segnalato da un sistema di controllo, quando cio' e' necessario per salvaguardare la salute dei lavoratori.
+1.9.1.1. Nei luoghi di lavoro chiusi, e' necessario far si' che tenendo conto dei metodi di lavoro e degli sforzi fisici ai quali sono sottoposti i lavoratori, essi dispongano di aria salubre in quantita' sufficiente ottenuta preferenzialmente con aperture naturali e quando cio' non sia possibile, con impianti di areazione.
+
+1.9.1.2. Se viene utilizzato un impianto di aerazione, esso deve essere sempre mantenuto funzionante. Ogni eventuale guasto deve essere segnalato da un sistema di controllo, quando cio' e' necessario per salvaguardare la salute dei lavoratori.
 
 1.9.1.3. Se sono utilizzati impianti di condizionamento dell'aria o di ventilazione meccanica, essi devono funzionare in modo che i lavoratori non siano esposti a correnti d'aria fastidiosa.
 
@@ -292,13 +294,19 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.9.2. Temperatura dei locali
 
-1.9.2.1. La temperatura nei locali di lavoro deve essere adeguata all'organismo umano durante il tempo di lavoro, tenuto conto dei metodi di lavoro applicati e degli sforzi fisici imposti ai lavoratori. 1.9.2.2. Nel giudizio sulla temperatura adeguata per i lavoratori si deve tener conto della influenza che possono esercitare sopra di essa il grado di umidita' ed il movimento dell'aria concomitanti. 1.9.2.3. La temperatura dei locali di riposo, dei locali per il personale di sorveglianza, dei servizi igienici, delle mense e dei locali di pronto soccorso deve essere conforme alla destinazione specifica di questi locali.
+1.9.2.1. La temperatura nei locali di lavoro deve essere adeguata all'organismo umano durante il tempo di lavoro, tenuto conto dei metodi di lavoro applicati e degli sforzi fisici imposti ai lavoratori.
 
-1.9.2.4. Le finestre, i lucernari e le pareti vetrate devono essere tali da evitare un soleggiamento eccessivo dei luoghi di lavoro, tenendo conto del tipo di attivita' e della natura del luogo di lavoro. I .9 2.5. Quando non e' conveniente modificare la temperatura di tutto l'ambiente, si deve provvedere alla difesa dei lavoratori contro le temperature troppo alte o troppo basse mediante misure tecniche localizzate o mezzi personali di protezione.
+1.9.2.2. Nel giudizio sulla temperatura adeguata per i lavoratori si deve tener conto della influenza che possono esercitare sopra di essa il grado di umidita' ed il movimento dell'aria concomitanti.
+
+1.9.2.3. La temperatura dei locali di riposo, dei locali per il personale di sorveglianza, dei servizi igienici, delle mense e dei locali di pronto soccorso deve essere conforme alla destinazione specifica di questi locali.
+
+1.9.2.4. Le finestre, i lucernari e le pareti vetrate devono essere tali da evitare un soleggiamento eccessivo dei luoghi di lavoro, tenendo conto del tipo di attivita' e della natura del luogo di lavoro.
+
+1.9.2.5. Quando non e' conveniente modificare la temperatura di tutto l'ambiente, si deve provvedere alla difesa dei lavoratori contro le temperature troppo alte o troppo basse mediante misure tecniche localizzate o mezzi personali di protezione.
 
 1.9.2.6. Gli apparecchi a fuoco diretto destinati al riscaldamento dell'ambiente nei locali chiusi di lavoro di cui al precedente articolo, devono essere muniti di condotti del fumo privi di valvole regolatrici ed avere tiraggio sufficiente per evitare la corruzione dell'aria con i prodotti della combustione, ad eccezione dei casi in cui, per l'ampiezza del locale, tale impianto non sia necessario.
 
-1.9 .3 Umidita'
+1.9.3 Umidita'
 
 1.9.3.1 Nei locali chiusi di lavoro delle aziende industriali nei quali l'aria e' soggetta ad inumidirsi notevolmente per ragioni di lavoro, si deve evitare, per quanto e' possibile, la formazione della nebbia, mantenendo la temperatura e l'umidita' nei limiti compatibili con le esigenze tecniche.
 
@@ -308,7 +316,9 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.10.2. Gli impianti di illuminazione dei locali di lavoro e delle vie di circolazione devono essere installati in modo che il tipo d'illuminazione previsto non rappresenti un rischio di infortunio per i lavoratori.
 
-1.10.3. I luoghi di lavoro nei quali i lavoratori sono particolarmente esposti a rischi in caso di guasto dell'illuminazione artificiale, devono disporre di un'illuminazione di sicurezza di sufficiente intensita'. 1.10.4. Le superfici vetrate illuminanti ed i mezzi di illuminazione artificiale devono essere tenuti costantemente in buone condizioni di pulizia e di efficienza.
+1.10.3. I luoghi di lavoro nei quali i lavoratori sono particolarmente esposti a rischi in caso di guasto dell'illuminazione artificiale, devono disporre di un'illuminazione di sicurezza di sufficiente intensita'.
+
+1.10.4. Le superfici vetrate illuminanti ed i mezzi di illuminazione artificiale devono essere tenuti costantemente in buone condizioni di pulizia e di efficienza.
 
 1.10.5. Gli ambienti, i posti di lavoro ed i passaggi devono essere illuminati con luce naturale o artificiale in modo da assicurare una sufficiente visibilita'.
 
@@ -330,7 +340,9 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.11.1. Locali di riposo
 
-1.11.1.1. Quando la sicurezza e la salute dei lavoratori, segnatamente a causa del tipo di attivita', lo richiedono, i lavoratori devono poter disporre di un locale di riposo facilmente accessibile. 1.11.1.2. La disposizione di cui al comma 1 non si applica quando il personale lavora in uffici o in analoghi locali di lavoro che offrono equivalenti possibilita' di riposo durante la pausa.
+1.11.1.1. Quando la sicurezza e la salute dei lavoratori, segnatamente a causa del tipo di attivita', lo richiedono, i lavoratori devono poter disporre di un locale di riposo facilmente accessibile.
+
+1.11.1.2. La disposizione di cui punto 1.11.1.1 non si applica quando il personale lavora in uffici o in analoghi locali di lavoro che offrono equivalenti possibilita' di riposo durante la pausa.
 
 1.11.1.3. I locali di riposo devono avere dimensioni sufficienti ed essere dotati di un numero di tavoli e sedili con schienale in funzione del numero dei lavoratori.
 
@@ -344,7 +356,7 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.11.2.2. I refettori devono essere ben illuminati, aerati e riscaldati nella stagione fredda. Il pavimento non deve essere polveroso e le pareti devono essere intonacate ed imbiancate.
 
-1.11.2.3. L'Ispettorato del lavoro puo' in tutto o in parte esonerare il datore di lavoro dall'obbligo di cui al primo comma, quando riconosce che non sia necessario.
+1.11.2.3. L'organo di vigilanza puo' in tutto o in parte esonerare il datore di lavoro dall'obbligo di cui al punto 1.11.2.1, quando riconosce che non sia necessario.
 
 1.11.2.4. Nelle aziende in cui i lavoratori siano esposti a materie insudicianti, sostanze polverose o nocive e nei casi in cui l'organo di vigilanza ritiene opportuno prescriverlo, in relazione alla natura della lavorazione, e' vietato ai lavoratori di consumare i pasti nei locali di lavoro ed anche di rimanervi durante il tempo destinato alla refezione.
 
@@ -384,9 +396,9 @@ Alle porte per le quali e' prevista una larghezza minima di m 0,80 e' applicabil
 
 1.13.2.1. Docce sufficienti ed appropriate devono essere messe a disposizione dei lavoratori quando il tipo di attivita' o la salubrita' lo esigono.
 
-1.13.2.2. Devono essere previsti locali per docce separati per uomini e donne o un'utilizzazione separata degli stessi. Le docce e gli spogliatoi devono comunque facilmente comunicare tra loro. 1.13.2.3.
+1.13.2.2. Devono essere previsti locali per docce separati per uomini e donne o un'utilizzazione separata degli stessi. Le docce e gli spogliatoi devono comunque facilmente comunicare tra loro.
 
-I locali delle docce devono essere riscaldati nella stagione fredda ed avere dimensioni sufficienti per permettere a ciascun lavoratore di rivestirsi senza impacci e in condizioni appropriate di igiene.
+1.13.2.3. I locali delle docce devono essere riscaldati nella stagione fredda ed avere dimensioni sufficienti per permettere a ciascun lavoratore di rivestirsi senza impacci e in condizioni appropriate di igiene.
 
 1.13.2.4. Le docce devono essere dotate di acqua corrente calda e fredda e di mezzi detergenti e per asciugarsi.
 
@@ -400,21 +412,23 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 1.13.4.1. Le installazioni e gli arredi destinati ai refettori, agli spogliatoi, ai bagni, alle latrine, ai dormitori ed in genere ai servizi di igiene e di benessere per i lavoratori, devono essere mantenuti in stato di scrupolosa pulizia, a cura del datore di lavoro.
 
-1.13.4.2. 1 lavoratori devono usare con cura e proprieta' i locali, le installazioni e gli arredi indicati al comma precedente.
+1.13.4.2. I lavoratori devono usare con cura e proprieta' i locali, le installazioni e gli arredi indicati al punto precedente.
 
 1.14. Dormitori
 
-1.14.1. Nei lavori eseguiti normalmente all'aperto deve essere messo a disposizione dei lavoratori un locale in cui possano ricoverarsi durante le intemperie e nelle ore dei pasti o dei riposi. Detto locale deve essere fornito di sedili e di un tavolo, e deve essere riscaldato durante la stagione fredda. 1.14.2.1. I locali forniti dal datore di lavoro ai lavoratori per uso di dormitorio stabile devono possedere i requisiti di abitabilita' prescritti per le case di abitazione della localita' ed avere l'arredamento necessario rispondente alle esigenze dell'igiene. Essi devono essere riscaldati nella stagione fredda ed essere forniti di luce artificiale in quantita' sufficiente, di latrine, di acqua per bere e per lavarsi e di cucina, in tutto rispondenti alle stesse condizioni indicate nel presente decreto per gli impianti analoghi annessi ai locali di lavoro.
+1.14.1. Nei lavori eseguiti normalmente all'aperto deve essere messo a disposizione dei lavoratori un locale in cui possano ricoverarsi durante le intemperie e nelle ore dei pasti o dei riposi. Detto locale deve essere fornito di sedili e di un tavolo, e deve essere riscaldato durante la stagione fredda.
+
+1.14.2.1. I locali forniti dal datore di lavoro ai lavoratori per uso di dormitorio stabile devono possedere i requisiti di abitabilita' prescritti per le case di abitazione della localita' ed avere l'arredamento necessario rispondente alle esigenze dell'igiene. Essi devono essere riscaldati nella stagione fredda ed essere forniti di luce artificiale in quantita' sufficiente, di latrine, di acqua per bere e per lavarsi e di cucina, in tutto rispondenti alle stesse condizioni indicate nel presente decreto per gli impianti analoghi annessi ai locali di lavoro.
 
 1.14.2.2. In detti locali e' vietata l'illuminazione a gas, salvo casi speciali e con l'autorizzazione e le cautele che saranno prescritte dall'organo di vigilanza.
 
 1.14.3. Per i lavori in aperta campagna, lontano dalle abitazioni, quando i lavoratori debbano pernottare sul luogo, il datore di lavoro deve loro fornire dormitori capaci di difenderli efficacemente contro gli agenti atmosferici. Nel caso in cui la durata dei lavori non superi i 15 giorni nella stagione fredda ed i 30 giorni nelle altre stagioni, possono essere destinate ad uso di dormitorio costruzioni di fortuna costruite in tutto o in parte di legno o di altri materiali idonei ovvero tende, a condizione che siano ben difese dall'umidita' del suolo e dagli agenti atmosferici.
 
-1.14.4. I. Quando la durata dei lavori ecceda i limiti indicati superi i 15 giorni nella stagione fredda ed i 30 giorni nelle altre stagioni, il datore di lavoro deve provvedere ai dormitori mediante mezzi piu' idonei, quali baracche in legno od altre costruzioni equivalenti.
+1.14.4.1. Quando la durata dei lavori superi i 15 giorni nella stagione fredda ed i 30 giorni nelle altre stagioni, il datore di lavoro deve provvedere ai dormitori mediante mezzi piu' idonei, quali baracche in legno od altre costruzioni equivalenti.
 
 1.14.4.2. Le costruzioni per dormitorio devono rispondere alle seguenti condizioni:
 
-1.14.4.2.1. gli ambienti per adulti devono essere separati da quelli per fanciulli e da quelli per donne, a meno che non siano destinati esclusivamente ai membri di una stessa famiglia;
+1.14.4.2.1. gli ambienti devono prevedere la separazione tra uomini e donne, salvo che essi non siano destinati esclusivamente ai membri di una stessa famiglia;
 
 1.14.4.2.2. essere sollevate dal terreno, oppure basate sopra terreno bene asciutto e sistemato in guisa da non permettere ne' la penetrazione dell'acqua nelle costruzioni, ne' il ristagno di essa in una zona del raggio di almeno 10 metri attorno;
 
@@ -426,17 +440,19 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 1.14.4.2.6. nelle zone acquitrinose infestate dalla presenza di insetti alati le aperture devono essere difese contro la penetrazione di essi.
 
-1.14.4.3. La superficie dei dormitori non puo' essere inferiore a 3,50 metri quadrati per persona. 1.14.4.4. A ciascun lavoratore deve essere assegnato un letto, una branda o una cuccetta arredate con materasso o saccone, cuscino, lenzuola, federe e coperte sufficienti ed inoltre di sedile, un attaccapanni ed una mensolina.
+1.14.4.3. La superficie dei dormitori non puo' essere inferiore a 3,50 metri quadrati per persona.
 
-1.14.4.5. Anche per i dormitori di cui al comma precedente vale la norma prevista dal quarto comma dell'art. 44.
+1.14.4.4. A ciascun lavoratore deve essere assegnato un letto, una branda o una cuccetta arredate con materasso o saccone, cuscino, lenzuola, federe e coperte sufficienti ed inoltre di sedile, un attaccapanni ed una mensolina.
+
+1.14.4.5. Anche per i dormitori di cui al punto 1.14.2.1 vale la norma prevista dal punto 1.14.4.2.1.
 
 1.14.4.6. In vicinanza dei dormitori, oppure facenti corpo con essi, vi devono essere convenienti locali per uso di cucina e di refettorio, latrine adatte e mezzi per la pulizia personale.
 
 2. PRESENZA NEI LUOGHI DI LAVORO DI AGENTI NOCIVI
 
-2.1. Difesa dalle sostanze nocive:
+2.1. Difesa dagli agenti nocivi:
 
-2.1.1. Ferme restando le norme di cui al regio decreto 9 gennaio 1927, n. 157 e successive modificazioni, le materie prime non in corso di lavorazione, i prodotti ed i rifiuti, che abbiano proprieta' tossiche o caustiche, specialmente se sono allo stato liquido o se sono facilmente solubili o volatili, devono essere custoditi in recipienti a tenuta e muniti di buona chiusura.
+2.1.1. Ferme restando le norme di cui al regio decreto 9 gennaio 1927, n. 147, e successive modificazioni, le materie prime non in corso di lavorazione, i prodotti ed i rifiuti, che abbiano proprieta' tossiche o caustiche, specialmente se sono allo stato liquido o se sono facilmente solubili o volatili, devono essere custoditi in recipienti a tenuta e muniti di buona chiusura.
 
 2.1.2. Le materie in corso di lavorazione che siano fermentescibili o possano essere nocive alla salute o svolgere emanazioni sgradevoli, non devono essere accumulate nei locali di lavoro in quantita' superiore a quella strettamente necessaria per la lavorazione.
 
@@ -444,9 +460,11 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 2.1.4. Il datore di lavoro e' tenuto ad effettuare, ogni qualvolta sia possibile, le lavorazioni pericolose o insalubri in luoghi separati, allo scopo di non esporvi senza necessita' i lavoratori addetti ad altre lavorazioni.
 
+2.1.4-bis. Nei lavori in cui si svolgano gas o vapori irrespirabili o tossici od infiammabili ed in quelli nei quali si sviluppano normalmente odori o fumi di qualunque specie il datore di lavoro deve adottare provvedimenti atti ad impedirne o a ridurne, per quanto e' possibile, lo sviluppo e la diffusione.
+
 2.1.5. L'aspirazione dei gas, vapori, odori o fumi deve farsi, per quanto e' possibile, immediatamente vicino al luogo dove si producono.
 
-2.1.6.1. Nell'ingresso di ogni stabilimento o luogo dove, in relazione alla fabbricazione, manipolazione, utilizzazione o conservazione di materie o prodotti di cui all'articolo precedente, sussistano specifici pericoli, deve essere esposto un estratto delle norme di sicurezza contenute nel presente decreto e nelle leggi e regolamenti speciali riferentisi alle lavorazioni che sono eseguite.
+2.1.6.1. Nell'ingresso di ogni stabilimento o luogo dove, in relazione alla fabbricazione, manipolazione, utilizzazione o conservazione di materie o prodotti, sussistano specifici pericoli, deve essere esposto un estratto delle norme di sicurezza contenute nel presente decreto e nelle leggi e regolamenti speciali riferentisi alle lavorazioni che sono eseguite.
 
 2.1.6.2. Nei reparti e presso le macchine e gli apparecchi dove sono effettuate operazioni che presentano particolari pericoli, devono essere esposte le disposizioni e le istruzioni concernenti la sicurezza delle specifiche lavorazioni.
 
@@ -458,13 +476,17 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 2.1.9. Gli scarti di lavorazione e i rifiuti di materie infiammabili, esplodenti, corrosive, tossiche, infettanti o comunque nocive devono essere raccolti durante la lavorazione ed asportati frequentemente con mezzi appropriati, collocandoli in posti nei quali non possano costituire pericolo.
 
-2.1.10.1. Il trasporto e l'impiego delle materie e dei prodotti corrosivi o aventi temperature dannose devono effettuarsi con mezzi o sistemi tali da impedire che i lavoratori ne vengano a diretto contatto. 2.1.10.2. Quando esigenze tecniche o di lavorazione non consentano l'attuazione della norma di cui al punto precedente, devono essere messi a disposizione dei lavoratori mezzi individuali di protezione, in conformita' a quanto e' stabilito nel Titolo III, Capo II.
+2.1.10.1. Il trasporto e l'impiego delle materie e dei prodotti corrosivi o aventi temperature dannose devono effettuarsi con mezzi o sistemi tali da impedire che i lavoratori ne vengano a diretto contatto.
+
+2.1.10.2. Quando esigenze tecniche o di lavorazione non consentano l'attuazione della norma di cui al punto precedente, devono essere messi a disposizione dei lavoratori mezzi individuali di protezione, in conformita' a quanto e' stabilito nel Titolo III, Capo II.
 
 2.1.11.1. Negli stabilimenti o luoghi in cui si producono o si manipolano liquidi corrosivi devono essere predisposte, a portata di mano dei lavoratori, adeguate prese di acqua corrente o recipienti contenenti adatte soluzioni neutralizzanti.
 
-2.1.11.2. Nei casi in cui esista rischio di investimento da liquidi corrosivi, devono essere installati, nei locali di lavorazione o nelle immediate vicinanze, bagni o docce con acqua a temperatura adeguata. 2.1.12. In caso di spandimento di liquidi corrosivi, questi non devono essere assorbiti con stracci, segatura o con altre materie organiche, ma eliminati con lavaggi di acqua o neutralizzati con materie idonee.
+2.1.11.2. Nei casi in cui esista rischio di investimento da liquidi corrosivi, devono essere installati, nei locali di lavorazione o nelle immediate vicinanze, bagni o docce con acqua a temperatura adeguata.
 
-2.1.13. Le disposizioni e le precauzioni prescritte ai punti 3.2.1. e 3.2.2. devono essere osservate, nella parte applicabile, per l'accesso agli ambienti o luoghi, specie sotterranei, ai cunicoli, fogne, pozzi, sottotetti, nei quali esista o sia da temersi la presenza di gas o vapori tossici o asfissianti
+2.1.12. In caso di spandimento di liquidi corrosivi, questi non devono essere assorbiti con stracci, segatura o con altre materie organiche, ma eliminati con lavaggi di acqua o neutralizzati con materie idonee.
+
+2.1.13. Le disposizioni e le precauzioni prescritte ai punti 3.2.1. e 3.2.2. devono essere osservate, nella parte applicabile, per l'accesso agli ambienti o luoghi, specie sotterranei, ai cunicoli, fogne, pozzi, sottotetti, nei quali esista o sia da temersi la presenza di gas o vapori tossici o asfissianti.
 
 2.2. Difesa contro le polveri
 
@@ -474,19 +496,21 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 2.2.3. Ove non sia possibile sostituire il materiale di lavoro polveroso, si devono adottare procedimenti lavorativi in apparecchi chiusi ovvero muniti di sistemi di aspirazione e di raccolta delle polveri, atti ad impedirne la dispersione. L'aspirazione deve essere effettuata, per quanto e' possibile, immediatamente vicino al luogo di produzione delle polveri.
 
-2.2.4. Quando non siano attuabili le misure tecniche di prevenzione indicate nel comma precedente, e la natura del materiale polveroso lo consenta, si deve provvedere all'inumidimento del materiale stesso.
+2.2.4. Quando non siano attuabili le misure tecniche di prevenzione indicate nel punto precedente, e la natura del materiale polveroso lo consenta, si deve provvedere all'inumidimento del materiale stesso.
 
 2.2.5. Qualunque sia il sistema adottato per la raccolta e l'eliminazione delle polveri, il datore di lavoro e' tenuto ad impedire che esse possano rientrare nell'ambiente di lavoro.
 
-2.2.6. Nei lavori all'aperto e nei lavori di breve durata e quando la natura e la concentrazione delle polveri non esigano l'attuazione dei provvedimenti tecnici indicati ai comma precedenti, e non possano essere causa di danno o di incomodo al vicinato, l'organo di vigilanza puo' esonerare il datore di lavoro dagli obblighi previsti dai comma precedenti, prescrivendo, in sostituzione, ove sia necessario, mezzi personali di protezione.
+2.2.6. Nei lavori all'aperto e nei lavori di breve durata e quando la natura e la concentrazione delle polveri non esigano l'attuazione dei provvedimenti tecnici indicati ai punti precedenti, e non possano essere causa di danno o di incomodo al vicinato, l'organo di vigilanza puo' esonerare il datore di lavoro dagli obblighi previsti dai punti precedenti, prescrivendo, in sostituzione, ove sia necessario, mezzi personali di protezione.
 
-2.2.7. I mezzi personali possono altresi' essere prescritti dall'organo di vigilanza, ad integrazione dei provvedimenti previsti al comma terzo e quarto del presente articolo, in quelle operazioni in cui, per particolari difficolta' d'ordine tecnico, i predetti provvedimenti non siano atti a garantire efficacemente la protezione dei lavoratori contro le polveri.
+2.2.7. I mezzi personali possono altresi' essere prescritti dall'organo di vigilanza, ad integrazione dei provvedimenti previsti ai punti 2.2.3 e 2.2.4 del presente articolo, in quelle operazioni in cui, per particolari difficolta' d'ordine tecnico, i predetti provvedimenti non siano atti a garantire efficacemente la protezione dei lavoratori contro le polveri.
 
 3. VASCHE, CANALIZZAZIONI, TUBAZIONI, SERBATOI, RECIPIENTI, SILOS
 
 3.1. Le tubazioni, le canalizzazioni e i recipienti, quali vasche, serbatoi e simili, in cui debbano entrare lavoratori per operazioni di controllo, riparazione, manutenzione o per altri motivi dipendenti dall'esercizio dell'impianto o dell'apparecchio, devono essere provvisti di aperture di accesso aventi dimensioni tali da poter consentire l'agevole recupero di un lavoratore privo di sensi.
 
-3.2.1. Prima di disporre l'entrata di lavoratori nei luoghi di cui al punto precedente, chi sovraintende ai lavori deve assicurarsi che nell'interno non esistano gas o vapori nocivi o una temperatura dannosa e deve, qualora vi sia pericolo, disporre efficienti lavaggi, ventilazione o altre misure idonee. 3.2.2. Colui che sovraintende deve, inoltre, provvedere a far chiudere e bloccare le valvole e gli altri dispositivi dei condotti in comunicazione col recipiente, e a fare intercettare i tratti di tubazione mediante flange cieche o con altri mezzi equivalenti ed a far applicare, sui dispositivi di chiusura o di isolamento, un avviso con l'indicazione del divieto di manovrarli.
+3.2.1. Prima di disporre l'entrata di lavoratori nei luoghi di cui al punto precedente, chi sovraintende ai lavori deve assicurarsi che nell'interno non esistano gas o vapori nocivi o una temperatura dannosa e deve, qualora vi sia pericolo, disporre efficienti lavaggi, ventilazione o altre misure idonee.
+
+3.2.2. Colui che sovraintende deve, inoltre, provvedere a far chiudere e bloccare le valvole e gli altri dispositivi dei condotti in comunicazione col recipiente, e a fare intercettare i tratti di tubazione mediante flange cieche o con altri mezzi equivalenti ed a far applicare, sui dispositivi di chiusura o di isolamento, un avviso con l'indicazione del divieto di manovrarli.
 
 3.2.3. I lavoratori che prestano la loro opera all'interno dei luoghi predetti devono essere assistiti da altro lavoratore, situato all'esterno presso l'apertura di accesso.
 
@@ -500,9 +524,9 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 3.4.3. Per le canalizzazioni nell'interno degli stabilimenti e dei cantieri e per quelle esterne limitatamente ai tratti che servono da piazzali di lavoro non adibiti ad operazioni di carico e scarico, la difesa di cui al punto 3.4.1. deve avere altezza non minore di un metro.
 
-3.4.4. Il presente articolo non si applica quando le vasche, le canalizzazioni, i serbatoi ed i recipienti, hanno una profondita' non superiore a metri uno e non contengono liquidi o materie dannose e sempre che siano adottate altre cautele.
+3.4.4. Quanto previsto ai punti 3.4.1, 3.4.2 e 3.4.3 non si applica quando le vasche, le canalizzazioni, i serbatoi ed i recipienti, hanno una profondita' non superiore a metri uno e non contengono liquidi o materie dannose e sempre che siano adottate altre cautele.
 
-3.5. Nei serbatoi, tini, vasche e simili che abbiano una profondita' di oltre 2 metri e che non siano provvisti di aperture di accesso al fondo, qualora non sia possibile predispone la scala fissa per l'accesso al fondo dei suddetti recipienti devono essere usate scale trasportabili, purche' provviste di ganci di trattenuta.
+3.5. Nei serbatoi, tini, vasche e simili che abbiano una profondita' di oltre 2 metri e che non siano provvisti di aperture di accesso al fondo, qualora non sia possibile predisporre la scala fissa per l'accesso al fondo dei suddetti recipienti devono essere usate scale trasportabili, purche' provviste di ganci di trattenuta.
 
 3.6.1. Le tubazioni e le canalizzazioni e le relative apparecchiature accessorie ed ausiliarie devono essere costruite e collocate in modo che:
 
@@ -516,7 +540,7 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 3.8. I serbatoi tipo silos per materie capaci di sviluppare gas o vapori, esplosivi o nocivi, devono, per garantire la sicurezza dei lavoratori, essere provvisti di appropriati dispositivi o impianti accessori, quali chiusure, impianti di ventilazione, valvole di esplosione.
 
-3 9. . I serbatoi e le vasche contenenti liquidi o materie tossiche, corrosive o altrimenti pericolose, compresa l'acqua a temperatura ustionante, devono essere provvisti:
+3.9.1. I serbatoi e le vasche contenenti liquidi o materie tossiche, corrosive o altrimenti pericolose, compresa l'acqua a temperatura ustionante, devono essere provvisti:
 
 3.9.1.1. di chiusure che per i liquidi e materie tossiche devono essere a tenuta ermetica e per gli altri liquidi e materie dannose essere tali da impedire che i lavoratori possano venire a contatto con il contenuto;
 
@@ -534,7 +558,9 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 3.10.4. di involucro protettivo adeguato alla natura del contenuto.
 
-3.11.1. I recipienti di cui al punto 3.10., compresi quelli vuoti gia' usati, devono essere conservati in posti appositi e separati, con l'indicazione di pieno o vuoto se queste condizioni non sono evidenti. 3.11.2. Quelli vuoti, non destinati ad essere reimpiegati per le stesse materie gia' contenute, devono, subito dopo l'uso, essere resi innocui mediante appropriati lavaggi a fondo, oppure distrutti adottando le necessarie cautele.
+3.11.1. I recipienti di cui al punto 3.10., compresi quelli vuoti gia' usati, devono essere conservati in posti appositi e separati, con l'indicazione di pieno o vuoto se queste condizioni non sono evidenti.
+
+3.11.2. Quelli vuoti, non destinati ad essere reimpiegati per le stesse materie gia' contenute, devono, subito dopo l'uso, essere resi innocui mediante appropriati lavaggi a fondo, oppure distrutti adottando le necessarie cautele.
 
 3.11.3. In ogni caso e' vietato usare recipienti che abbiano gia' contenuto liquidi infiammabili o suscettibili di produrre gas o vapori infiammabili, o materie corrosive o tossiche, per usi diversi da quelli originari, senza che si sia provveduto ad una preventiva completa bonifica del loro interno, con la eliminazione di ogni traccia del primitivo contenuto o dei suoi residui o prodotti secondari di trasformazione.
 
@@ -552,11 +578,13 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 4.2.2. Parimenti l'acqua e le altre sostanze conduttrici non devono essere usate in prossimita' di conduttori, macchine e apparecchi elettrici sotto tensione.
 
-4.2.3. I divieti di cui al presente articolo devono essere resi noti al personale mediante avvisi.
+4.2.3. I divieti di cui ai punti 4.2.1 e 4.2.2 devono essere resi noti al personale mediante avvisi.
 
-4.3.1. Le aziende e le lavorazioni nelle quali si producono, si impiegano, si sviluppano o si detengono prodotti infiammabili, incendiabili o esplodenti e che, per dimensioni, ubicazione ed altre ragioni presentano in caso di incendio gravi pericoli per la incolumita' dei lavoratori sono soggette, ai fini della prevenzione degli incendi, al controllo del Comando provinciale dei vigili del fuoco competente per territorio ad esclusione delle attivita' svolte dal Ministero della difesa per le quali lo stesso Ministero provvede ai controlli e all'attuazione di idonee misure a salvaguardia dell'incolumita' dei lavoratori in conformita' ai provvedimenti specifici emanati in materia di prevenzione incendi.
+4.3. Le aziende e le lavorazioni nelle quali si producono, si impiegano, si sviluppano o si detengono prodotti infiammabili, incendiabili o esplodenti o quelle che, per dimensioni, ubicazione ed altre ragioni presentano in caso di incendio gravi pericoli per la incolumita' dei lavoratori sono soggette, ai fini della prevenzione degli incendi, al controllo del Comando provinciale dei vigili del fuoco competente per territorio ad esclusione delle attivita' svolte dal Ministero della difesa per le quali lo stesso Ministero provvede ai controlli e all'attuazione di idonee misure a salvaguardia dell'incolumita' dei lavoratori in conformita' ai provvedimenti specifici emanati in materia di prevenzione incendi.
 
-4.4. I progetti di nuovi impianti o costruzioni di cui al precedente punto o di modifiche di quelli esistenti alla data di entrata in vigore del presente decreto, devono essere sottoposti al preventivo esame del Comando provinciale dei vigili del fuoco, al quale dovra' essere richiesta la visita di controllo ad impianto o costruzione ultimati, prima dell'inizio delle lavorazioni.
+4.4.1. I progetti di nuovi impianti o costruzioni di cui al precedente punto o di modifiche di quelli esistenti alla data di entrata in vigore del presente decreto, devono essere sottoposti al preventivo parere di conformita' sui progetti, da parte del Comando provinciale dei vigili del fuoco al quale dovra' essere richiesta la visita di controllo ad impianto o costruzione ultimati, prima dell'inizio delle lavorazioni, secondo le procedure di cui all'art. 16 del decreto legislativo 8 marzo 2006 n. 139.
+
+4.4.2. Le aziende e lavorazioni soggette al controllo finalizzato al rilascio del certificato di prevenzione incendi sono determinate con decreto del Presidente della Repubblica da emanarsi ai sensi del comma 1 dell'art. 16 del menzionato decreto legislativo 8 marzo 2006, n. 139. Fino all'emanazione del suddetto regolamento, resta in vigore il decreto del Presidente della Repubblica 26 maggio 1959, n. 689.
 
 4.5.1. Nella fabbricazione, manipolazione, deposito e trasporto di materie infiammabili od esplodenti e nei luoghi ove vi sia pericolo di esplosione o di incendio per la presenza di gas, vapori o polveri, esplosivi o infiammabili, gli impianti, le macchine, gli attrezzi, gli utensili ed i meccanismi in genere non devono nel loro uso dar luogo a riscaldamenti pericolosi o a produzione di scintille.
 
@@ -568,7 +596,7 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 4.6.2. Nei casi indicati al punto precedente le finestre e le altre aperture esistenti negli stessi locali devono essere protette contro la penetrazione dei raggi solari.
 
-4.7.1. Nei locali di cui all'articolo precedente devono essere predisposte nelle pareti o nei solai adeguate superfici di minor resistenza atte a limitare gli effetti delle esplosioni.
+4.7.1. Nei locali di cui al punto precedente devono essere predisposte nelle pareti o nei solai adeguate superfici di minor resistenza atte a limitare gli effetti delle esplosioni.
 
 4.7.2. Dette superfici possono essere anche costituite da normali finestre o da intelaiature a vetri cieche fissate a cerniera ed apribili verso l'esterno sotto l'azione di una limitata pressione.
 
@@ -592,52 +620,6 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 4.11. Nelle installazioni in cui possono svilupparsi gas, vapori o polveri suscettibili di dar luogo a miscele esplosive, devono essere adottati impianti distinti di aspirazione per ogni qualita' di gas, vapore o polvere, oppure adottate altre misure idonee ad evitare i pericoli di esplosione.
 
-5. PRIMO SOCCORSO
-
-5.1. Nelle aziende industriali, e in quelle commerciali che occupano piu' di 25 dipendenti, il datore di lavoro deve tenere i presidi sanitari indispensabili per prestare le prime immediate cure ai lavoratori feriti o colpiti da malore improvviso.
-
-5.2. Detti presidi devono essere contenuti in un pacchetto di medicazione o in una cassetta di pronto soccorso o in una camera di medicazione.
-
-5.3. La quantita' e la specie dei presidi chirurgici e farmaceutici sono definiti dal decreto del Ministro della salute 15 luglio 2003, n. 388 e successive modificazioni.
-
-5.4. Pacchetto di medicazione:
-
-5.4.1. Sono obbligate a tenere un pacchetto di medicazione le aziende industriali che non si trovano nelle condizioni indicate nei successivi punti 5.5. e 5.6., nonche' le aziende commerciali che occupano piu' di 25 dipendenti.
-
-5.5. Cassetta di pronto soccorso:
-
-5.5. I . Sono obbligate a tenere una cassetta di pronto soccorso:
-
-5.5.1.1. le aziende industriali, che occupano fino a 5 dipendenti, quando siano ubicate lontano dai centri abitati provvisti di posto pubblico permanente di pronto soccorso e le attivita' che in esse si svolgono presentino rischi di scoppio, di asfissia, di infezione o di avvelenamento;
-
-5.5.1.2. le aziende industriali, che occupano fino a 50 dipendenti, quando siano ubicate in localita' di difficile accesso o lontane da posti pubblici permanenti di pronto soccorso e le attivita' che in esse si svolgono non presentino i rischi considerati alla lettera a);
-
-5.5.1.3. le aziende industriali, che occupano oltre 5 dipendenti, quando siano ubicate nei centri abitati provvisti di posto pubblico permanente di pronto soccorso e le attivita' che in esse si svolgono presentino rischi di scoppio, di asfissia, di infezione o di avvelenamento;
-
-5.5.1.4. le aziende industriali, che occupano oltre 50 dipendenti, ovunque ubicate che non presentano i rischi particolari sopra indicati.
-
-5.6. Camera di medicazione:
-
-5.6.1. Sono obbligate a tenere la camera di medicazione le aziende industriali che occupano piu' di 5 dipendenti quando siano ubicate lontano dai posti pubblici permanenti di pronto soccorso e le attivita' che in esse si svolgono presentino rischi di scoppio, di asfissia, di infezione o di avvelenamento.
-
-5.6.2. Quando, a giudizio dell'organo di vigilanza, ricorrano particolari condizioni di rischio e di ubicazione, le aziende di cui al precedente punto 5.5., in luogo della cassetta di pronto soccorso, sono obbligate ad allestire la camera di medicazione.
-
-5.6.3. Sono obbligate a tenere la camera di medicazione anche le aziende industriali che occupano piu' di 50 dipendenti soggetti all'obbligo delle visite mediche preventive e periodiche a norma dell'articolo 40 del presente decreto.
-
-5.6.4. La camera di medicazione, oltre a contenere i presidi sanitari previsti al punto 5.1., deve essere convenientemente aerata ed illuminata, riscaldata nella stagione fredda e fornita di un lettino con cuscino e due coperte di lana; di acqua per bere e per lavarsi; di sapone e asciugamani.
-
-5.7. 1 . Nei complessi industriali, ove la distanza dei vari reparti di lavoro dal posto di pronto soccorso della azienda e' tale da non garantire la necessaria tempestivita' delle cure, l'organo di vigilanza puo' prescrivere che l'azienda, oltre a disporre del posto centrale di pronto soccorso, provveda ad istituirne altri localizzati nei reparti piu' lontani o di piu' difficile accesso.
-
-5.7.2. Detti posti di soccorso, quando le lavorazioni non presentino particolari rischi, devono essere dotati del pacchetto di medicazione. L'organo di vigilanza, in relazione al numero degli operai occupati nel reparto ed alla lontananza di questo dal posto di pronto soccorso, puo' prescrivere che sia tenuta, in luogo del pacchetto di medicazione, la cassetta del pronto soccorso.
-
-5.7.3. Quando le lavorazioni eseguite nei vari reparti presentino rischi specifici, l'organo di vigilanza puo' altresi' prescrivere che vi siano sul posto i presidi e le apparecchiature di pronto soccorso ritenuti necessari in relazione alla natura e alla pericolosita' delle lavorazioni.
-
-5.8. Personale sanitario:
-
-5.8.1. Nelle aziende ove i lavoratori sono sottoposti a sorveglianza sanitaria deve essere affisso in luogo ben visibile un cartello indicante il nome, il cognome e il domicilio od il recapito del medico a cui si puo' ricorrere ed eventualmente il numero del suo telefono, oppure il posto di soccorso pubblico piu' vicino all'azienda.
-
-5.8.2. Nelle aziende di cui ai punti 5.5. e 5.6., un infermiere od, in difetto, una persona pratica dei servizi di infermeria, deve essere incaricato di curare la buona conservazione dei locali, degli arredi e dei materiali destinati al pronto soccorso.
-
 6. DISPOSIZIONI RELATIVE ALLE AZIENDE AGRICOLE
 
 6.1. Abitazioni e dormitori:
@@ -648,13 +630,13 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 6.1.1.2 capanne costruite in tutto o in parte con paglia, fieno, canne, frasche o simili, oppure anche tende od altre costruzioni di ventura.
 
-6.1.2. E fatta eccezione per i ricoveri diurni e per i soli lavori non continuativi, ne' periodici che si devono eseguire in localita' distanti piu' di cinque chilometri dal centro abitato, per il qual caso si applicano le disposizioni di cui al punto 1.14.3..
+6.1.2. E' fatta eccezione per i ricoveri diurni e per i soli lavori non continuativi, ne' periodici che si devono eseguire in localita' distanti piu' di cinque chilometri dal centro abitato, per il qual caso si applicano le disposizioni di cui al punto 1.14.3..
 
 6.1.3. E' fatta pure eccezione per i ricoveri dei pastori, quando siano destinati ad essere abitati per la sola durata del pascolo e si debbano cambiare col mutare delle zone a questo di mano in mano assegnate.
 
 6.2. Dormitori temporanei:
 
-6.2.1. Le costruzioni fisse o mobili, adibite ad uso di dormitorio dei lavoratori assunti per lavori stagionali di carattere periodico, devono rispondere alle condizioni prescritte per le costruzioni di cui ai punti 1.14.4.1., 1.14.4.2., 1.14.4.2.1., 1.14.4.2.2., 1.14.4.2.3., 1.14.4.2.4., 1.14.4.2.5., 1.14.4.2.6., 1.14.4.3., 1.14.4.4., 1.14.4.5., 1.14.4.6. del presente decreto.
+6.2.1. Le costruzioni fisse o mobili, adibite ad uso di dormitorio dei lavoratori assunti per lavori stagionali di carattere periodico, devono rispondere alle condizioni prescritte per le costruzioni di cui ai punti 1.14.4.1., 1.14.4.2., 1.14.4.2.1., 1.14.4.2.2., 1.14.4.2.3., 1.14.4.2.4., 1.14.4.2.5., 1.14.4.2.6., 1.14.4.3., 1.14.4.4., 1.14.4.5., 1.14.4.6. del presente allegato.
 
 6.2.2. L'organo di vigilanza puo' prescrivere che i dormitori dispongano dei servizi accessori previsti al punto 1.14.4.6., quando li ritenga necessari in relazione alla natura e alla durata dei lavori, nonche' alle condizioni locali.
 
@@ -684,12 +666,10 @@ I locali delle docce devono essere riscaldati nella stagione fredda ed avere dim
 
 6.5.5. Le concimaie devono essere normalmente situate a distanza non minore di 25 metri dalle abitazioni o dai dormitori nonche' dai depositi e dalle condutture dell'acqua potabile.
 
-6.5.6. Qualora, per difficolta' provenienti dalla ubicazione, non sia possibile mantenere la distanza suddetta, l'Ispettorato del lavoro puo' consentire che la concimaia venga situata anche a distanze minori.
+6.5.6. Qualora, per difficolta' provenienti dalla ubicazione, non sia possibile mantenere la distanza suddetta, l'organo di vigilanza puo' consentire che la concimaia venga situata anche a distanze minori.
 
 6.6. Mezzi di pronto soccorso e di profilassi:
 
-6.6.1. Le aziende che occupano almeno cinque lavoratori, devono tenere il pacchetto di medicazione di cui al punto 6.4.; quando il numero dei lavoratori superi i cinquanta, le aziende devono tenere la cassetta di pronto soccorso di cui al punto predetto.
+6.6.1. Le aziende devono altresi' tenere a disposizione dei lavoratori addetti alla custodia del bestiame i mezzi di disinfezione necessari per evitare il contagio delle malattie infettive.
 
-6.6.2. Le aziende devono altresi' tenere a disposizione dei lavoratori addetti alla custodia del bestiame i mezzi di disinfezione necessari per evitare il contagio delle malattie infettive.
-
-6.6.3. Nelle attivita' concernenti il diserbamento, la distruzione dei parassiti delle piante, dei semi e degli animali, la distruzione dei topi o di altri animali nocivi, nonche' in quelle concernenti la prevenzione e la cura delle malattie infettive del bestiame e le disinfezioni da eseguire nei luoghi e sugli oggetti infetti ed, in genere, nei lavori in cui si adoperano o si producono sostanze asfissianti, tossiche, infettanti o comunque nocive alla salute dei lavoratori, devono essere osservate le disposizioni contenute ai punti 2.1.1., 2.1.2., 2.1.3. e 2.1.4..
+6.6.2. Nelle attivita' concernenti il diserbamento, la distruzione dei parassiti delle piante, dei semi e degli animali, la distruzione dei topi o di altri animali nocivi, nonche' in quelle concernenti la prevenzione e la cura delle malattie infettive del bestiame e le disinfezioni da eseguire nei luoghi e sugli oggetti infetti ed, in genere, nei lavori in cui si adoperano o si producono sostanze asfissianti, tossiche, infettanti o comunque nocive alla salute dei lavoratori, devono essere osservate le disposizioni contenute ai punti 2.1.1., 2.1.2., 2.1.3. e 2.1.4..
