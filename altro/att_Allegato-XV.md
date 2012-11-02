@@ -122,6 +122,8 @@ a) al rischio di investimento da veicoli circolanti nell'area di cantiere;
 
 b) al rischio di seppellimento negli scavi;
 
+b-bis) al rischio di esplosione derivante dall'innesco accidentale di un ordigno bellico inesploso rinvenuto durante le attivita' di scavo;
+
 c) al rischio di caduta dall'alto;
 
 d) al rischio di insalubrita' dell'aria nei lavori in galleria;
