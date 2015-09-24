@@ -90,6 +90,7 @@
 - [Art. 71. · Obblighi del datore di lavoro](art-071.md)
 - [Art. 72. · Obblighi dei noleggiatori e dei concedenti in uso](art-072.md)
 - [Art. 73. · Informazione, formazione e addestramento](art-073.md)
+- [Art. 73-bis. · (Abilitazione alla conduzione dei generatori di vapore).](art-073-bis.md)
 - [Capo II · Uso dei dispositivi di protezione individuale](altro/chp_XVI.md)
 - [Art. 74. · Definizioni](art-074.md)
 - [Art. 75. · Obbligo di uso](art-075.md)
