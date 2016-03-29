@@ -1,8 +1,8 @@
 ## ALLEGATO XLII
 
-Elenco di sostanze, preparati e processi
+Elenco di sostanze, miscele e processi
 
-ELENCO DI SOSTANZE, PREPARATI E PROCESSI
+ELENCO DI SOSTANZE, MISCELE E PROCESSI
 
 1. Produzione di auramina con il metodo Michler.
 

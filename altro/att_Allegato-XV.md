@@ -192,7 +192,7 @@ c) la descrizione dell'attivita' di cantiere, delle modalita' organizzative e de
 
 d) l'elenco dei ponteggi, dei ponti su ruote a torre e di altre opere provvisionali di notevole importanza, delle macchine e degli impianti utilizzati nel cantiere;
 
-e) l'elenco delle sostanze e preparati pericolosi utilizzati nel cantiere con le relative schede di sicurezza;
+e) l'elenco delle sostanze e miscele pericolose utilizzati nel cantiere con le relative schede di sicurezza;
 
 f) l'esito del rapporto di valutazione del rumore;
 

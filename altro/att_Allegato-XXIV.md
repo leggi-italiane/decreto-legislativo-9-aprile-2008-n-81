@@ -106,4 +106,4 @@ I segnali luminosi o acustici devono essere reinseriti immediatamente dopo ogni 
 
 11. Qualora i lavoratori interessati presentino limitazioni delle capacita' uditive o visive, eventualmente a causa dell'uso di mezzi di protezione personale, devono essere adottate adeguate misure supplementari o sostitutive.
 
-12. Le zone, i locali o gli spazi utilizzati per il deposito di quantitativi notevoli di sostanze o preparati pericolosi devono essere segnalati con un cartello di avvertimento appropriato, conformemente all'allegato XXV, punto 3.2, o indicati conformemente all'allegato XXVI, punto 1, tranne nel caso in cui l'etichettatura dei diversi imballaggi o recipienti stessi sia sufficiente a tale scopo.
+12. Le zone, i locali o gli spazi utilizzati per il deposito di quantitativi notevoli di sostanze o miscele pericolose devono essere segnalati con un cartello di avvertimento appropriato, conformemente all'allegato XXV, punto 3.2, o indicati conformemente all'allegato XXVI, punto 1, tranne nel caso in cui l'etichettatura dei diversi imballaggi o recipienti stessi sia sufficiente a tale scopo.
