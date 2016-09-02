@@ -12,7 +12,9 @@ L'etichettatura di cui al primo comma puo' essere:
 
 \- completata da ulteriori informazioni, quali il nome e/o la formula della sostanza o miscela pericolosa e dai dettagli sui rischi connessi;
 
-\- completata o sostituita, per quanto riguarda il trasporto di recipienti sul luogo di lavoro, da cartelli che siano applicabili in tutta l'Unione per il trasporto di sostanze o miscele pericolose. 2. La segnaletica di cui sopra deve essere applicata come segue:
+\- completata o sostituita, per quanto riguarda il trasporto di recipienti sul luogo di lavoro, da cartelli che siano applicabili in tutta l'Unione per il trasporto di sostanze o miscele pericolose.
+
+2. La segnaletica di cui sopra deve essere applicata come segue:
 
 \- sul lato visibile o sui lati visibili;
 
