@@ -1,8 +1,8 @@
 ## ALLEGATO XLII
 
-Elenco di sostanze, miscele e processi
+Elenco di Sostanze, Miscele e Processi
 
-ELENCO DI SOSTANZE, MISCELE E PROCESSI
+Elenco di sostanze, miscele e processi
 
 1. Produzione di auramina con il metodo Michler.
 
@@ -12,4 +12,6 @@ ELENCO DI SOSTANZE, MISCELE E PROCESSI
 
 4. Processo agli acidi forti nella fabbricazione di alcool isopropilico.
 
-5. Il lavoro comportante l'esposizione a polvere di legno duro.
+5. Il lavoro comportante l'esposizione a polveri di legno duro.
+
+6. Lavori comportanti esposizione a polvere di silice cristallina respirabile generata da un procedimento di lavorazione.
