@@ -4,263 +4,193 @@ INDICAZIONI SU MISURE E LIVELLI DI CONTENIMENTO
 
 Le misure previste nel presente allegato devono essere applicate secondo la natura delle attivita', la valutazione del rischio per i lavoratori e la natura dell'agente biologico in questione.
 
-Nella tabella, «raccomandato» significa che le misure dovrebbero essere applicate in linea di principio, a meno che i risultati della valutazione del rischio non indichino il contrario.
+Nella tabella, 'raccomandato' significa che le misure dovrebbero essere applicate in linea di principio, a meno che i risultati della valutazione del rischio non indichino il contrario.
 
-=====================================================================
+\+----------------------------+--------------------------------------+
 
-| A. Misure di | B. Livelli di contenimento |
+| | B. Livelli di contenimento |
 
-| contenimento | |
+|A. Misure di contenimento +--------------------------------------+
 
-| +================+================+===============+
+| |2 |3 |4 |
 
-| | 2 | 3 | 4 |
-
-\+=================+================+================+===============+
+\+----------------------------+---------+-------------+--------------+
 
 |Luogo di lavoro |
 
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
-|1. Il luogo di | | | |
+|1. Il luogo di lavoro deve | | | |
 
-|lavoro deve | | | |
+|essere separato da qualsiasi| | | |
 
-|essere separato | | | |
+|altra attivita' svolta nello| | | |
 
-|da qualsiasi | | | |
+|stesso edificio |No |Raccomandato |Si' |
 
-|altra attivita' | | | |
+\+----------------------------+---------+-------------+--------------+
 
-|svolta nello | | | |
+|2. Il luogo di lavoro deve | | | |
 
-|stesso edificio | No | Raccomandato | Si' |
+|essere sigillabile in modo | | | |
 
-\+-----------------+----------------+----------------+---------------+
+|da consentire la fumigazione|No |Raccomandato |Si' |
 
-|2. Il luogo di | | | |
-
-|lavoro deve | | | |
-
-|essere | | | |
-
-|sigillabile in | | | |
-
-|modo da | | | |
-
-|consentire la | | | |
-
-|fumigazione | No | Raccomandato | Si' |
-
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
 |Impianti |
 
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
-|3. Il materiale | | | |
+|3. Il materiale infetto, | | | |
 
-|infetto, compreso| | | |
+|compreso qualsiasi animale, | |Si', in caso | |
 
-|qualsiasi | | | |
+|deve essere manipolato in | |di infe- | |
 
-|animale, deve | | | |
+|cabine di sicurezza o in | |zione tras- | |
 
-|essere manipolato| | | |
+|condizioni di isolamento o |Se del |messa per via| |
 
-|in cabine di | | | |
+|di adeguato contenimento |caso |aerea |Si' |
 
-|sicurezza o in | | | |
-
-|condizioni di | |Si', in caso di | |
-
-|isolamento o di | | infezione | |
-
-|adeguato | | trasmessa per | |
-
-|contenimento | Se del caso | via aerea | Si' |
-
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
 |Attrezzature |
 
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
-|4. L'aria in | | | |
+|4. L'aria in entrata e in | | | |
 
-|entrata e in | | | |
+|uscita dal luogo di lavoro | |Si', per | |
 
-|uscita dal luogo | | | |
+|deve essere filtrata con un | |l'aria in |Si', per |
 
-|di lavoro deve | | | |
+|sistema di filtrazione | |entrata e |l'aria in |
 
-|essere filtrata | | | |
+|HEPA(1) o simile |No |in uscita |uscita |
 
-|con un sistema di| |Si', per l'aria | |
+\+----------------------------+---------+-------------+--------------+
 
-|filtrazione | |in entrata e in |Si', per l'aria|
+| | |Si', per | |
 
-|HEPA(1) o simile | No | uscita | in uscita |
+| | |bancone, | |
 
-\+-----------------+----------------+----------------+---------------+
+| | |pavimento e | |
 
-| | | Si', per | |
+| | |altre super- | |
 
-| | | bancone, | |
+| | |fici deter- |Si' per ban- |
 
-| | | pavimento e | |
+| |Si', per |minate nella |cone, pareti, |
 
-| | |altre superfici | Si' per |
+|5. Superfici impermeabili |bancone e|valutazione |pavimento e |
 
-|5. Superfici | | determinate | bancone, |
+|all'acqua e facili da pulire|pavimento|del rischio |soffitto |
 
-|impermeabili | | nella | pareti, |
+\+----------------------------+---------+-------------+--------------+
 
-|all'acqua e |Si', per bancone|valutazione del | pavimento e |
+|6. Il luogo di lavoro deve | | | |
 
-|facili da pulire | e pavimento | rischio | soffitto |
+|essere mantenuto a una | | | |
 
-\+-----------------+----------------+----------------+---------------+
+|pressione negativa rispetto | | | |
 
-|6. Il luogo di | | | |
+|alla pressione atmosferica |No |Raccomandato |Si' |
 
-|lavoro deve | | | |
+\+----------------------------+---------+-------------+--------------+
 
-|essere mantenuto | | | |
+|7. Superfici resistenti ad | | | |
 
-|a una pressione | | | |
+|acidi, alcali, solventi e |Racco- | | |
 
-|negativa rispetto| | | |
+|disinfettanti |mandato |Si' |Si' |
 
-|alla pressione | | | |
-
-|atmosferica | No | Raccomandato | Si' |
-
-\+-----------------+----------------+----------------+---------------+
-
-|7. Superfici | | | |
-
-|resistenti ad | | | |
-
-|acidi, alcali, | | | |
-
-|solventi e | | | |
-
-|disinfettanti | Raccomandato | Si' | Si' |
-
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
 |Sistema di funzionamento |
 
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
-|8. L'accesso deve| | | |
+| | | |Si', attra- |
 
-|essere limitato | | |Si', attraverso|
+|8. L'accesso deve essere | | |verso una zona|
 
-|soltanto agli | | |una zona filtro|
+|limitato soltanto agli |Racco- | |filtro (air- |
 
-|operatori addetti| Raccomandato | Si' | (airlock)(2) |
+|operatori addetti |mandato |Si' |lock)(2) |
 
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
-|9. Controllo | | | |
+|9. Controllo efficace dei | | | |
 
-|efficace dei | | | |
+|vettori, per esempio |Racco- | | |
 
-|vettori, per | | | |
+|roditori e insetti |mandato |Si' |Si' |
 
-|esempio roditori | | | |
+\+----------------------------+---------+-------------+--------------+
 
-|e insetti | Raccomandato | Si' | Si' |
+|10. Procedure specifiche di | | | |
 
-\+-----------------+----------------+----------------+---------------+
+|disinfezione |Si' |Si' |Si' |
 
-|10. Procedure | | | |
+\+----------------------------+---------+-------------+--------------+
 
-|specifiche di | | | |
+| | | |Si', stoc- |
 
-|disinfezione | Si' | Si' | Si' |
+|11. Stoccaggio in condizioni| | |caggio in |
 
-\+-----------------+----------------+----------------+---------------+
+|di sicurezza dell'agente | | |condizioni |
 
-|11. Stoccaggio in| | | |
+|biologico |Si' |Si' |di sicurezza |
 
-|condizioni di | | | |
+\+----------------------------+---------+-------------+--------------+
 
-|sicurezza | | |Si', stoccaggio|
+|12. Il personale deve fare | | | |
 
-|dell'agente | | | in condizioni |
+|una doccia prima di uscire | |Racco- | |
 
-|biologico | Si' | Si' | di sicurezza |
+|dall'area di contenimento |No |mandato |Raccomandato |
 
-\+-----------------+----------------+----------------+---------------+
-
-|12. Il personale | | | |
-
-|deve fare una | | | |
-
-|doccia prima di | | | |
-
-|uscire dall'area | | | |
-
-|di contenimento | No | Raccomandato | Raccomandato |
-
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
 |Rifiuti |
 
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
 |13. Processo di | | | |
 
-|inattivazione | | | |
+|inattivazione convalidato | | | |
 
-|convalidato per | | | |
+|per lo smaltimento sicuro |Racco- |Si', sul sito| |
 
-|lo smaltimento | | | |
+|delle carcasse di animali |mandato |o fuori sito |Si', sul sito |
 
-|sicuro delle | | | |
-
-|carcasse di | |Si', sul sito o | |
-
-|animali | Raccomandato | fuori sito | Si', sul sito |
-
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
 |Altre misure |
 
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
-|14. Il | | | |
+|14. Il laboratorio deve | | | |
 
-|laboratorio deve | | | |
+|contenere la propria | |Racco- | |
 
-|contenere la | | | |
+|attrezzatura |No |mandato |Si' |
 
-|propria | | | |
+\+----------------------------+---------+-------------+--------------+
 
-|attrezzatura | No | Raccomandato | Si' |
+|15. Presenza di una finestra| | | |
 
-\+-----------------+----------------+----------------+---------------+
+|di osservazione, o di una | | | |
 
-|15. Presenza di | | | |
+|soluzione alternativa, che | | | |
 
-|una finestra di | | | |
+|consenta di vedere gli |Racco- | | |
 
-|osservazione, o | | | |
+|occupanti |mandato |Raccomandato |Si' |
 
-|di una soluzione | | | |
-
-|alternativa, che | | | |
-
-|consenta di | | | |
-
-|vedere gli | | | |
-
-|occupanti | Raccomandato | Raccomandato | Si' |
-
-\+-----------------+----------------+----------------+---------------+
+\+----------------------------+---------+-------------+--------------+
 
 (1) HEPA: filtro antiparticolato ad alta efficienza
 

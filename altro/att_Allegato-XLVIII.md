@@ -2,7 +2,7 @@
 
 CONTENIMENTO PER PROCESSI INDUSTRIALI
 
-Nella tabella, «raccomandato» significa che le misure dovrebbero essere applicate in linea di principio, a meno che i risultati della valutazione del rischio non indichino il contrario.
+Nella tabella, 'raccomandato' significa che le misure dovrebbero essere applicate in linea di principio, a meno che i risultati della valutazione del rischio non indichino il contrario.
 
 Agenti biologici del gruppo 1
 
@@ -12,269 +12,237 @@ Agenti biologici dei gruppi 2, 3 e 4
 
 Puo' essere opportuno selezionare e combinare le prescrizioni di contenimento delle diverse categorie sottoindicate in base ad una valutazione del rischio connesso ad un particolare processo o a una sua parte.
 
-=====================================================================
+\+--------------------------+--------------------------------------+
 
-| A. Misure di | B. Livelli di contenimento |
+| |B. Livelli di contenimento |
 
-| contenimento | |
+|A. Misure di contenimento +------------+------------+------------+
 
-| +==============+==============+===============+
+| |2 |3 |4 |
 
-| | 2 | 3 | 4 |
-
-\+=====================+==============+==============+===============+
+\+--------------------------+------------+------------+------------+
 
 |Informazioni generali |
 
-\+---------------------+--------------+--------------+---------------+
+\+--------------------------+------------+------------+------------+
 
-|1. Gli organismi vivi| | | |
+|1. Gli organismi vivi | | | |
 
-|devono essere | | | |
+|devono essere manipolati | | | |
 
-|manipolati in un | | | |
+|in un sistema che separi | | | |
 
-|sistema che separi | | | |
+|fisicamente il processo | | | |
 
-|fisicamente il | | | |
+|dall'ambiente |Si' |Si' |Si' |
 
-|processo | | | |
+\+--------------------------+------------+------------+------------+
 
-|dall'ambiente | Si' | Si' | Si' |
+|2. I gas di scarico del | | | |
 
-\+---------------------+--------------+--------------+---------------+
+|sistema chiuso devono |minimizzare | | |
 
-|2. I gas di scarico | | | |
+|essere trattati in modo |la |impedire la |impedire la |
 
-|del sistema chiuso | | | |
+|da: |dispersione |dispersione |dispersione |
 
-|devono essere |minimizzare la| impedire la | impedire la |
-
-|trattati in modo da: | dispersione | dispersione | dispersione |
-
-\+---------------------+--------------+--------------+---------------+
+\+--------------------------+------------+------------+------------+
 
 |3. Il prelievo di | | | |
 
-|campioni, l'aggiunta | | | |
+|campioni, l'aggiunta di | | | |
 
-|di materiale a un | | | |
+|materiale a un sistema | | | |
 
-|sistema chiuso e il | | | |
+|chiuso e il trasferimento | | | |
 
-|trasferimento di | | | |
+|di organismi vivi ad un | | | |
 
-|organismi vivi ad un | | | |
+|altro sistema chiuso |minimizzare | | |
 
-|altro sistema chiuso | | | |
+|devono essere effettuati |la |impedire la |impedire la |
 
-|devono essere | | | |
+|in modo da: |dispersione |dispersione |dispersione |
 
-|effettuati in modo |minimizzare la| impedire la | impedire la |
+\+--------------------------+------------+------------+------------+
 
-|da: | dispersione | dispersione | dispersione |
+|4. La massa dei fluidi di |inattivati |inattivati |inattivati |
 
-\+---------------------+--------------+--------------+---------------+
+|coltura non puo' essere |con mezzi |con mezzi |con mezzi |
 
-|4. La massa dei | | | |
+|rimossa dal sistema chiuso|chimici o |chimici o |chimici o |
 
-|fluidi di coltura non| | | |
+|a meno che gli organismi |fisici |fisici |fisici |
 
-|puo' essere rimossa | | | |
+|vivi non siano stati: |convalidati |convalidati |convalidati |
 
-|dal sistema chiuso a |inattivati con|inattivati con|inattivati con |
+\+--------------------------+------------+------------+------------+
 
-|meno che gli |mezzi chimici |mezzi chimici |mezzi chimici o|
+| |minimizzare | | |
 
-|organismi vivi non | o fisici | o fisici | fisici |
+|5. I sigilli devono essere|la |impedire la |impedire la |
 
-|siano stati: | convalidati | convalidati | convalidati |
+|progettati in modo da: |dispersione |dispersione |dispersione |
 
-\+---------------------+--------------+--------------+---------------+
+\+--------------------------+------------+------------+------------+
 
-|5. I sigilli devono | | | |
+|6. L'area controllata deve| | | |
 
-|essere progettati in |minimizzare la| impedire la | impedire la |
+|essere progettata in modo | | | |
 
-|modo da: | dispersione | dispersione | dispersione |
+|da trattenere l'intero | | | |
 
-\+---------------------+--------------+--------------+---------------+
-
-|6. L'area controllata| | | |
-
-|deve essere | | | |
-
-|progettata in modo da| | | |
-
-|trattenere l'intero | | | |
-
-|contenuto del sistema| | | |
+|contenuto del sistema | | | |
 
 |chiuso in caso di | | | |
 
-|fuoriuscita | No | Raccomandato | Si' |
+|fuoriuscita |No |Raccomandato|Si' |
 
-\+---------------------+--------------+--------------+---------------+
+\+--------------------------+------------+------------+------------+
 
-|7. L'area controllata| | | |
+|7. L'area controllata deve| | | |
 
-|deve essere | | | |
-
-|sigillabile in modo | | | |
+|essere sigillabile in modo| | | |
 
 |da consentire la | | | |
 
-|fumigazione | No | Raccomandato | Si' |
+|fumigazione |No |Raccomandato|Si' |
 
-\+---------------------+--------------+--------------+---------------+
+\+--------------------------+------------+------------+------------+
 
 |Impianti | |
 
-\+---------------------+--------------+--------------+---------------+
+\+--------------------------+------------+------------+------------+
 
-|8. Il personale deve | | | |
+|8. Il personale deve avere| | | |
 
-|avere accesso a | | | |
+|accesso a impianti di | | | |
 
-|impianti di | | | |
+|decontaminazione e di | | | |
 
-|decontaminazione e di| | | |
+|lavaggio |Si' |Si' |Si' |
 
-|lavaggio | Si' | Si' | Si' |
-
-\+---------------------+--------------+--------------+---------------+
+\+--------------------------+------------+------------+------------+
 
 |Attrezzature |
 
-\+---------------------+--------------+--------------+---------------+
+\+--------------------------+------------+------------+------------+
 
-|9. L'aria in entrata | | | |
+|9. L'aria in entrata e in | | | |
 
-|e in uscita dall'area| | | |
+|uscita dall'area | | | |
 
-|controllata deve | | | |
+|controllata deve essere | | | |
 
-|essere filtrata con | | | |
+|filtrata con un sistema di| | | |
 
-|un sistema di | | | |
+|filtrazione HEPA (1) |No |Raccomandato|Si' |
 
-|filtrazione HEPA (1) | No | Raccomandato | Si' |
+\+--------------------------+------------+------------+------------+
 
-\+---------------------+--------------+--------------+---------------+
+|10. L'area controllata | | | |
 
-|10. L'area | | | |
+|deve essere mantenuta a | | | |
 
-|controllata deve | | | |
+|una pressione negativa | | | |
 
-|essere mantenuta a | | | |
+|rispetto alla pressione | | | |
 
-|una pressione | | | |
+|atmosferica |No |Raccomandato|Si' |
 
-|negativa rispetto | | | |
+\+--------------------------+------------+------------+------------+
 
-|alla pressione | | | |
+|11. L'area controllata | | | |
 
-|atmosferica | No | Raccomandato | Si' |
+|deve essere adeguatamente | | | |
 
-\+---------------------+--------------+--------------+---------------+
+|ventilata per ridurre al | | | |
 
-|11. L'area | | | |
+|minimo la contaminazione | | | |
 
-|controllata deve | | | |
+|dell'aria |Raccomandato|Raccomandato|Si' |
 
-|essere adeguatamente | | | |
+\+--------------------------+------------+------------+------------+
 
-|ventilata per ridurre| | | |
+|Sistema di funzionamento |
 
-|al minimo la | | | |
+\+--------------------------+------------+------------+------------+
 
-|contaminazione | | | |
+|12. I sistemi chiusi (2) | | | |
 
-|dell'aria | Raccomandato | Raccomandato | Si' |
+|devono essere situati | | |Si', e |
 
-\+---------------------+--------------+--------------+---------------+
+|all'interno di un'area | | |costruiti a |
 
-|Sistema di |
+|controllata |Raccomandato|Raccomandato|tal fine |
 
-|funzionamento |
+\+--------------------------+------------+------------+------------+
 
-\+---------------------+--------------+--------------+---------------+
+|13. Affissione di avvisi | | | |
 
-|12. I sistemi | | | |
+|di pericolo biologico |Raccomandato|Si' |Si' |
 
-|chiusi (2) devono | | | |
+\+--------------------------+------------+------------+------------+
 
-|essere situati | | | Si', e |
+| | | |Si', |
 
-|all'interno di | | |costruiti a tal|
+| | | |attraverso |
 
-|un'area controllata | Raccomandato | Raccomandato | fine |
+| | | |una zona |
 
-\+---------------------+--------------+--------------+---------------+
+|14. L'accesso deve essere | | |filtro |
 
-|13. Affissione di | | | |
+|limitato soltanto al | | |(airlock) |
 
-|avvisi di pericolo | | | |
+|personale addetto |Raccomandato|Si' |(3) |
 
-|biologico | Raccomandato | Si' | Si' |
+\+--------------------------+------------+------------+------------+
 
-\+---------------------+--------------+--------------+---------------+
+|15. Il personale deve fare| | | |
 
-|14. L'accesso deve | | | |
+|una doccia prima di uscire| | | |
 
-|essere limitato | | |Si', attraverso|
+|dall'area controllata |No |Raccomandato|Si' |
 
-|soltanto al personale| | |una zona filtro|
+\+--------------------------+------------+------------+------------+
 
-|addetto | Raccomandato | Si' | (airlock) (3) |
+|16. Il personale deve |Si', | |Si', cambio |
 
-\+---------------------+--------------+--------------+---------------+
+|indossare indumenti |indumenti da| |completo di |
 
-|15. Il personale deve| | | |
+|protettivi |lavoro |Si' |indumenti |
 
-|fare una doccia prima| | | |
+\+--------------------------+------------+------------+------------+
 
-|di uscire dall'area | | | |
+|Rifiuti |
 
-|controllata | No | Raccomandato | Si' |
+\+--------------------------+------------+------------+------------+
 
-\+---------------------+--------------+--------------+---------------+
+|17. Gli effluenti dei | | | |
 
-|16. Il personale deve| | | Si', cambio |
+|lavandini e delle docce | | | |
 
-|indossare indumenti |Si', indumenti| | completo di |
+|devono essere raccolti e | | | |
 
-|protettivi | da lavoro | Si' | indumenti |
+|inattivati prima dello | | | |
 
-\+---------------------+--------------+--------------+---------------+
+|scarico |No |Raccomandato|Si' |
 
-| Rifiuti |
+\+--------------------------+------------+------------+------------+
 
-\+---------------------+--------------+--------------+---------------+
+| |Inattivati |Inattivati |Inattivati |
 
-|17. Gli effluenti dei| | | |
+| |con mezzi |con mezzi |con mezzi |
 
-|lavandini e delle | | | |
+|18. Trattamento degli |chimici o |chimici o |chimici o |
 
-|docce devono essere | | | |
+|effluenti prima dello |fisici |fisici |fisici |
 
-|raccolti e inattivati| | | |
+|scarico finale |convalidati |convalidati |convalidati |
 
-|prima dello scarico | No | Raccomandato | Si' |
+\+--------------------------+------------+------------+------------+
 
-\+---------------------+--------------+--------------+---------------+
-
-| |Inattivati con|Inattivati con|Inattivati con |
-
-|18. Trattamento degli|mezzi chimici |mezzi chimici |mezzi chimici o|
-
-|effluenti prima dello| o fisici | o fisici | fisici |
-
-|scarico finale | convalidati | convalidati | convalidati |
-
-\+---------------------+--------------+--------------+---------------+
-
-(1) HEPA:filtro antiparticolato ad alta efficienza (High Efficiency Particulate Air filter)
+(1) HEPA: filtro antiparticolato ad alta efficienza (High Efficiency Particulate Air Filter)
 
 (2) Sistema chiuso: un sistema che separa fisicamente il processo dall'ambiente (per esempio vasche di incubazione, serbatoi ecc.).
 
