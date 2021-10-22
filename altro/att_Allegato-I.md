@@ -1,51 +1,129 @@
-## Allegato I
+## ALLEGATO I
 
-Gravi violazioni ai fini dell'adozione del provvedimento di
+(articolo 14, comma 1)
 
-sospensione dell'attivita' imprenditoriale
+Fattispecie di violazione ai fini dell'adozione dei provvedimenti di cui all'articolo 14
 
-Violazioni che espongono a rischi di carattere generale
+\+=======+===============================+=======================+
 
-\- Mancata elaborazione del documento di valutazione dei rischi;
+| | | IMPORTO SOMMA |
 
-\- Mancata elaborazione del Piano di Emergenza ed evacuazione;
+| | FATTISPECIE | AGGIUNTIVA |
 
-\- Mancata formazione ed addestramento;
+\+=======+===============================+=======================+
 
-\- Mancata costituzione del servizio di prevenzione e protezione e
+| |Mancata elaborazione del | |
 
-nomina del relativo responsabile;
+| |documento di valutazione dei | |
 
-\- Mancata elaborazione piano operativo di sicurezza (POS);
+| 1 |rischi |Euro 2.500 |
 
-Violazioni che espongono al rischio di caduta dall'alto
+\+-------+-------------------------------+-----------------------+
 
-\- Mancata fornitura del dispositivo di protezione individuale contro
+| |Mancata elaborazione del Piano | |
 
-le cadute dall'alto;
+| 2 |di Emergenza ed evacuazione |Euro 2.500 |
 
-\- Mancanza di protezioni verso il vuoto.
+\+-------+-------------------------------+-----------------------+
 
-Violazioni che espongono al rischio di seppellimento
+| |Mancata formazione ed |Euro 300 per ciascun |
 
-\- Mancata applicazione delle armature di sostegno, fatte salve le
+| 3 |addestramento |lavoratore interessato |
 
-prescrizioni desumibili dalla relazione tecnica di consistenza del terreno.
+\+-------+-------------------------------+-----------------------+
 
-Violazioni che espongono al rischio di elettrocuzione
+| |Mancata costituzione del | |
 
-\- Lavori in prossimita' di linee elettriche in assenza di
+| |servizio di prevenzione e | |
 
-disposizioni organizzative e procedurali idonee a proteggere i lavoratori dai conseguenti rischi;
+| |protezione e nomina del | |
 
-\- Presenza di conduttori nudi in tensione in assenza di disposizioni
+| 4 |relativo responsabile |Euro 3.000 |
 
-organizzative e procedurali idonee a proteggere i lavoratori dai conseguenti rischi;
+\+-------+-------------------------------+-----------------------+
 
-\- Mancanza protezione contro i contatti diretti ed indiretti
+| |Mancata elaborazione piano | |
 
-(impianto di terra, interruttore magnetotermico, interruttore differenziale).
+| 5 |operativo di sicurezza (POS) |Euro 2.500 |
 
-Violazioni che espongono al rischio d'amianto
+\+-------+-------------------------------+-----------------------+
 
-Mancata notifica all'organo di vigilanza prima dell'inizio dei lavori che possono comportare il rischio di esposizione ad amianto.
+| |Mancata fornitura del | |
+
+| |dispositivo di protezione | |
+
+| |individuale contro le cadute |Euro 300 per ciascun |
+
+| 6 |dall'alto |lavoratore interessato |
+
+\+-------+-------------------------------+-----------------------+
+
+| |Mancanza di protezioni verso il| |
+
+| 7 |vuoto |Euro 3.000 |
+
+\+-------+-------------------------------+-----------------------+
+
+| |Mancata applicazione delle | |
+
+| |armature di sostegno, fatte | |
+
+| |salve le prescrizioni | |
+
+| |desumibili dalla relazione | |
+
+| |tecnica di consistenza del | |
+
+| 8 |terreno |Euro 3.000 |
+
+\+-------+-------------------------------+-----------------------+
+
+| |Lavori in prossimita' di linee | |
+
+| |elettriche in assenza di | |
+
+| |disposizioni organizzative e | |
+
+| |procedurali idonee a proteggere| |
+
+| |i lavoratori dai conseguenti | |
+
+| 9 |rischi |Euro 3.000 |
+
+\+-------+-------------------------------+-----------------------+
+
+| |Presenza di conduttori nudi in | |
+
+| |tensione in assenza di | |
+
+| |disposizioni organizzative e | |
+
+| |procedurali idonee a proteggere| |
+
+| |i lavoratori dai conseguenti | |
+
+| 10 |rischi |Euro 3.000 |
+
+\+-------+-------------------------------+-----------------------+
+
+| |Mancanza protezione contro i | |
+
+| |contatti diretti ed indiretti | |
+
+| |(impianto di terra, | |
+
+| |interruttore magnetotermico, | |
+
+| 11 |interruttore differenziale) |Euro 3.000 |
+
+\+-------+-------------------------------+-----------------------+
+
+| |Omessa vigilanza in ordine alla| |
+
+| |rimozione o modifica dei | |
+
+| |dispositivi di sicurezza o di | |
+
+| 12 |segnalazione o di controllo |Euro 3.000 |
+
+\+-------+-------------------------------+-----------------------+
