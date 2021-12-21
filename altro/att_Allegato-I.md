@@ -4,126 +4,96 @@
 
 Fattispecie di violazione ai fini dell'adozione dei provvedimenti di cui all'articolo 14
 
-\+=======+===============================+=======================+
+FATTISPECIE
 
-| | | IMPORTO SOMMA |
+IMPORTO SOMMA AGGIUNTIVA
 
-| | FATTISPECIE | AGGIUNTIVA |
+1
 
-\+=======+===============================+=======================+
+Mancata elaborazione del documento di valutazione dei rischi
 
-| |Mancata elaborazione del | |
+Euro 2.500
 
-| |documento di valutazione dei | |
+2
 
-| 1 |rischi |Euro 2.500 |
+Mancata elaborazione del Piano di Emergenza ed evacuazione
 
-\+-------+-------------------------------+-----------------------+
+Euro 2.500
 
-| |Mancata elaborazione del Piano | |
+3
 
-| 2 |di Emergenza ed evacuazione |Euro 2.500 |
+Mancata formazione ed addestramento
 
-\+-------+-------------------------------+-----------------------+
+Euro 300 per ciascun lavoratore interessato
 
-| |Mancata formazione ed |Euro 300 per ciascun |
+4
 
-| 3 |addestramento |lavoratore interessato |
+Mancata costituzione del servizio di prevenzione e protezione e nomina del relativo responsabile
 
-\+-------+-------------------------------+-----------------------+
+Euro 3.000
 
-| |Mancata costituzione del | |
+5
 
-| |servizio di prevenzione e | |
+Mancata elaborazione piano operativo di sicurezza (POS)
 
-| |protezione e nomina del | |
+Euro 2.500
 
-| 4 |relativo responsabile |Euro 3.000 |
+6
 
-\+-------+-------------------------------+-----------------------+
+Mancata fornitura del dispositivo di protezione individuale contro le cadute dall'alto
 
-| |Mancata elaborazione piano | |
+Euro 300 per ciascun lavoratore interessato
 
-| 5 |operativo di sicurezza (POS) |Euro 2.500 |
+7
 
-\+-------+-------------------------------+-----------------------+
+Mancanza di protezioni verso il vuoto
 
-| |Mancata fornitura del | |
+Euro 3.000
 
-| |dispositivo di protezione | |
+8
 
-| |individuale contro le cadute |Euro 300 per ciascun |
+Mancata applicazione delle armature di sostegno, fatte salve le prescrizioni desumibili dalla relazione tecnica di consistenza del terreno
 
-| 6 |dall'alto |lavoratore interessato |
+Euro 3.000
 
-\+-------+-------------------------------+-----------------------+
+9
 
-| |Mancanza di protezioni verso il| |
+Lavori in prossimita' di linee elettriche in assenza di disposizioni organizzative e procedurali idonee a proteggere i lavoratori dai conseguenti rischi
 
-| 7 |vuoto |Euro 3.000 |
+Euro 3.000
 
-\+-------+-------------------------------+-----------------------+
+10
 
-| |Mancata applicazione delle | |
+Presenza di conduttori nudi in tensione in assenza di disposizioni organizzative e procedurali idonee a proteggere i lavoratori dai conseguenti rischi
 
-| |armature di sostegno, fatte | |
+Euro 3.000
 
-| |salve le prescrizioni | |
+11
 
-| |desumibili dalla relazione | |
+Mancanza di protezione contro i contatti diretti ed indiretti (impianto di terra, interruttore magnetotermico, interruttore differenziale)
 
-| |tecnica di consistenza del | |
+Euro 3.000
 
-| 8 |terreno |Euro 3.000 |
+12
 
-\+-------+-------------------------------+-----------------------+
+Omessa vigilanza in ordine alla rimozione o modifica dei dispositivi di sicurezza o di segnalazione o di controllo
 
-| |Lavori in prossimita' di linee | |
+Euro 3.000
 
-| |elettriche in assenza di | |
+12-
 
-| |disposizioni organizzative e | |
+bis
 
-| |procedurali idonee a proteggere| |
+Mancata notifica all'organo
 
-| |i lavoratori dai conseguenti | |
+di vigilanza prima
 
-| 9 |rischi |Euro 3.000 |
+dell'inizio dei lavori che
 
-\+-------+-------------------------------+-----------------------+
+possono comportare il
 
-| |Presenza di conduttori nudi in | |
+rischio di esposizione
 
-| |tensione in assenza di | |
+all'amianto
 
-| |disposizioni organizzative e | |
-
-| |procedurali idonee a proteggere| |
-
-| |i lavoratori dai conseguenti | |
-
-| 10 |rischi |Euro 3.000 |
-
-\+-------+-------------------------------+-----------------------+
-
-| |Mancanza protezione contro i | |
-
-| |contatti diretti ed indiretti | |
-
-| |(impianto di terra, | |
-
-| |interruttore magnetotermico, | |
-
-| 11 |interruttore differenziale) |Euro 3.000 |
-
-\+-------+-------------------------------+-----------------------+
-
-| |Omessa vigilanza in ordine alla| |
-
-| |rimozione o modifica dei | |
-
-| |dispositivi di sicurezza o di | |
-
-| 12 |segnalazione o di controllo |Euro 3.000 |
-
-\+-------+-------------------------------+-----------------------+
+Euro 3.000
