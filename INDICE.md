@@ -31,7 +31,7 @@
 - [Art. 24. · Obblighi degli installatori](art-024.md)
 - [Art. 25. · Obblighi del medico competente](art-025.md)
 - [Art. 26. · Obblighi connessi ai contratti d'appalto o d'opera o di somministrazione](art-026.md)
-- [Art. 27. · Sistema di qualificazione delle imprese e dei lavoratori autonomi](art-027.md)
+- [Art. 27. · (Sistema di qualificazione delle imprese e dei lavoratori autonomi tramite crediti).](art-027.md)
 - [Sezione II · VALUTAZIONE DEI RISCHI](altro/chp_IV.md)
 - [Art. 28. · Oggetto della valutazione dei rischi](art-028.md)
 - [Art. 29. · Modalita' di effettuazione della valutazione dei rischi](art-029.md)
