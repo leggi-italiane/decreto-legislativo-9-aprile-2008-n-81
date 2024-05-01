@@ -374,6 +374,7 @@
 - [Art. 306. · Disposizioni finali](art-306.md)
 - [firme](altro/conclusions.md)
 - [ALLEGATO I](altro/att_Allegato-I.md)
+- [Allegato I-bis](altro/att_Allegato-I-bis.md)
 - [ALLEGATO II](altro/att_Allegato-II.md)
 - [Allegato 3A](altro/att_Allegato-III-Allegato-3A.md)
 - [Allegato 3B](altro/att_Allegato-III-Allegato-3B.md)
