@@ -18,6 +18,7 @@
 - [Art. 12. · Interpello](art-012.md)
 - [Art. 13. · Vigilanza](art-013.md)
 - [art. 14](art-014.md)
+- [Art. 14-bis. · (Relazione annuale sullo stato della sicurezza nei luoghi di lavoro).](art-014-bis.md)
 - [Capo III · Gestione della prevenzione nei luoghi di lavoro Sezione I MISURE DI TUTELA E OBBLIGHI](altro/chp_III.md)
 - [Art. 15. · Misure generali di tutela](art-015.md)
 - [Art. 16. · Delega di funzioni](art-016.md)
