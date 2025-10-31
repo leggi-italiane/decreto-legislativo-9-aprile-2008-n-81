@@ -4,370 +4,174 @@
 
 Fattispecie di violazioni che comportano la decurtazione dei crediti dalla patente di cui all'articolo 27
 
-\+===================================================================+
+FATTISPECIE
 
-| | FATTISPECIE | DECURTAZIONE DI CREDITI |
+DECURTAZIONE DI CREDITI
 
-\+======+==============================+=============================+
+1
 
-| | Omessa elaborazione del | |
+Omessa elaborazione del documento di valutazione dei rischi:
 
-| |documento di valutazione dei | |
+5
 
-| 1 |rischi: | 5 |
+2
 
-\+------+------------------------------+-----------------------------+
+Omessa elaborazione del Piano di emergenza ed evacuazione:
 
-| | Omessa elaborazione del Piano| |
+3
 
-| 2 |di emergenza ed evacuazione: | 3 |
+3
 
-\+------+------------------------------+-----------------------------+
+Omessi formazione e addestramento:
 
-| | Omessi formazione e | |
+2
 
-| 3 |addestramento: | 2 |
+4
 
-\+------+------------------------------+-----------------------------+
+Omessa costituzione del servizio di prevenzione e protezione o nomina del relativo responsabile:
 
-| | Omessa costituzione del | |
+3
 
-| |servizio di prevenzione e | |
+5
 
-| |protezione o nomina del | |
+Omessa elaborazione del piano operativo di sicurezza:
 
-| 4 |relativo responsabile: | 3 |
+3
 
-\+------+------------------------------+-----------------------------+
+6
 
-| | Omessa elaborazione del piano| |
+Omessa fornitura del dispositivo di protezione individuale contro le cadute dall'alto:
 
-| 5 |operativo di sicurezza: | 3 |
+2
 
-\+------+------------------------------+-----------------------------+
+7
 
-| | Omessa fornitura del | |
+Mancanza di protezioni verso il vuoto:
 
-| |dispositivo di protezione | |
+3
 
-| |individuale contro le cadute | |
+8
 
-| 6 |dall'alto: | 2 |
+Mancata installazione delle armature di sostegno, fatte salve le prescrizioni desumibili dalla relazione tecnica sulla consistenza del terreno:
 
-\+------+------------------------------+-----------------------------+
+2
 
-| | Mancanza di protezioni verso | |
+9
 
-| 7 |il vuoto: | 3 |
+Lavori in prossimita' di linee elettriche in assenza di disposizioni organizzative e procedurali idonee a proteggere i lavoratori dai conseguenti rischi:
 
-\+------+------------------------------+-----------------------------+
+2
 
-| | Mancata installazione delle | |
+10
 
-| |armature di sostegno, fatte | |
+Presenza di conduttori nudi in tensione in assenza di disposizioni organizzative e procedurali idonee a proteggere i lavoratori dai conseguenti rischi:
 
-| |salve le prescrizioni | |
+2
 
-| |desumibili dalla relazione | |
+11
 
-| |tecnica sulla consistenza del | |
+Mancanza di protezione contro i contatti diretti e indiretti (impianto di terra, interruttore magnetotermico, interruttore differenziale):
 
-| 8 |terreno: | 2 |
+2
 
-\+------+------------------------------+-----------------------------+
+12
 
-| | Lavori in prossimita' di | |
+Omessa vigilanza in ordine alla rimozione o modifica dei dispositivi di sicurezza o di segnalazione o di controllo:
 
-| |linee elettriche in assenza di| |
+2
 
-| |disposizioni organizzative e | |
+13
 
-| |procedurali idonee a | |
+Omessa notifica all'organo di vigilanza prima dell'inizio di lavori che possono comportare il rischio di esposizione all'amianto:
 
-| |proteggere i lavoratori dai | |
+1
 
-| 9 |conseguenti rischi: | 2 |
+14
 
-\+------+------------------------------+-----------------------------+
+Omessa valutazione dei rischi derivanti dal possibile rinvenimento di ordigni bellici inesplosi ai sensi dell'articolo 28:
 
-| |Presenza di conduttori nudi in| |
+3
 
-| |tensione in assenza di | |
+15
 
-| |disposizioni organizzative e | |
+Omessa valutazione del rischio biologico e da sostanze chimiche:
 
-| |procedurali idonee a | |
+3
 
-| |proteggere i lavoratori dai | |
+16
 
-| 10 |conseguenti rischi: | 2 |
+Omessa individuazione delle zone controllate o sorvegliate ai sensi del decreto legislativo 31 luglio 2020, n. 101:
 
-\+------+------------------------------+-----------------------------+
+3
 
-| |Mancanza di protezione contro | |
+17
 
-| |i contatti diretti e indiretti| |
+Omessa valutazione del rischio di annegamento:
 
-| |(impianto di terra, | |
+2
 
-| |interruttore magnetotermico, | |
+18
 
-| 11 |interruttore differenziale): | 2 |
+Omessa valutazione dei rischi collegati a lavori in pozzi, sterri sotterranei e gallerie:
 
-\+------+------------------------------+-----------------------------+
+2
 
-| |Omessa vigilanza in ordine | |
+19
 
-| |alla rimozione o modifica dei | |
+Omessa valutazione dei rischi collegati all'impiego di esplosivi:
 
-| |dispositivi di sicurezza o di | |
+3
 
-| 12 |segnalazione o di controllo: | 2 |
+20
 
-\+------+------------------------------+-----------------------------+
+Omessa formazione dei lavoratori che operano in ambienti confinati o sospetti di inquinamento ai sensi del regolamento di cui al decreto del Presidente della Repubblica 14 settembre 2011, n. 177:
 
-| |Omessa notifica all'organo di | |
+1
 
-| |vigilanza prima dell'inizio di| |
+21
 
-| |lavori che possono comportare | |
+Condotta sanzionata ai sensi dell'articolo 3, comma 3, del decreto-legge 22 febbraio 2002, n. 12, convertito, con modificazioni, dalla legge 23 aprile 2002, n. 73, per ciascun lavoratore:
 
-| |il rischio di esposizione | |
+22
 
-| 13 |all'amianto: | 1 |
+NUMERO SOPPRESSO DAL D.L. 31 OTTOBRE 2025, N. 159
 
-\+------+------------------------------+-----------------------------+
+23
 
-| |Omessa valutazione dei rischi | |
+NUMERO SOPPRESSO DAL D.L. 31 OTTOBRE 2025, N. 159
 
-| |derivanti dal possibile | |
+24
 
-| |rinvenimento di ordigni | |
+Condotta sanzionata ai sensi dell'articolo 3, comma 3-quater, del decreto-legge 22 febbraio 2002, n. 12, convertito, con modificazioni, dalla legge 23 aprile 2002, n. 73, in aggiunta, per ciascun lavoratore, alla condotta di cui al numero 21:
 
-| |bellici inesplosi ai sensi | |
+1
 
-| 14 |dell'articolo 28: | 3 |
+25
 
-\+------+------------------------------+-----------------------------+
+Infortunio di lavoratore dipendente dell'impresa, occorso a seguito di violazione delle norme sulla prevenzione degli infortuni sul lavoro di cui al presente decreto, dal quale derivi un'inabilita' temporanea assoluta che importi l'astensione dal lavoro per piu' di 60 giorni:
 
-| |Omessa valutazione del rischio| |
+5
 
-| |biologico e da sostanze | |
+26
 
-| 15 |chimiche: | 3 |
+Infortunio di lavoratore dipendente dell'impresa, occorso a seguito di violazione delle norme sulla prevenzione degli infortuni sul lavoro di cui al presente decreto, che comporti una parziale inabilita' permanente al lavoro:
 
-\+------+------------------------------+-----------------------------+
+8
 
-| |Omessa individuazione delle | |
+27
 
-| |zone controllate o sorvegliate| |
+Infortunio di lavoratore dipendente dell'impresa, occorso a seguito di violazione delle norme sulla prevenzione degli infortuni sul lavoro di cui al presente decreto, che comporti un'assoluta inabilita' permanente al lavoro:
 
-| |ai sensi del decreto | |
+15
 
-| |legislativo 31 luglio 2020, n.| |
+28
 
-| 16 |101: | 3 |
+Infortunio mortale di lavoratore dipendente dell'impresa, occorso a seguito di violazione delle norme sulla prevenzione degli infortuni sul lavoro di cui al presente decreto:
 
-\+------+------------------------------+-----------------------------+
+20
 
-| |Omessa valutazione del rischio| |
+29
 
-| 17 |di annegamento: | 2 |
+Malattia professionale di lavoratore dipendente dell'impresa, derivante dalla violazione delle norme sulla prevenzione degli infortuni sul lavoro di cui al presente decreto:
 
-\+------+------------------------------+-----------------------------+
-
-| |Omessa valutazione dei rischi | |
-
-| |collegati a lavori in pozzi, | |
-
-| 18 |sterri sotterranei e gallerie:| 2 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Omessa valutazione dei rischi | |
-
-| |collegati all'impiego di | |
-
-| 19 |esplosivi: | 3 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Omessa formazione dei | |
-
-| |lavoratori che operano in | |
-
-| |ambienti confinati o sospetti | |
-
-| |di inquinamento ai sensi del | |
-
-| |regolamento di cui al decreto | |
-
-| |del Presidente della | |
-
-| |Repubblica 14 settembre 2011, | |
-
-| 20 |n. 177: | 1 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Condotta sanzionata ai sensi | |
-
-| |dell'articolo 3, comma 3, | |
-
-| |lettera a), del decreto-legge | |
-
-| |22 febbraio 2002, n. 12, | |
-
-| |convertito, con modificazioni,| |
-
-| |dalla legge 23 aprile 2002, n.| |
-
-| 21 |73: | 1 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Condotta sanzionata ai sensi | |
-
-| |dell'articolo 3, comma 3, | |
-
-| |lettera b), del decreto-legge | |
-
-| |22 febbraio 2002, n. 12, | |
-
-| |convertito, con modificazioni,| |
-
-| |dalla legge 23 aprile 2002, n.| |
-
-| 22 |73: | 2 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Condotta sanzionata ai sensi | |
-
-| |dell'articolo 3, comma 3, | |
-
-| |lettera c), del decreto-legge | |
-
-| |22 febbraio 2002, n. 12, | |
-
-| |convertito, con modificazioni,| |
-
-| |dalla legge 23 aprile 2002, n.| |
-
-| 23 |73: | 3 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Condotta sanzionata ai sensi | |
-
-| |dell'articolo 3, comma | |
-
-| |3-quater, del decreto-legge 22| |
-
-| |febbraio 2002, n. 12, | |
-
-| |convertito, con modificazioni,| |
-
-| |dalla legge 23 aprile 2002, n.| |
-
-| |73, in aggiunta alle condotte | |
-
-| 24 |di cui ai numeri 21, 22 e 23: | 1 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Infortunio di lavoratore | |
-
-| |dipendente dell'impresa, | |
-
-| |occorso a seguito di | |
-
-| |violazione delle norme sulla | |
-
-| |prevenzione degli infortuni | |
-
-| |sul lavoro di cui al presente | |
-
-| |decreto, dal quale derivi | |
-
-| |un'inabilita' temporanea | |
-
-| |assoluta che importi | |
-
-| |l'astensione dal lavoro per | |
-
-| 25 |piu' di 60 giorni: | 5 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Infortunio di lavoratore | |
-
-| |dipendente dell'impresa, | |
-
-| |occorso a seguito di | |
-
-| |violazione delle norme sulla | |
-
-| |prevenzione degli infortuni | |
-
-| |sul lavoro di cui al presente | |
-
-| |decreto, che comporti una | |
-
-| |parziale inabilita' permanente| |
-
-| 26 |al lavoro: | 8 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Infortunio di lavoratore | |
-
-| |dipendente dell'impresa, | |
-
-| |occorso a seguito di | |
-
-| |violazione delle norme sulla | |
-
-| |prevenzione degli infortuni | |
-
-| |sul lavoro di cui al presente | |
-
-| |decreto, che comporti | |
-
-| |un'assoluta inabilita' | |
-
-| 27 |permanente al lavoro: | 15 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Infortunio mortale di | |
-
-| |lavoratore dipendente | |
-
-| |dell'impresa, occorso a | |
-
-| |seguito di violazione delle | |
-
-| |norme sulla prevenzione degli | |
-
-| |infortuni sul lavoro di cui al| |
-
-| 28 |presente decreto: | 20 |
-
-\+------+------------------------------+-----------------------------+
-
-| |Malattia professionale di | |
-
-| |lavoratore dipendente | |
-
-| |dell'impresa, derivante dalla | |
-
-| |violazione delle norme sulla | |
-
-| |prevenzione degli infortuni | |
-
-| |sul lavoro di cui al presente | |
-
-| 29 |decreto: | 10 |
-
-\+------+------------------------------+-----------------------------+
+10
