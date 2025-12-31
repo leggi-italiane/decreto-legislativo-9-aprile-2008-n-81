@@ -24,6 +24,6 @@ Contenuto della notifica preliminare di cui all'articolo 99
 
 11. Numero previsto di imprese e di lavoratori autonomi sul cantiere.
 
-12. Identificazione, codice fiscale o partita IVA, delle imprese gia' selezionate specificando quelle che operano in regime di subappalto.
+12. Identificazione, codice fiscale o partita IVA, delle imprese gia' selezionate , specificando quelle che operano in regime di subappalto.
 
 13. Ammontare complessivo presunto dei lavori (€)
